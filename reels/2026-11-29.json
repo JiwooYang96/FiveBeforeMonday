@@ -1,0 +1,130 @@
+{
+  "video": "reels/2026-11-29.mp4",
+  "caption": "In August 1997 Apple was close to bankruptcy, and its biggest rival stepped in: Microsoft paid $150 million for non-voting Apple shares, about 7% of the company, as part of a deal that settled their patent fights and kept Office on the Mac for five years.\nBy 2003 Microsoft had sold it all, for about $550 million. After three stock splits, those 18.1 million shares would be about 1.01 billion today: roughly $363 billion at Friday's record close of $358.54.\n\nSunday special. Get this week's five, free every Saturday → link in bio.\n\n#apple #microsoft #investing #stockmarket #history\n\nSources: AppleInsider, Engadget, The Next Web, Neowin (the 1997 deal and the sale), StockAnalysis and 24/7 Wall St. (Apple's Nov 27, 2026 close and $5.21T value). The $363B is our math (18.1M shares × 56 for the 2005, 2014 and 2020 splits × $358.54), ignoring dividends. Not investment advice.",
+  "posted": null,
+  "meta": {
+    "plan": "plans/daily/2026-11-29.json",
+    "id": "2026-11-29",
+    "kind": "daily",
+    "title": "Sunday special: Microsoft's $150M Apple rescue in 1997, sold by 2003 for ~$550M, worth ~$363B today",
+    "structure": "special edition: myth vs fact (the rival who saved Apple, and sold too early)",
+    "hookFamily": "number + stake (then vs now)",
+    "hookFamilyMain": "number",
+    "music": "neutral",
+    "opening": "open.illustration",
+    "hookVoice": "Microsoft once saved Apple.",
+    "hookCaption": "A rival's $150M rescue.",
+    "hookScore": 57.199999999999996,
+    "scriptScore": 100,
+    "scenes": [
+      "open.illustration",
+      "counter",
+      "grid100",
+      "causeChain",
+      "illustration",
+      "priceSlam",
+      "compareBars",
+      "illustration",
+      "endCard"
+    ],
+    "illustrations": 3,
+    "portrait": false,
+    "endCard": "save",
+    "seconds": 27.667,
+    "timing": "narrated",
+    "timeline": [
+      {
+        "i": 0,
+        "type": "open.illustration",
+        "from": 0,
+        "to": 1.3,
+        "voice": "Microsoft once saved Apple.",
+        "caption": "A rival's $150M rescue."
+      },
+      {
+        "i": 1,
+        "type": "counter",
+        "from": 1.3,
+        "to": 3.3,
+        "voice": "Its stake: $363 billion.",
+        "caption": "Now $363B."
+      },
+      {
+        "i": 2,
+        "type": "grid100",
+        "from": 3.3,
+        "to": 7.433,
+        "voice": "In August 1997, $150 million bought about 7% of Apple.",
+        "caption": "About 7% of Apple."
+      },
+      {
+        "i": 3,
+        "type": "causeChain",
+        "from": 7.433,
+        "to": 9.467,
+        "voice": "It paid because the deal ended their patent fights.",
+        "caption": "It ended the fights."
+      },
+      {
+        "i": 4,
+        "type": "illustration",
+        "from": 9.467,
+        "to": 11.7,
+        "voice": "Some Apple fans booed. Apple was near bankruptcy.",
+        "caption": "Fans booed."
+      },
+      {
+        "i": 5,
+        "type": "priceSlam",
+        "from": 11.7,
+        "to": 15.833,
+        "voice": "Sold by 2003 for $550 million, over triple its cost.",
+        "caption": "Sold for $550M."
+      },
+      {
+        "i": 6,
+        "type": "compareBars",
+        "from": 15.833,
+        "to": 18.133,
+        "voice": "But three stock splits later, that's a billion shares.",
+        "caption": "Then the splits."
+      },
+      {
+        "i": 7,
+        "type": "illustration",
+        "from": 18.133,
+        "to": 21.667,
+        "voice": "At Friday's record close, that's about $363 billion.",
+        "caption": "$363B left behind."
+      },
+      {
+        "i": 8,
+        "type": "endCard",
+        "from": 21.667,
+        "to": 27.667,
+        "voice": "Save this one. All five numbers, free every Saturday.",
+        "caption": ""
+      }
+    ],
+    "narrator": "af_bella",
+    "drawingStyle": "riso",
+    "account": "@fivebeforemonday",
+    "palette": "broadsheet",
+    "openingLayout": "flip",
+    "firstFrameFix": true,
+    "blocks": {
+      "lead": true,
+      "leadNumbers": [
+        "7%"
+      ],
+      "loops": [
+        7
+      ],
+      "loop1": false,
+      "loop2": true,
+      "saveCard": true
+    },
+    "ab": null,
+    "trial": null
+  }
+}
