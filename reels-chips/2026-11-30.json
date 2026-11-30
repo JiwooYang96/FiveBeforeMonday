@@ -1,0 +1,130 @@
+{
+  "video": "reels-chips/2026-11-30.mp4",
+  "caption": "Micron stock jumped about 8% on Monday to around $698 (3:44pm ET) with no company news of its own. South Korea's KOSPI jumped 6.2% and SK hynix rose 11.4% in Seoul after doubling its daily share buyback.\nStill, Micron sits about 42% under its June 25 record close of $1,213.56. Next test: earnings on December 17.\n\nGet this week's five, free every Saturday → link in bio.\n\n#micron #mu #skhynix #memorychips #semiconductors\n\nSources: Motley Fool (Nov 30), 24/7 Wall St. (Nov 30), GuruFocus via TradingView (Nov 30), Tickeron (Nov 30), FinanceFeeds (Nov 30). Not investment advice.",
+  "posted": null,
+  "meta": {
+    "plan": "plans/chips/2026-11-30.json",
+    "id": "chips-2026-11-30",
+    "kind": "daily",
+    "title": "Micron +8%: the spark from Seoul",
+    "structure": "single number (+8%, no news of its own)",
+    "hookFamily": "contradiction (up 8%, not on its own news)",
+    "hookFamilyMain": "contradiction",
+    "music": "lift",
+    "opening": "open.illustration",
+    "hookVoice": "Micron jumped 8%.",
+    "hookCaption": "+8%, no news of its own.",
+    "hookScore": 42.8,
+    "scriptScore": 100,
+    "scenes": [
+      "open.illustration",
+      "headline",
+      "counter",
+      "causeChain",
+      "priceSlam",
+      "causeChain",
+      "counter",
+      "calendarCta",
+      "endCard"
+    ],
+    "illustrations": 1,
+    "portrait": false,
+    "endCard": "save",
+    "seconds": 29.1,
+    "timing": "narrated",
+    "timeline": [
+      {
+        "i": 0,
+        "type": "open.illustration",
+        "from": 0,
+        "to": 1.233,
+        "voice": "Micron jumped 8%.",
+        "caption": "+8%, no news of its own."
+      },
+      {
+        "i": 1,
+        "type": "headline",
+        "from": 1.233,
+        "to": 2.467,
+        "voice": "But not on Micron news.",
+        "caption": "The spark: Seoul."
+      },
+      {
+        "i": 2,
+        "type": "counter",
+        "from": 2.467,
+        "to": 5.633,
+        "voice": "Seoul's KOSPI jumped six percent, with foreign buying the biggest since August.",
+        "caption": "Seoul's index +6.2%."
+      },
+      {
+        "i": 3,
+        "type": "causeChain",
+        "from": 5.633,
+        "to": 9.067,
+        "voice": "Because SK hynix doubled its daily buyback, its shares jumped eleven percent.",
+        "caption": "Buyback doubled."
+      },
+      {
+        "i": 4,
+        "type": "priceSlam",
+        "from": 9.067,
+        "to": 12.1,
+        "voice": "Micron followed, up fifty-one dollars a share, without news of its own.",
+        "caption": "Micron followed."
+      },
+      {
+        "i": 5,
+        "type": "causeChain",
+        "from": 12.1,
+        "to": 16.133,
+        "voice": "KB sees AI memory taking 32% of wafers, up from 22%.",
+        "caption": "AI memory grows."
+      },
+      {
+        "i": 6,
+        "type": "counter",
+        "from": 16.133,
+        "to": 19.233,
+        "voice": "Still, Micron sits forty-two percent under its June twenty-fifth record.",
+        "caption": "Still −42% from June."
+      },
+      {
+        "i": 7,
+        "type": "calendarCta",
+        "from": 19.233,
+        "to": 23.1,
+        "voice": "Micron's 8% jump from Friday's close faces earnings December seventeenth.",
+        "caption": "Next test: Dec 17."
+      },
+      {
+        "i": 8,
+        "type": "endCard",
+        "from": 23.1,
+        "to": 29.1,
+        "voice": "Save this one. All five numbers, free every Saturday.",
+        "caption": ""
+      }
+    ],
+    "narrator": "af_bella",
+    "drawingStyle": "riso",
+    "account": "@5beforemonday",
+    "palette": "terminal",
+    "openingLayout": "stack",
+    "firstFrameFix": true,
+    "blocks": {
+      "lead": true,
+      "leadNumbers": [
+        "6.2%"
+      ],
+      "loops": [
+        7
+      ],
+      "loop1": false,
+      "loop2": true,
+      "saveCard": true
+    },
+    "ab": null,
+    "trial": null
+  }
+}
