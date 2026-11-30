@@ -1,0 +1,133 @@
+{
+  "video": "reels/2026-11-30.mp4",
+  "caption": "Alphabet stock jumped 7.35% on Monday to $295.16 after Jefferies said users are switching to Gemini Neon, Google's new AI model.\nIt was the biggest gain in big tech today, five days after the stock hit a 52-week low of $262.73 on worries about Google's huge AI spending. It is still about 28% under its 52-week high of $408.61.\n\nGet this week's five, free every Saturday → link in bio.\n\n#alphabet #googl #googlestock #gemini #techstocks\n\nSources: The Motley Fool (Nov 30), TipRanks (Nov 30), Seeking Alpha via TradingView (Nov 30), Investing.com via Finwire (Nov 30). Not investment advice.",
+  "posted": null,
+  "meta": {
+    "plan": "plans/daily/2026-11-30.json",
+    "id": "2026-11-30",
+    "kind": "daily",
+    "title": "Alphabet +7.35% as Jefferies says users are switching to Gemini Neon",
+    "structure": "what-happens-next (low, rebound, next test)",
+    "hookFamily": "number + cause (new ai model winning users)",
+    "hookFamilyMain": "number",
+    "music": "lift",
+    "opening": "open.illustration",
+    "hookVoice": "Alphabet jumped seven percent.",
+    "hookCaption": "Google +7.35% in one day.",
+    "hookScore": 48.199999999999996,
+    "scriptScore": 100,
+    "scenes": [
+      "open.illustration",
+      "headline",
+      "priceSlam",
+      "causeChain",
+      "timeline",
+      "counter",
+      "counter",
+      "calendarCta",
+      "endCard"
+    ],
+    "illustrations": 1,
+    "portrait": false,
+    "endCard": "save",
+    "seconds": 27.6,
+    "timing": "narrated",
+    "timeline": [
+      {
+        "i": 0,
+        "type": "open.illustration",
+        "from": 0,
+        "to": 1.333,
+        "voice": "Alphabet jumped seven percent.",
+        "caption": "Google +7.35% in one day."
+      },
+      {
+        "i": 1,
+        "type": "headline",
+        "from": 1.333,
+        "to": 2.633,
+        "voice": "Users quit rivals instead.",
+        "caption": "Users pick Gemini."
+      },
+      {
+        "i": 2,
+        "type": "priceSlam",
+        "from": 2.633,
+        "to": 6.8,
+        "voice": "Shares closed up 7.35%, about 230 billion dollars of value added.",
+        "caption": "About $230B added."
+      },
+      {
+        "i": 3,
+        "type": "causeChain",
+        "from": 6.8,
+        "to": 9.533,
+        "voice": "Because Jefferies says rival users are switching to its Neon model.",
+        "caption": "Neon queries +15%."
+      },
+      {
+        "i": 4,
+        "type": "timeline",
+        "from": 9.533,
+        "to": 12.467,
+        "voice": "Last Wednesday it hit a one-year low, on fears over AI spending.",
+        "caption": "A low on Nov 25."
+      },
+      {
+        "i": 5,
+        "type": "counter",
+        "from": 12.467,
+        "to": 14.767,
+        "voice": "Five days later, it is 12% above that low.",
+        "caption": "+12% off the low."
+      },
+      {
+        "i": 6,
+        "type": "counter",
+        "from": 14.767,
+        "to": 18.233,
+        "voice": "Still, it sits 28% under its one-year high of 408 dollars.",
+        "caption": "Still −28% from its high."
+      },
+      {
+        "i": 7,
+        "type": "calendarCta",
+        "from": 18.233,
+        "to": 21.6,
+        "voice": "Alphabet's first test since this 7% jump: the Fed, December 9.",
+        "caption": "Next: the Fed, Dec 9."
+      },
+      {
+        "i": 8,
+        "type": "endCard",
+        "from": 21.6,
+        "to": 27.6,
+        "voice": "Save this one. All five numbers, free every Saturday.",
+        "caption": ""
+      }
+    ],
+    "narrator": "af_bella",
+    "drawingStyle": "hatch",
+    "account": "@fivebeforemonday",
+    "palette": "broadsheet",
+    "openingLayout": "flip",
+    "firstFrameFix": true,
+    "blocks": {
+      "lead": true,
+      "leadNumbers": [
+        "$230b",
+        "$274.96",
+        "$295.16",
+        "230b"
+      ],
+      "loops": [
+        7
+      ],
+      "loop1": false,
+      "loop2": true,
+      "saveCard": true
+    },
+    "ab": null,
+    "trial": null
+  }
+}
