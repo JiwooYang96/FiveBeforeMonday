@@ -1,0 +1,20 @@
+{
+  "date": "2026-11-30",
+  "lead": "Alphabet jumped 7.35% to $295.16, the biggest big-tech gain of the day, after Jefferies said users are switching to Google's new Gemini Neon AI model, five days after the stock hit a 52-week low on AI-spending worries.",
+  "ticker": "GOOGL",
+  "move": "+7.35%",
+  "why": [
+    "Gemini Neon: Jefferies' Brent Thill (Buy, $400 target, reiterated) said Neon, released Nov 18 between Gemini Carbon and Hydrogen, ranks among top-tier frontier models and that Perplexity users are switching from competing models: Neon queries +10.6% day/day in Ask and +15.0% in Computer; he expects Google Cloud revenue to double in 2027 (TipRanks, Seeking Alpha via TradingView). Investing.com (via Finwire) also cites a DeepMind interview saying Neon is setting daily usage records, and a weekend Musk remark that Google wants more SpaceX compute (not independently verified).",
+    "Rebound from the low: the stock hit a 52-week low of $262.73 on Nov 25 amid concerns over enormous AI capital spending and negative free cash flow despite fast Google Cloud growth (Q3 Cloud +103% to $30.7B); Monday's close is ~12% above that low and ~28% below the $408.61 52-week high. Volume ~69M vs ~32M average; market cap ~$3.36T (Motley Fool). Value added ~$230B is our estimate.",
+    "Market: AI stocks extended their rebound (Reuters via MarketScreener). S&P 500 +0.65% (7,344.73), Nasdaq +1.45% (24,479.21), Dow +0.10% (50,823.73), yet the S&P 500 and Nasdaq had their worst November since 2008 (Motley Fool; Reuters: S&P -3.1%, Nasdaq -3.8% for the month). Tesla +3.4% on a weekend report that the Tesla-SpaceX merger talks are closing in; Apple -1.3%, Microsoft -1.15%; software fell after an Anthropic CEO post about replacing third-party software. Next: jobs report Dec 4, Fed Dec 9 (hike widely expected)."
+  ],
+  "sources": [
+    {"url": "https://www.fool.com/coverage/stock-market-today/2026/11/30/stock-market-today-nov-30-alphabet-jumps-7-35-as-investors-rotate-back-into-ai-linked-mega-caps/", "title": "Stock Market Today, Nov. 30: Alphabet Jumps 7.35% as Investors Rotate Back Into AI-Linked Mega-Caps (Motley Fool)", "published": "Nov 30, 2026"},
+    {"url": "https://www.tipranks.com/news/google-stock-surges-as-jefferies-says-gemini-neon-is-winning-over-rival-ai-users", "title": "Google Stock Surges as Jefferies Says Gemini Neon Is Winning Over Rival AI Users (TipRanks)", "published": "Nov 30, 2026"},
+    {"url": "https://www.tradingview.com/news/seekingalpha:51db67369094b:0-google-s-gemini-neon-ranks-among-top-tier-of-ai-frontier-models-jefferies/", "title": "Google's Gemini Neon ranks among top tier of AI frontier models: Jefferies (Seeking Alpha via TradingView)", "published": "Nov 30, 2026"},
+    {"url": "https://finwire.io/news/stock-markets-news/why-is-alphabet-stock-surging-today-2", "title": "Why is Alphabet stock surging today? (Investing.com via Finwire)", "published": "Nov 30, 2026"},
+    {"url": "https://www.fool.com/coverage/stock-market-today/2026/11/30/stock-market-today-nov-30-ai-stocks-rebound-but-s-and-p-500-and-nasdaq-post-worst-november-since-2008/", "title": "Stock Market Today, Nov. 30: AI Stocks Rebound, but S&P 500 and Nasdaq Post Worst November Since 2008 (Motley Fool)", "published": "Nov 30, 2026"},
+    {"url": "https://www.marketscreener.com/news/wall-street-ends-up-led-by-rebounding-alphabet-other-ai-stocks-ce7851ded08aff24", "title": "Wall Street ends up, led by rebounding Alphabet, other AI stocks (Reuters via MarketScreener)", "published": "Nov 30, 2026"}
+  ],
+  "reel": "plans/daily/2026-11-30.json in reels_generator"
+}
