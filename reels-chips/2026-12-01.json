@@ -1,0 +1,132 @@
+{
+  "video": "reels-chips/2026-12-01.mp4",
+  "caption": "AMD stock jumped 8.40% on Tuesday to $463.70 after Waymo picked AMD's embedded processors for the onboard computers in its robotaxis, a multiyear deal.\nNeither company disclosed what it is worth, embedded chips were about 8% of AMD's sales, and the stock still sits about 30% under its 52-week high. Next stage: AMD's CES keynote on January 5.\n\nGet this week's five, free every Saturday → link in bio.\n\n#amd #amdstock #waymo #semiconductors #robotaxi\n\nSources: JKN (Dec 1), Investing.com (Dec 1), The Motley Fool (Dec 1), Parameter (Dec 1), TipRanks citing Semafor (Dec 1), Club386 (Nov 18). Not investment advice.",
+  "posted": null,
+  "meta": {
+    "plan": "plans/chips/2026-12-01.json",
+    "id": "chips-2026-12-01",
+    "kind": "daily",
+    "title": "AMD +8.4%: the robotaxi deal nobody priced",
+    "structure": "versus (the $55B jump vs the deal nobody priced)",
+    "hookFamily": "number + stake (the price nobody disclosed)",
+    "hookFamilyMain": "number",
+    "music": "lift",
+    "opening": "open.illustration",
+    "hookVoice": "AMD jumped 8.4%.",
+    "hookCaption": "+8.4% on a robotaxi deal.",
+    "hookScore": 45.199999999999996,
+    "scriptScore": 100,
+    "scenes": [
+      "open.illustration",
+      "headline",
+      "priceSlam",
+      "causeChain",
+      "illustration",
+      "counter",
+      "counter",
+      "calendarCta",
+      "endCard"
+    ],
+    "illustrations": 2,
+    "portrait": false,
+    "endCard": "save",
+    "seconds": 28.067,
+    "timing": "narrated",
+    "timeline": [
+      {
+        "i": 0,
+        "type": "open.illustration",
+        "from": 0,
+        "to": 1.567,
+        "voice": "AMD jumped 8.4%.",
+        "caption": "+8.4% on a robotaxi deal."
+      },
+      {
+        "i": 1,
+        "type": "headline",
+        "from": 1.567,
+        "to": 3.067,
+        "voice": "The price: still not disclosed.",
+        "caption": "Deal price: undisclosed."
+      },
+      {
+        "i": 2,
+        "type": "priceSlam",
+        "from": 3.067,
+        "to": 5.8,
+        "voice": "That added about fifty-five billion dollars to AMD in one day.",
+        "caption": "About +$55B in a day."
+      },
+      {
+        "i": 3,
+        "type": "causeChain",
+        "from": 5.8,
+        "to": 9.367,
+        "voice": "Because Waymo will put AMD processors in its robotaxis' onboard computers.",
+        "caption": "Waymo picked AMD."
+      },
+      {
+        "i": 4,
+        "type": "illustration",
+        "from": 9.367,
+        "to": 12.333,
+        "voice": "Semafor reports Waymo's fleet doubles to eight thousand cars by year end.",
+        "caption": "Fleet: 8,000 cars."
+      },
+      {
+        "i": 5,
+        "type": "counter",
+        "from": 12.333,
+        "to": 15.367,
+        "voice": "Still, embedded chips like these are only 8% of AMD's sales.",
+        "caption": "Only 8% of sales."
+      },
+      {
+        "i": 6,
+        "type": "counter",
+        "from": 15.367,
+        "to": 18.2,
+        "voice": "Even after the jump, AMD closed thirty percent under its high.",
+        "caption": "Still −30% from its high."
+      },
+      {
+        "i": 7,
+        "type": "calendarCta",
+        "from": 18.2,
+        "to": 22.067,
+        "voice": "AMD's 8.4% jump from Monday's close faces CES, January fifth.",
+        "caption": "Next stage: Jan 5."
+      },
+      {
+        "i": 8,
+        "type": "endCard",
+        "from": 22.067,
+        "to": 28.067,
+        "voice": "Save this one. All five numbers, free every Saturday.",
+        "caption": ""
+      }
+    ],
+    "narrator": "af_heart",
+    "drawingStyle": "pencil",
+    "account": "@5beforemonday",
+    "palette": "gold",
+    "openingLayout": "stack",
+    "firstFrameFix": true,
+    "blocks": {
+      "lead": true,
+      "leadNumbers": [
+        "$427.78",
+        "$463.70",
+        "$55b"
+      ],
+      "loops": [
+        6
+      ],
+      "loop1": false,
+      "loop2": true,
+      "saveCard": true
+    },
+    "ab": null,
+    "trial": null
+  }
+}
