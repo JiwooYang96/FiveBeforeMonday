@@ -1,0 +1,132 @@
+{
+  "video": "reels/2026-12-01.mp4",
+  "caption": "Microsoft stock fell 2.41% on Tuesday to $475.46 after Amazon unveiled Quick Docs, Quick Sheets and Quick Slides, AI rivals to Word, Excel and PowerPoint.\nThe Nasdaq rose 1.31% the same day. Companies can give the apps to workers who already pay for Amazon's AI plan at no extra cost, which could pressure what Microsoft charges for Copilot (GuruFocus). They are still previews: Quick Docs this month, Sheets and Slides in January.\n\nGet this week's five, free every Saturday → link in bio.\n\n#microsoft #msft #microsoftstock #amazon #techstocks\n\nSources: Investing.com (Dec 1), Parameter (Dec 1), GuruFocus (Dec 1), Tickeron (Dec 1), The Motley Fool (Dec 1). Not investment advice.",
+  "posted": null,
+  "meta": {
+    "plan": "plans/daily/2026-12-01.json",
+    "id": "2026-12-01",
+    "kind": "daily",
+    "title": "Microsoft −2.41% as Amazon unveils AI rivals to Word, Excel and PowerPoint",
+    "structure": "countdown (1 the launch, 2 the price, 3 the test)",
+    "hookFamily": "versus flip (amazon versus your excel)",
+    "hookFamilyMain": "versus",
+    "music": "tense",
+    "opening": "open.illustration",
+    "hookVoice": "Microsoft lost 2.4%.",
+    "hookCaption": "Microsoft −2.4% on a green day.",
+    "hookScore": 57.199999999999996,
+    "scriptScore": 100,
+    "scenes": [
+      "open.illustration",
+      "headline",
+      "versus",
+      "causeChain",
+      "causeChain",
+      "counter",
+      "headline",
+      "calendarCta",
+      "endCard"
+    ],
+    "illustrations": 1,
+    "portrait": false,
+    "endCard": "save",
+    "seconds": 26.9,
+    "timing": "narrated",
+    "timeline": [
+      {
+        "i": 0,
+        "type": "open.illustration",
+        "from": 0,
+        "to": 1.567,
+        "voice": "Microsoft lost 2.4%.",
+        "caption": "Microsoft −2.4% on a green day."
+      },
+      {
+        "i": 1,
+        "type": "headline",
+        "from": 1.567,
+        "to": 3.033,
+        "voice": "Amazon versus your Excel.",
+        "caption": "Amazon vs your Excel."
+      },
+      {
+        "i": 2,
+        "type": "versus",
+        "from": 3.033,
+        "to": 6.067,
+        "voice": "It closed 2.4% lower, among the Dow's worst, as tech rose.",
+        "caption": "Down as tech rose."
+      },
+      {
+        "i": 3,
+        "type": "causeChain",
+        "from": 6.067,
+        "to": 9.333,
+        "voice": "Because on Monday, Amazon unveiled AI rivals to Word, Excel and PowerPoint.",
+        "caption": "Rivals to Word, Excel."
+      },
+      {
+        "i": 4,
+        "type": "causeChain",
+        "from": 9.333,
+        "to": 12.6,
+        "voice": "Free with Amazon's Quick plan, they could pressure Copilot prices, GuruFocus says.",
+        "caption": "$0 extra for Quick users."
+      },
+      {
+        "i": 5,
+        "type": "counter",
+        "from": 12.6,
+        "to": 15.267,
+        "voice": "That leaves Microsoft 15% under its November 4 record.",
+        "caption": "−15% from its record."
+      },
+      {
+        "i": 6,
+        "type": "headline",
+        "from": 15.267,
+        "to": 17.767,
+        "voice": "Still, these are previews, and Google Docs never dislodged Office.",
+        "caption": "Still only previews."
+      },
+      {
+        "i": 7,
+        "type": "calendarCta",
+        "from": 17.767,
+        "to": 20.9,
+        "voice": "The first test of Microsoft's 2.4% drop: Quick Sheets, in January.",
+        "caption": "Next: Quick Sheets, January."
+      },
+      {
+        "i": 8,
+        "type": "endCard",
+        "from": 20.9,
+        "to": 26.9,
+        "voice": "Save this one. All five numbers, free every Saturday.",
+        "caption": ""
+      }
+    ],
+    "narrator": "bf_emma",
+    "drawingStyle": "pencil",
+    "account": "@fivebeforemonday",
+    "palette": "broadsheet",
+    "openingLayout": "stack",
+    "firstFrameFix": true,
+    "blocks": {
+      "lead": true,
+      "leadNumbers": [
+        "$475.46",
+        "1.31%",
+        "22122.41%"
+      ],
+      "loops": [
+        7
+      ],
+      "loop1": false,
+      "loop2": true,
+      "saveCard": true
+    },
+    "ab": null,
+    "trial": null
+  }
+}
