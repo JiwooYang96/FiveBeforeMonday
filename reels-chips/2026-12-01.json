@@ -1,7 +1,11 @@
 {
   "video": "reels-chips/2026-12-01.mp4",
   "caption": "AMD stock jumped 8.40% on Tuesday to $463.70 after Waymo picked AMD's embedded processors for the onboard computers in its robotaxis, a multiyear deal.\nNeither company disclosed what it is worth, embedded chips were about 8% of AMD's sales, and the stock still sits about 30% under its 52-week high. Next stage: AMD's CES keynote on January 5.\n\nGet this week's five, free every Saturday → link in bio.\n\n#amd #amdstock #waymo #semiconductors #robotaxi\n\nSources: JKN (Dec 1), Investing.com (Dec 1), The Motley Fool (Dec 1), Parameter (Dec 1), TipRanks citing Semafor (Dec 1), Club386 (Nov 18). Not investment advice.",
-  "posted": null,
+  "posted": {
+    "at": "2026-12-01T23:03:49+00:00",
+    "id": "18451818886197441",
+    "url": "https://www.instagram.com/reel/DgbHXnJxT-c/"
+  },
   "meta": {
     "plan": "plans/chips/2026-12-01.json",
     "id": "chips-2026-12-01",
