@@ -1,0 +1,20 @@
+{
+  "date": "2026-12-01",
+  "lead": "Microsoft fell 2.41% to $475.46, among the Dow's worst, while the Nasdaq rose 1.31%, after Amazon unveiled AI-native rivals to Word, Excel and PowerPoint at AWS re:Invent.",
+  "ticker": "MSFT",
+  "move": "-2.41%",
+  "why": [
+    "AWS unveiled Quick Docs, Quick Sheets and Quick Slides on Nov 30 at re:Invent: AI-first office apps that import and export Word, Excel and PowerPoint files (Parameter, GuruFocus).",
+    "Companies can roll the apps out at no extra cost to workers with AWS Quick subscriptions, which GuruFocus says could pressure what Microsoft charges for Copilot seats.",
+    "Secondary: the European Commission is expected to name Azure a Digital Markets Act gatekeeper before the end of December (Parameter, MoneyCheck).",
+    "Turn: the apps are previews (Quick Docs in December, Sheets and Slides in January 2027); GuruFocus calls the threat long-dated and notes Google Docs never displaced Office. Microsoft is about 15% under its Nov 4 record of $559.15 (Tickeron)."
+  ],
+  "sources": [
+    {"url": "https://www.investing.com/news/stock-market-news/us-stocks-higher-at-close-of-trade-dow-jones-industrial-average-up-022-5059714", "title": "U.S. stocks higher at close of trade; Dow Jones Industrial Average up 0.22%", "published": "Dec 1, 2026"},
+    {"url": "https://parameter.io/microsoft-msft-stock-slips-as-amazon-launches-rival-word-excel-apps/", "title": "Microsoft (MSFT) Stock Slips as Amazon Launches Rival Word, Excel Apps", "published": "Dec 1, 2026"},
+    {"url": "https://www.gurufocus.com/news/9232891/microsoft-stocks-slip-177-as-amazon-takes-aim-at-office-with-ai-apps", "title": "Microsoft Stocks Slip 1.77% as Amazon Takes Aim at Office With AI Apps", "published": "Dec 1, 2026"},
+    {"url": "https://tickeron.com/blogs/why-is-microsoft-corporation-msft-stock-down-2-69-today-52031/", "title": "Why Is Microsoft Corporation (MSFT) Stock Down -2.69% Today?", "published": "Dec 1, 2026"},
+    {"url": "https://www.fool.com/coverage/stock-market-today/2026/12/01/stock-market-today-dec-1-stocks-roar-back-after-a-brutal-november-is-wall-street-setting-up-for-a-december-rally/", "title": "Stock Market Today, Dec. 1: Stocks Roar Back After a Brutal November", "published": "Dec 1, 2026"}
+  ],
+  "reel": "plans/daily/2026-12-01.json"
+}
