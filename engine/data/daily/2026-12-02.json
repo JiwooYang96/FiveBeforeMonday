@@ -1,0 +1,20 @@
+{
+  "date": "2026-12-02",
+  "lead": "Salesforce fell about 10.5% after hours to $172.12 (from a $192.37 close) after its fourth-quarter forecast missed estimates, even though third-quarter sales and profit beat.",
+  "ticker": "CRM",
+  "move": "-10.5% (after hours)",
+  "why": [
+    "Q4 FY27 guidance came in below consensus: revenue $12.14-12.29B vs $12.34B expected, adjusted EPS $3.39-3.41 vs $3.56 (Yahoo Finance, StockAnalysis).",
+    "Booked revenue growth (cRPO) is guided to about 9% for Q4, down from 14% in Q3 and below the ~11% analysts expected; free cash flow fell 33% (StockAnalysis, Salesforce release).",
+    "Context: shares were already down about 27% this year on worries that AI could disrupt enterprise software (StockAnalysis, Yahoo Finance).",
+    "Turn: Q3 revenue rose 13% to $11.63B (beat $11.46B), adjusted EPS $4.14 vs $3.45, and full-year adjusted EPS guidance was raised to $17.31-17.33 from $16.67-16.71; the $25B buyback cut the share count 14%. First full session after the report: Thu Dec 3.",
+    "Market: Nasdaq-100 -0.6%, tech the weakest sector as defensives led (Unusual Whales)."
+  ],
+  "sources": [
+    {"url": "https://finance.yahoo.com/markets/article/salesforce-stock-falls-sharply-after-q4-revenue-profit-guidance-miss-estimates-211629593.html", "title": "Salesforce stock falls sharply after Q4 revenue, profit guidance miss estimates", "published": "Dec 2, 2026"},
+    {"url": "https://stockanalysis.com/news/crm-q3-fy2027-earnings-weak-forecast/", "title": "Salesforce's Q3 revenue grows 13% to $11.6B, but a weak Q4 forecast sends shares down 10%", "published": "Dec 2, 2026"},
+    {"url": "https://www.sec.gov/Archives/edgar/data/0001108524/000110852426000258/crm-q3fy27xexhibit991.htm", "title": "Salesforce Q3 FY27 results (8-K Exhibit 99.1)", "published": "Dec 2, 2026"},
+    {"url": "https://unusualwhales.com/news/stock-market-close-mongodb-slides-defensives-lead-2026-12-02", "title": "Defensive stocks lift the Dow tracker as MongoDB sinks 19.4%", "published": "Dec 2, 2026"}
+  ],
+  "reel": "plans/daily/2026-12-02.json"
+}
