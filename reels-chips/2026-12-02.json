@@ -1,0 +1,132 @@
+{
+  "video": "reels-chips/2026-12-02.mp4",
+  "caption": "Nvidia stock fell 3.16% on Wednesday after lawmakers said CEO Jensen Huang admitted under oath that some Nvidia chips had been diverted to China, reversing his 2025 \"no evidence\" stance.\nBloomberg reports the Justice Department subpoenaed Nvidia as a witness, not a target, in chip-smuggling probes. Huang testifies in public before the Senate Banking Committee on Thursday, Dec 3.\n\nGet this week's five, free every Saturday → link in bio.\n\n#nvidia #nvda #nvdastock #semiconductors #chipstocks\n\nSources: StockTitan (Dec 2), The Motley Fool (Dec 2), StockAnalysis (Dec 2), Yahoo Finance (Dec 2), Finwire (Dec 2). Not investment advice.",
+  "posted": null,
+  "meta": {
+    "plan": "plans/chips/2026-12-02.json",
+    "id": "chips-2026-12-02",
+    "kind": "daily",
+    "title": "Nvidia −3.2%: the China chip admission",
+    "structure": "myth vs fact (2025 'no evidence' vs Dec 1 'some diverted')",
+    "hookFamily": "belief break (the denial is over)",
+    "hookFamilyMain": "belief",
+    "music": "tense",
+    "opening": "open.illustration",
+    "hookVoice": "Nvidia lost 3.2%.",
+    "hookCaption": "−$120B in one day.",
+    "hookScore": 57.199999999999996,
+    "scriptScore": 100,
+    "scenes": [
+      "open.illustration",
+      "headline",
+      "counter",
+      "causeChain",
+      "versus",
+      "illustration",
+      "counter",
+      "calendarCta",
+      "endCard"
+    ],
+    "illustrations": 2,
+    "portrait": false,
+    "endCard": "save",
+    "seconds": 27.967,
+    "timing": "narrated",
+    "timeline": [
+      {
+        "i": 0,
+        "type": "open.illustration",
+        "from": 0,
+        "to": 1.567,
+        "voice": "Nvidia lost 3.2%.",
+        "caption": "−$120B in one day."
+      },
+      {
+        "i": 1,
+        "type": "headline",
+        "from": 1.567,
+        "to": 2.8,
+        "voice": "Huang's denial: no more.",
+        "caption": "The denial is over."
+      },
+      {
+        "i": 2,
+        "type": "counter",
+        "from": 2.8,
+        "to": 5.933,
+        "voice": "That erased about $120 billion since Tuesday's close.",
+        "caption": "About −$120B erased."
+      },
+      {
+        "i": 3,
+        "type": "causeChain",
+        "from": 5.933,
+        "to": 8.8,
+        "voice": "Because lawmakers say Huang admitted under oath some chips reached China.",
+        "caption": "Some chips reached China."
+      },
+      {
+        "i": 4,
+        "type": "versus",
+        "from": 8.8,
+        "to": 11.6,
+        "voice": "In 2025, he said there was no evidence of chip diversion.",
+        "caption": "Then: \"no evidence.\""
+      },
+      {
+        "i": 5,
+        "type": "illustration",
+        "from": 11.6,
+        "to": 14.467,
+        "voice": "Bloomberg reports the Justice Department subpoenaed Nvidia as a witness.",
+        "caption": "DOJ subpoena: a witness."
+      },
+      {
+        "i": 6,
+        "type": "counter",
+        "from": 14.467,
+        "to": 17.8,
+        "voice": "Still, Nvidia's forecast already counts zero data-center sales from China.",
+        "caption": "China already $0 in forecast."
+      },
+      {
+        "i": 7,
+        "type": "calendarCta",
+        "from": 17.8,
+        "to": 21.967,
+        "voice": "Nvidia's $120 billion drop since Tuesday faces Huang's Senate hearing Thursday.",
+        "caption": "Senate hearing: Dec 3."
+      },
+      {
+        "i": 8,
+        "type": "endCard",
+        "from": 21.967,
+        "to": 27.967,
+        "voice": "Save this one. All five numbers, free every Saturday.",
+        "caption": ""
+      }
+    ],
+    "narrator": "af_heart",
+    "drawingStyle": "hatch",
+    "account": "@5beforemonday",
+    "palette": "editorial",
+    "openingLayout": "flip",
+    "firstFrameFix": true,
+    "blocks": {
+      "lead": true,
+      "leadNumbers": [
+        "120",
+        "2212",
+        "22123.16%"
+      ],
+      "loops": [
+        7
+      ],
+      "loop1": false,
+      "loop2": true,
+      "saveCard": true
+    },
+    "ab": null,
+    "trial": null
+  }
+}
