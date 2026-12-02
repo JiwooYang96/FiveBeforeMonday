@@ -1,0 +1,134 @@
+{
+  "video": "reels/2026-12-02.mp4",
+  "caption": "Salesforce stock sank about 10.5% after hours on Wednesday, to $172.12 from a $192.37 close, after its fourth-quarter forecast came in below Wall Street estimates.\nThe quarter itself beat: sales rose 13% to $11.63 billion. But Salesforce guided next quarter to $12.14-12.29 billion (analysts expected $12.34 billion) and booked sales growth (cRPO) to about 9%, down from 14%. Shares were already down about 27% this year on worries that AI could hurt software sellers. It did raise its full-year profit forecast.\n\nThe full why, with charts, lands Sunday for members → link in bio.\n\n#salesforce #crm #salesforcestock #earnings #techstocks\n\nSources: Yahoo Finance (Dec 2), StockAnalysis (Dec 2), Salesforce Q3 FY27 results release (Dec 2), Unusual Whales (Dec 2). Not investment advice.",
+  "posted": null,
+  "meta": {
+    "plan": "plans/daily/2026-12-02.json",
+    "id": "2026-12-02",
+    "kind": "daily",
+    "title": "Salesforce −10.5% after hours as its Q4 forecast misses despite a Q3 beat",
+    "structure": "timeline (the close, the results, the forecast, the drop, Thursday)",
+    "hookFamily": "number + cause (beat, but the forecast missed)",
+    "hookFamilyMain": "number",
+    "music": "tense",
+    "opening": "open.illustration",
+    "hookVoice": "Salesforce sank 10% after-hours.",
+    "hookCaption": "Beat, then −10%.",
+    "hookScore": 45.199999999999996,
+    "scriptScore": 100,
+    "scenes": [
+      "open.illustration",
+      "versus",
+      "timeline",
+      "causeChain",
+      "counter",
+      "illustration",
+      "priceSlam",
+      "calendarCta",
+      "endCard"
+    ],
+    "illustrations": 2,
+    "portrait": false,
+    "endCard": "save",
+    "seconds": 29.333,
+    "timing": "narrated",
+    "timeline": [
+      {
+        "i": 0,
+        "type": "open.illustration",
+        "from": 0,
+        "to": 1.567,
+        "voice": "Salesforce sank 10% after-hours.",
+        "caption": "Beat, then −10%."
+      },
+      {
+        "i": 1,
+        "type": "versus",
+        "from": 1.567,
+        "to": 2.9,
+        "voice": "It beat. The forecast didn't.",
+        "caption": "Beat now. Miss next."
+      },
+      {
+        "i": 2,
+        "type": "timeline",
+        "from": 2.9,
+        "to": 7.067,
+        "voice": "Shares fell from $192 at the close to $172 after hours.",
+        "caption": "$192 to $172."
+      },
+      {
+        "i": 3,
+        "type": "causeChain",
+        "from": 7.067,
+        "to": 9.833,
+        "voice": "It fell because next quarter's sales forecast came in below estimates.",
+        "caption": "The forecast missed."
+      },
+      {
+        "i": 4,
+        "type": "counter",
+        "from": 9.833,
+        "to": 13.267,
+        "voice": "It now expects contracted sales growth of 9%, down from 14%.",
+        "caption": "Growth 14% → 9%."
+      },
+      {
+        "i": 5,
+        "type": "illustration",
+        "from": 13.267,
+        "to": 16.533,
+        "voice": "Shares were down 27% this year on fears AI could hurt software.",
+        "caption": "Already −27% this year."
+      },
+      {
+        "i": 6,
+        "type": "priceSlam",
+        "from": 16.533,
+        "to": 20.533,
+        "voice": "Still, it raised its full-year profit forecast to $17.33 a share.",
+        "caption": "Still, profit outlook up."
+      },
+      {
+        "i": 7,
+        "type": "calendarCta",
+        "from": 20.533,
+        "to": 23.333,
+        "voice": "The 10% drop faces its first full trading day on Thursday.",
+        "caption": "−10% meets Thursday."
+      },
+      {
+        "i": 8,
+        "type": "endCard",
+        "from": 23.333,
+        "to": 29.333,
+        "voice": "Save this one. All five numbers, free every Saturday.",
+        "caption": ""
+      }
+    ],
+    "narrator": "af_heart",
+    "drawingStyle": "hatch",
+    "account": "@fivebeforemonday",
+    "palette": "broadsheet",
+    "openingLayout": "stack",
+    "firstFrameFix": true,
+    "blocks": {
+      "lead": true,
+      "leadNumbers": [
+        "$172",
+        "$172.12",
+        "$192",
+        "$192.37",
+        "221210.5%"
+      ],
+      "loops": [
+        7
+      ],
+      "loop1": false,
+      "loop2": true,
+      "saveCard": true
+    },
+    "ab": null,
+    "trial": null
+  }
+}
