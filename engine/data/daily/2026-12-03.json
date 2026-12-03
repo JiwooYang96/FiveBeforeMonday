@@ -1,0 +1,22 @@
+{
+  "date": "2026-12-03",
+  "lead": "CrowdStrike jumped 13.5% to $271.62 and bitcoin fell to a two-year low after US security agencies said AI companies had found weaknesses in some encryption in use today and urged a faster move to post-quantum cryptography.",
+  "ticker": "CRWD",
+  "move": "+13.5%",
+  "why": [
+    "A Dec 2 joint statement by the NSA, CISA and the White House Office of the National Cyber Director said AI companies disclosed discoveries affecting some cryptography in use and urged organizations to accelerate the shift to post-quantum cryptography (Motley Fool, FinanceFeeds, CBS News).",
+    "Eight tech companies (Amazon, Anthropic, Apple, Cloudflare, Google, Microsoft, OpenAI, Oracle) backed federal post-quantum standards and urged migration as soon as possible; investors bet on a multi-year security upgrade cycle (TD Cowen via 24/7 Wall St.). Peers: Palo Alto +14.17%, Zscaler +14.27%, Cloudflare +13.23%, Fortinet +11.32% (Motley Fool).",
+    "Same warning, opposite move: bitcoin fell about 12% in 24 hours to roughly $52,100, a two-year low, on fears its cryptography could be exposed; Strategy, Coinbase and Circle fell (Motley Fool, CBS News/CoinDesk, Yahoo Finance).",
+    "Turn: the agencies said the findings do not present an immediate and widespread threat; Cloudflare researchers said breaking the methods would need billions of logical qubits vs thousands today (Motley Fool). Valuations are high (CRWD ~43x annualized sales). Next: Fed decision Dec 9, a hike priced in (24/7 Wall St.).",
+    "Market: S&P 500 +0.06% to 7,405.98, Nasdaq +0.34%, Dow -0.20%; Nvidia -0.76% ahead of Huang's Senate testimony (Yahoo Finance)."
+  ],
+  "sources": [
+    {"url": "https://www.fool.com/investing/2026/12/03/one-government-warning-sent-cybersecurity-stocks-surging-and-bitcoin-plunging-more-than-10-here-s-what-investors-should-do/", "title": "One Government Warning Sent Cybersecurity Stocks Surging and Bitcoin Plunging More Than 10%", "published": "Dec 3, 2026"},
+    {"url": "https://247wallst.com/investing/2026/12/03/michael-burry-said-hed-short-palo-alto-it-jumped-16-on-the-encryption-push-while-crowdstrike-and-cloudflare-surged-15/", "title": "Michael Burry Said He'd Short Palo Alto. It Jumped 16% on the Encryption Push", "published": "Dec 3, 2026"},
+    {"url": "https://news.jkn.co.kr/editions/english/post/1143639", "title": "CrowdStrike Jumps Nearly 13 Percent as Encryption Demand Surges", "published": "Dec 3, 2026"},
+    {"url": "https://www.cbsnews.com/news/bitcoin-cryptography-ai-nsa-warning/", "title": "Bitcoin is tanking amid rising quantum computing risks. Here's why.", "published": "Dec 3, 2026"},
+    {"url": "https://financefeeds.com/crowdstrike-stock-surges-13-as-nsa-encryption-warning-lifts-cloudflare-palo-alto/", "title": "CrowdStrike Stock Jumps 13% on NSA Encryption Warning", "published": "Dec 3, 2026"},
+    {"url": "https://finance.yahoo.com/markets/live/stock-market-today-thursday-december-3-dow-sp-500-nasdaq-crypto-encryption-135336408.html", "title": "Stock market today: Dow slips, S&P 500 and Nasdaq edge higher", "published": "Dec 3, 2026"}
+  ],
+  "reel": "plans/daily/2026-12-03.json"
+}
