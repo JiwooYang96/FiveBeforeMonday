@@ -1,0 +1,133 @@
+{
+  "video": "reels-chips/2026-12-03.mp4",
+  "caption": "Micron stock jumped about 7% on Thursday after Goldman Sachs upgraded the memory chipmaker to Buy from Neutral, calling it mispriced after a roughly 40% slide from its high.\nGoldman expects AI servers to keep DRAM supply tight through 2027, but cut its price target to $1,100 from $1,250 and flagged 2028 demand as a risk. Micron reports earnings Dec 17.\n\nGet this week's five, free every Saturday → link in bio.\n\n#micron #mu #memorychips #semiconductors #chipstocks\n\nSources: The Motley Fool (Dec 3), Yahoo Finance (Dec 3), Parameter (Dec 3), TipRanks (Dec 3). Not investment advice.",
+  "posted": null,
+  "meta": {
+    "plan": "plans/chips/2026-12-03.json",
+    "id": "chips-2026-12-03",
+    "kind": "daily",
+    "title": "Micron +7%: Goldman says buy",
+    "structure": "what-happens-next (the call, the catch, the earnings test)",
+    "hookFamily": "number + stake (the upgrade)",
+    "hookFamilyMain": "number",
+    "music": "lift",
+    "opening": "open.logo",
+    "hookVoice": "Micron jumped 7%.",
+    "hookCaption": "+7% on one call.",
+    "hookScore": 42.8,
+    "scriptScore": 100,
+    "scenes": [
+      "open.logo",
+      "headline",
+      "counter",
+      "causeChain",
+      "counter",
+      "priceSlam",
+      "illustration",
+      "calendarCta",
+      "endCard"
+    ],
+    "illustrations": 1,
+    "portrait": false,
+    "endCard": "save",
+    "seconds": 26.9,
+    "timing": "narrated",
+    "timeline": [
+      {
+        "i": 0,
+        "type": "open.logo",
+        "from": 0,
+        "to": 1.467,
+        "voice": "Micron jumped 7%.",
+        "caption": "+7% on one call."
+      },
+      {
+        "i": 1,
+        "type": "headline",
+        "from": 1.467,
+        "to": 3.033,
+        "voice": "Goldman: buy. But risk remains.",
+        "caption": "Goldman says buy."
+      },
+      {
+        "i": 2,
+        "type": "counter",
+        "from": 3.033,
+        "to": 5.2,
+        "voice": "That came after a 40% slide from its June high.",
+        "caption": "After a −40% slide."
+      },
+      {
+        "i": 3,
+        "type": "causeChain",
+        "from": 5.2,
+        "to": 8.233,
+        "voice": "Goldman expects AI servers to keep memory scarce through 2027.",
+        "caption": "Memory stays scarce."
+      },
+      {
+        "i": 4,
+        "type": "counter",
+        "from": 8.233,
+        "to": 11.633,
+        "voice": "Its $1,100 target sits 53% above Wednesday's close.",
+        "caption": "Target: +53% away."
+      },
+      {
+        "i": 5,
+        "type": "priceSlam",
+        "from": 11.633,
+        "to": 14.4,
+        "voice": "Still, Goldman cut that target from $1,250.",
+        "caption": "But the target fell."
+      },
+      {
+        "i": 6,
+        "type": "illustration",
+        "from": 14.4,
+        "to": 17.633,
+        "voice": "It warns new factories and uncertain 2028 demand remain a risk.",
+        "caption": "The risk: 2028."
+      },
+      {
+        "i": 7,
+        "type": "calendarCta",
+        "from": 17.633,
+        "to": 20.9,
+        "voice": "Micron's 7% bounce since Wednesday faces earnings, December 17.",
+        "caption": "Earnings: Dec 17."
+      },
+      {
+        "i": 8,
+        "type": "endCard",
+        "from": 20.9,
+        "to": 26.9,
+        "voice": "Save this one. All five numbers, free every Saturday.",
+        "caption": ""
+      }
+    ],
+    "narrator": "bf_emma",
+    "drawingStyle": "pencil",
+    "account": "@5beforemonday",
+    "palette": "midnight",
+    "openingLayout": null,
+    "firstFrameFix": true,
+    "blocks": {
+      "lead": true,
+      "leadNumbers": [
+        "$1255",
+        "152%",
+        "2212",
+        "40%"
+      ],
+      "loops": [
+        6
+      ],
+      "loop1": false,
+      "loop2": true,
+      "saveCard": true
+    },
+    "ab": null,
+    "trial": null
+  }
+}
