@@ -1,0 +1,141 @@
+{
+  "video": "reels/2026-12-03.mp4",
+  "caption": "CrowdStrike stock jumped 13.5% on Thursday to $271.62, and bitcoin fell to a two-year low, after the NSA, CISA and the White House cyber office said AI companies had found weaknesses in some encryption in use today.\nEight tech companies, including Apple, Microsoft, Google and Amazon, urged a move to quantum-safe encryption as soon as possible, and investors bet security firms will be paid for years of upgrades. Palo Alto, Zscaler and Cloudflare rose 13-14%. The agencies said there is no immediate, widespread threat.\n\nGet this week's five, free every Saturday → link in bio.\n\n#crowdstrike #crwd #cybersecurity #bitcoin #encryption\n\nSources: The Motley Fool (Dec 3), 24/7 Wall St. (Dec 3), JKN (Dec 3), GuruFocus (Dec 3), CBS News (Dec 3), FinanceFeeds (Dec 3). Not investment advice.",
+  "posted": null,
+  "meta": {
+    "plan": "plans/daily/2026-12-03.json",
+    "id": "2026-12-03",
+    "kind": "daily",
+    "title": "CrowdStrike +13.5% and bitcoin at a two-year low after a US warning that AI found encryption weak spots",
+    "structure": "escalation -> rehook -> open loop (one warning, two markets, the catch, the Fed test)",
+    "hookFamily": "versus flip (security stocks up, bitcoin down on the same warning)",
+    "hookFamilyMain": "versus",
+    "music": "lift",
+    "opening": "open.logo",
+    "hookVoice": "CrowdStrike jumped 13.5%.",
+    "hookCaption": "+13.5% in one day.",
+    "hookScore": 45.199999999999996,
+    "scriptScore": 100,
+    "scenes": [
+      "open.logo",
+      "counter",
+      "counter",
+      "causeChain",
+      "headline",
+      "causeChain",
+      "illustration",
+      "versus",
+      "calendarCta",
+      "endCard"
+    ],
+    "illustrations": 1,
+    "portrait": false,
+    "endCard": "save",
+    "seconds": 32.4,
+    "timing": "narrated",
+    "timeline": [
+      {
+        "i": 0,
+        "type": "open.logo",
+        "from": 0,
+        "to": 1.6,
+        "voice": "CrowdStrike jumped 13.5%.",
+        "caption": "+13.5% in one day."
+      },
+      {
+        "i": 1,
+        "type": "counter",
+        "from": 1.6,
+        "to": 3.267,
+        "voice": "One warning cost bitcoin 12%.",
+        "caption": "Bitcoin: 2-year low."
+      },
+      {
+        "i": 2,
+        "type": "counter",
+        "from": 3.267,
+        "to": 6.167,
+        "voice": "CrowdStrike added about $33 billion of value in one day.",
+        "caption": "+$33B in a day."
+      },
+      {
+        "i": 3,
+        "type": "causeChain",
+        "from": 6.167,
+        "to": 9.6,
+        "voice": "Both moved after US agencies said AI found weak spots in encryption.",
+        "caption": "AI found weak spots."
+      },
+      {
+        "i": 4,
+        "type": "headline",
+        "from": 9.6,
+        "to": 13.267,
+        "voice": "Eight tech giants, including Apple and Microsoft, urged everyone to upgrade fast.",
+        "caption": "8 tech giants: upgrade."
+      },
+      {
+        "i": 5,
+        "type": "causeChain",
+        "from": 13.267,
+        "to": 16.167,
+        "voice": "Investors bet security firms get paid for years of upgrades.",
+        "caption": "Years of upgrades."
+      },
+      {
+        "i": 6,
+        "type": "illustration",
+        "from": 16.167,
+        "to": 18.733,
+        "voice": "Bitcoin fell on fears its own digital locks could be next.",
+        "caption": "Crypto feared for its locks."
+      },
+      {
+        "i": 7,
+        "type": "versus",
+        "from": 18.733,
+        "to": 22.233,
+        "voice": "Still, cracking it needs billions of quantum bits; today's machines have thousands.",
+        "caption": "Still, no immediate threat."
+      },
+      {
+        "i": 8,
+        "type": "calendarCta",
+        "from": 22.233,
+        "to": 26.4,
+        "voice": "The 13.5% jump faces its first test: the Fed's December 9 decision.",
+        "caption": "+13.5% meets Dec 9."
+      },
+      {
+        "i": 9,
+        "type": "endCard",
+        "from": 26.4,
+        "to": 32.4,
+        "voice": "Save this one. All five numbers, free every Saturday.",
+        "caption": ""
+      }
+    ],
+    "narrator": "af_bella",
+    "drawingStyle": "riso",
+    "account": "@fivebeforemonday",
+    "palette": "broadsheet",
+    "openingLayout": null,
+    "firstFrameFix": true,
+    "blocks": {
+      "lead": true,
+      "leadNumbers": [
+        "$239.25",
+        "$271.62",
+        "$33b"
+      ],
+      "loops": [
+        8
+      ],
+      "loop1": false,
+      "loop2": true,
+      "saveCard": true
+    },
+    "ab": null,
+    "trial": null
+  }
+}
