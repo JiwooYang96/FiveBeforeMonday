@@ -1,0 +1,141 @@
+{
+  "video": "reels/2026-12-04.mp4",
+  "caption": "Oracle stock fell 9.5% on Friday and closed under $100 for the first time since 2023, after the Wall Street Journal reported OpenAI's revenue is running about $50 billion a year, nearly 20% below its own plan.\nOpenAI is the customer behind Oracle's $300 billion, five-year computing deal, about $60 billion a year on average, and Oracle has borrowed more than $125 billion to build for it. The report doesn't say OpenAI will walk away. Earnings are expected December 14.\n\nThe full why, with charts, lands Sunday for members → link in bio.\n\n#oracle #orcl #openai #aistocks #stockmarket\n\nSources: The Motley Fool (Dec 4), 24/7 Wall St. (Dec 4), Stock Titan (Dec 4), The Wall Street Journal via The Motley Fool (Dec 4), ifyouspent (Oracle earnings date). Not investment advice.",
+  "posted": null,
+  "meta": {
+    "plan": "plans/daily/2026-12-04.json",
+    "id": "2026-12-04",
+    "kind": "daily",
+    "title": "Oracle −9.5%, under $100, after a report that OpenAI's revenue is 20% short of its plan",
+    "structure": "single number (the $300 billion bet: the drop, the shortfall, the math, the catch, earnings)",
+    "hookFamily": "number + cause (the customer stumbled)",
+    "hookFamilyMain": "number",
+    "music": "tense",
+    "opening": "open.logo",
+    "hookVoice": "Oracle lost 9.5%.",
+    "hookCaption": "−9.5%, under $100.",
+    "hookScore": 57.199999999999996,
+    "scriptScore": 100,
+    "scenes": [
+      "open.logo",
+      "counter",
+      "priceSlam",
+      "causeChain",
+      "counter",
+      "compareBars",
+      "illustration",
+      "headline",
+      "calendarCta",
+      "endCard"
+    ],
+    "illustrations": 1,
+    "portrait": false,
+    "endCard": "save",
+    "seconds": 33.2,
+    "timing": "narrated",
+    "timeline": [
+      {
+        "i": 0,
+        "type": "open.logo",
+        "from": 0,
+        "to": 1.567,
+        "voice": "Oracle lost 9.5%.",
+        "caption": "−9.5%, under $100."
+      },
+      {
+        "i": 1,
+        "type": "counter",
+        "from": 1.567,
+        "to": 3.533,
+        "voice": "Its $300 billion customer stumbled.",
+        "caption": "OpenAI: 20% short."
+      },
+      {
+        "i": 2,
+        "type": "priceSlam",
+        "from": 3.533,
+        "to": 7.367,
+        "voice": "Shares closed at $97, the first close under $100 since 2023.",
+        "caption": "First close under $100 since 2023."
+      },
+      {
+        "i": 3,
+        "type": "causeChain",
+        "from": 7.367,
+        "to": 10.367,
+        "voice": "Because the Journal says OpenAI earns $50 billion a year, under plan.",
+        "caption": "OpenAI missed its plan."
+      },
+      {
+        "i": 4,
+        "type": "counter",
+        "from": 10.367,
+        "to": 14.2,
+        "voice": "In 2025, OpenAI agreed to buy $300 billion of Oracle computing.",
+        "caption": "$300B over five years."
+      },
+      {
+        "i": 5,
+        "type": "compareBars",
+        "from": 14.2,
+        "to": 17.2,
+        "voice": "That averages $60 billion a year, more than OpenAI now earns.",
+        "caption": "Owes more than it earns."
+      },
+      {
+        "i": 6,
+        "type": "illustration",
+        "from": 17.2,
+        "to": 20.667,
+        "voice": "Oracle has borrowed over $125 billion to build that capacity.",
+        "caption": "$125B borrowed to build."
+      },
+      {
+        "i": 7,
+        "type": "headline",
+        "from": 20.667,
+        "to": 23.233,
+        "voice": "Still, the report doesn't say OpenAI will walk away from the deal.",
+        "caption": "Still, no walkout."
+      },
+      {
+        "i": 8,
+        "type": "calendarCta",
+        "from": 23.233,
+        "to": 27.2,
+        "voice": "Oracle's 9.5% drop meets its first test: earnings, expected December 14.",
+        "caption": "−9.5% meets Dec 14."
+      },
+      {
+        "i": 9,
+        "type": "endCard",
+        "from": 27.2,
+        "to": 33.2,
+        "voice": "Save this one. All five numbers, free every Saturday.",
+        "caption": ""
+      }
+    ],
+    "narrator": "bf_emma",
+    "drawingStyle": "pencil",
+    "account": "@fivebeforemonday",
+    "palette": "broadsheet",
+    "openingLayout": null,
+    "firstFrameFix": true,
+    "blocks": {
+      "lead": true,
+      "leadNumbers": [
+        "$107.69",
+        "$97",
+        "$97.43"
+      ],
+      "loops": [
+        8
+      ],
+      "loop1": false,
+      "loop2": true,
+      "saveCard": true
+    },
+    "ab": null,
+    "trial": null
+  }
+}
