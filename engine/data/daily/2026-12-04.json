@@ -1,0 +1,21 @@
+{
+  "date": "2026-12-04",
+  "lead": "Oracle fell 9.5% to $97.43, its first close under $100 since 2023, after the Wall Street Journal reported OpenAI, the buyer behind Oracle's $300 billion computing deal, is running about 20% below its own revenue plan.",
+  "ticker": "ORCL",
+  "move": "-9.5%",
+  "why": [
+    "The Wall Street Journal reported OpenAI reached about $50 billion in annualized revenue in November, nearly 20% below its internal goal, partly on a weak reception for its latest model (via Motley Fool, 24/7 Wall St.).",
+    "OpenAI agreed in September 2025 to buy about $300 billion of Oracle computing over roughly five years, about $60 billion a year on average, more than its current revenue; up to $300 billion of Oracle's $664 billion backlog is tied to OpenAI (Motley Fool).",
+    "Oracle carries more than $125 billion of debt to build the capacity; its 2031 bonds hit record yields above 8.75%, and CoreWeave fell 12.2% (Motley Fool).",
+    "Turn: the report doesn't say OpenAI will walk away from its deal (Motley Fool). Oracle is down 43% this year, about 61% under its 52-week high of $250.25. Next: fiscal Q2 earnings expected Dec 14 (date given on Oracle's Sept call; not yet formally announced).",
+    "Market: chip and AI cloud stocks led a sell-off; S&P 500 -1.47% to 7,297, Nasdaq -2.37% (Motley Fool); Nvidia -7.8%, AMD -8.0% (24/7 Wall St. ticker)."
+  ],
+  "sources": [
+    {"url": "https://www.fool.com/coverage/stock-market-today/2026/12/04/stock-market-today-dec-4-oracle-falls-after-report-openai-revenue-stalled-near-usd50-billion/", "title": "Stock Market Today, Dec. 4: Oracle Falls After Report OpenAI Revenue Stalled Near $50 Billion", "published": "Dec 4, 2026"},
+    {"url": "https://www.fool.com/investing/2026/12/04/why-nvidia-oracle-micron-intel-amd-and-broadcom-all-getting-clobbered-today-and-what-it-means-for-investors/", "title": "Why Nvidia, Oracle, Micron, Intel, AMD, and Broadcom All Getting Clobbered Today", "published": "Dec 4, 2026"},
+    {"url": "https://247wallst.com/investing/2026/12/04/stock-market-today-openais-big-whiff-rattles-tech-stocks/", "title": "Stock Market Today: OpenAI's Big Whiff Rattles Tech Stocks", "published": "Dec 4, 2026"},
+    {"url": "https://www.stocktitan.net/articles/stock-market-today-live-december-4-2026", "title": "Stock Market Today Live, December 4, 2026: Chip Stocks Lead the Market Lower", "published": "Dec 4, 2026"},
+    {"url": "https://news.ifyouspent.com/en/news/oracle-earnings-what-to-watch-december-2026", "title": "Oracle earnings: what to watch, December 2026", "published": "Nov 27, 2026"}
+  ],
+  "reel": "plans/daily/2026-12-04.json"
+}
