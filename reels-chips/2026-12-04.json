@@ -1,0 +1,156 @@
+{
+  "video": "reels-chips/2026-12-04.mp4",
+  "caption": "Nvidia stock fell 7.8% on Friday to $138.81 after reports, confirmed after the close, that it will miss its quarterly 10-Q filing deadline for the first time since 2006.\nNvidia says a board probe begun Nov 8 and a re-review of disclosures delayed it, and that its financial reporting controls had material weaknesses. It found no errors in past results and expects to file within the 5-day extension.\n\nGet this week's five, free every Saturday → link in bio.\n\n#nvidia #nvda #nvidiastock #semiconductors #chipstocks\n\nSources: The Motley Fool (Dec 4), Bloomberg (Dec 4), Forbes (Dec 4), Stock Titan (Dec 4), Unbiased Headlines (Dec 4), Finimize (Dec 4). Not investment advice.",
+  "posted": null,
+  "meta": {
+    "plan": "plans/chips/2026-12-04.json",
+    "id": "chips-2026-12-04",
+    "kind": "daily",
+    "title": "Nvidia −7.8%: the late filing",
+    "structure": "build-up (why it's late, what it admitted, what's next)",
+    "hookFamily": "number + record (first missed deadline since 2006)",
+    "hookFamilyMain": "number",
+    "music": "tense",
+    "opening": "open.breaking",
+    "hookVoice": "Nvidia lost 7.8%.",
+    "hookCaption": "−7.8% in one day.",
+    "hookScore": 57.199999999999996,
+    "scriptScore": 100,
+    "scenes": [
+      "open.breaking",
+      "stampList",
+      "counter",
+      "chapters",
+      "causeChain",
+      "chapters",
+      "illustration",
+      "counter",
+      "chapters",
+      "calendarCta",
+      "endCard"
+    ],
+    "illustrations": 1,
+    "portrait": false,
+    "endCard": "save",
+    "seconds": 30.067,
+    "timing": "narrated",
+    "timeline": [
+      {
+        "i": 0,
+        "type": "open.breaking",
+        "from": 0,
+        "to": 1.567,
+        "voice": "Nvidia lost 7.8%.",
+        "caption": "−7.8% in one day."
+      },
+      {
+        "i": 1,
+        "type": "stampList",
+        "from": 1.567,
+        "to": 3.333,
+        "voice": "First missed deadline since 2006.",
+        "caption": "First since 2006."
+      },
+      {
+        "i": 2,
+        "type": "counter",
+        "from": 3.333,
+        "to": 6.733,
+        "voice": "That erased about $300 billion, after reports of a delayed filing.",
+        "caption": "−$300B of value."
+      },
+      {
+        "i": 3,
+        "type": "chapters",
+        "from": 6.733,
+        "to": 8.533,
+        "voice": "The drop came in three parts.",
+        "caption": "Three parts."
+      },
+      {
+        "i": 4,
+        "type": "causeChain",
+        "from": 8.533,
+        "to": 11.9,
+        "voice": "Nvidia says a board probe since November 8 means disclosures need review.",
+        "caption": "A board probe."
+      },
+      {
+        "i": 5,
+        "type": "chapters",
+        "from": 11.9,
+        "to": 13.7,
+        "voice": "Then came the admission.",
+        "caption": "Then the admission."
+      },
+      {
+        "i": 6,
+        "type": "illustration",
+        "from": 13.7,
+        "to": 16.367,
+        "voice": "After the close, it said checks on its own reporting had failed.",
+        "caption": "Its checks failed."
+      },
+      {
+        "i": 7,
+        "type": "counter",
+        "from": 16.367,
+        "to": 19.1,
+        "voice": "Still, it found no errors in past results, and sales doubled.",
+        "caption": "Still: sales +103%."
+      },
+      {
+        "i": 8,
+        "type": "chapters",
+        "from": 19.1,
+        "to": 20.9,
+        "voice": "Now, the clock.",
+        "caption": "What comes next."
+      },
+      {
+        "i": 9,
+        "type": "calendarCta",
+        "from": 20.9,
+        "to": 24.067,
+        "voice": "Nvidia's first late filing since 2006 is due by December 9.",
+        "caption": "Due by Dec 9."
+      },
+      {
+        "i": 10,
+        "type": "endCard",
+        "from": 24.067,
+        "to": 30.067,
+        "voice": "Save this one. All five numbers, free every Saturday.",
+        "caption": ""
+      }
+    ],
+    "narrator": "af_heart",
+    "drawingStyle": "hatch",
+    "account": "@5beforemonday",
+    "palette": "broadsheet",
+    "openingLayout": null,
+    "firstFrameFix": true,
+    "blocks": {
+      "lead": true,
+      "leadNumbers": [
+        "$138.81",
+        "$3.94t",
+        "$300b",
+        "2212",
+        "22127.8%",
+        "300"
+      ],
+      "loops": [
+        4,
+        6,
+        8,
+        9
+      ],
+      "loop1": true,
+      "loop2": true,
+      "saveCard": true
+    },
+    "ab": null,
+    "trial": null
+  }
+}
