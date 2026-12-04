@@ -1,0 +1,1029 @@
+{
+  "snapshot": {
+    "as_of": "2026-12-04",
+    "week_start": "2026-11-30",
+    "week_end": "2026-12-04",
+    "stocks": {
+      "NVDA": {
+        "name": "Nvidia",
+        "close": 138.81,
+        "close_date": "2026-12-04",
+        "prev_week_close": 150.49,
+        "week_pct": -7.76,
+        "day_pct": -7.81,
+        "month_pct": -30.64,
+        "high_52w": 239.24,
+        "high_52w_date": "2026-10-06",
+        "from_high_pct": -41.98,
+        "week_closes": [
+          [
+            "2026-11-30",
+            152.55
+          ],
+          [
+            "2026-12-01",
+            156.67
+          ],
+          [
+            "2026-12-02",
+            151.72
+          ],
+          [
+            "2026-12-03",
+            150.57
+          ],
+          [
+            "2026-12-04",
+            138.81
+          ]
+        ],
+        "shares": 24100000000,
+        "shares_date": "2026-08-21",
+        "market_cap": 3345321000000
+      },
+      "AAPL": {
+        "name": "Apple",
+        "close": 345.87,
+        "close_date": "2026-12-04",
+        "prev_week_close": 358.54,
+        "week_pct": -3.53,
+        "day_pct": -0.28,
+        "month_pct": -1.04,
+        "high_52w": 358.54,
+        "high_52w_date": "2026-11-27",
+        "from_high_pct": -3.53,
+        "week_closes": [
+          [
+            "2026-11-30",
+            354.0
+          ],
+          [
+            "2026-12-01",
+            351.19
+          ],
+          [
+            "2026-12-02",
+            350.95
+          ],
+          [
+            "2026-12-03",
+            346.85
+          ],
+          [
+            "2026-12-04",
+            345.87
+          ]
+        ],
+        "shares": 14532182000,
+        "shares_date": "2026-10-23",
+        "market_cap": 5026245788340
+      },
+      "MSFT": {
+        "name": "Microsoft",
+        "close": 450.0,
+        "close_date": "2026-12-04",
+        "prev_week_close": 492.85,
+        "week_pct": -8.69,
+        "day_pct": -3.66,
+        "month_pct": -19.04,
+        "high_52w": 555.8,
+        "high_52w_date": "2026-11-04",
+        "from_high_pct": -19.04,
+        "week_closes": [
+          [
+            "2026-11-30",
+            487.2
+          ],
+          [
+            "2026-12-01",
+            475.46
+          ],
+          [
+            "2026-12-02",
+            476.54
+          ],
+          [
+            "2026-12-03",
+            467.11
+          ],
+          [
+            "2026-12-04",
+            450.0
+          ]
+        ],
+        "shares": 7426194552,
+        "shares_date": "2026-10-22",
+        "market_cap": 3341787548400
+      },
+      "GOOGL": {
+        "name": "Alphabet",
+        "close": 285.39,
+        "close_date": "2026-12-04",
+        "prev_week_close": 274.96,
+        "week_pct": 3.79,
+        "day_pct": -2.17,
+        "month_pct": -1.23,
+        "high_52w": 402.62,
+        "high_52w_date": "2026-05-13",
+        "from_high_pct": -29.12,
+        "week_closes": [
+          [
+            "2026-11-30",
+            295.16
+          ],
+          [
+            "2026-12-01",
+            299.98
+          ],
+          [
+            "2026-12-02",
+            291.63
+          ],
+          [
+            "2026-12-03",
+            291.71
+          ],
+          [
+            "2026-12-04",
+            285.39
+          ]
+        ]
+      },
+      "AMZN": {
+        "name": "Amazon",
+        "close": 254.52,
+        "close_date": "2026-12-04",
+        "prev_week_close": 254.12,
+        "week_pct": 0.16,
+        "day_pct": -1.65,
+        "month_pct": -4.33,
+        "high_52w": 284.02,
+        "high_52w_date": "2026-08-03",
+        "from_high_pct": -10.39,
+        "week_closes": [
+          [
+            "2026-11-30",
+            258.74
+          ],
+          [
+            "2026-12-01",
+            262.48
+          ],
+          [
+            "2026-12-02",
+            262.47
+          ],
+          [
+            "2026-12-03",
+            258.78
+          ],
+          [
+            "2026-12-04",
+            254.52
+          ]
+        ],
+        "shares": 10813138306,
+        "shares_date": "2026-10-21",
+        "market_cap": 2752159961643
+      },
+      "META": {
+        "name": "Meta",
+        "close": 625.7,
+        "close_date": "2026-12-04",
+        "prev_week_close": 628.96,
+        "week_pct": -0.52,
+        "day_pct": -0.29,
+        "month_pct": -0.68,
+        "high_52w": 777.59,
+        "high_52w_date": "2026-09-24",
+        "from_high_pct": -19.53,
+        "week_closes": [
+          [
+            "2026-11-30",
+            633.47
+          ],
+          [
+            "2026-12-01",
+            647.97
+          ],
+          [
+            "2026-12-02",
+            646.3
+          ],
+          [
+            "2026-12-03",
+            627.51
+          ],
+          [
+            "2026-12-04",
+            625.7
+          ]
+        ]
+      },
+      "AVGO": {
+        "name": "Broadcom",
+        "close": 317.18,
+        "close_date": "2026-12-04",
+        "prev_week_close": 312.34,
+        "week_pct": 1.55,
+        "day_pct": -7.82,
+        "month_pct": -2.55,
+        "high_52w": 481.57,
+        "high_52w_date": "2026-06-02",
+        "from_high_pct": -34.14,
+        "week_closes": [
+          [
+            "2026-11-30",
+            324.3
+          ],
+          [
+            "2026-12-01",
+            341.86
+          ],
+          [
+            "2026-12-02",
+            340.36
+          ],
+          [
+            "2026-12-03",
+            344.08
+          ],
+          [
+            "2026-12-04",
+            317.18
+          ]
+        ],
+        "shares": 4773629865,
+        "shares_date": "2026-08-28",
+        "market_cap": 1514099920581
+      },
+      "TSLA": {
+        "name": "Tesla",
+        "close": 410.65,
+        "close_date": "2026-12-04",
+        "prev_week_close": 400.0,
+        "week_pct": 2.66,
+        "day_pct": -3.32,
+        "month_pct": 6.61,
+        "high_52w": 489.88,
+        "high_52w_date": "2025-12-16",
+        "from_high_pct": -16.17,
+        "week_closes": [
+          [
+            "2026-11-30",
+            413.73
+          ],
+          [
+            "2026-12-01",
+            424.46
+          ],
+          [
+            "2026-12-02",
+            424.59
+          ],
+          [
+            "2026-12-03",
+            424.76
+          ],
+          [
+            "2026-12-04",
+            410.65
+          ]
+        ],
+        "shares": 3952757946,
+        "shares_date": "2026-10-15",
+        "market_cap": 1623200050525
+      }
+    },
+    "indices": {
+      "^NDX": {
+        "name": "Nasdaq-100",
+        "close": 26895.39,
+        "close_date": "2026-12-04",
+        "prev_week_close": 26726.39,
+        "week_pct": 0.63,
+        "day_pct": -2.59,
+        "month_pct": -5.42,
+        "high_52w": 31224.47,
+        "high_52w_date": "2026-10-06",
+        "from_high_pct": -13.86,
+        "week_closes": [
+          [
+            "2026-11-30",
+            27065.43
+          ],
+          [
+            "2026-12-01",
+            27523.77
+          ],
+          [
+            "2026-12-02",
+            27367.56
+          ],
+          [
+            "2026-12-03",
+            27610.99
+          ],
+          [
+            "2026-12-04",
+            26895.39
+          ]
+        ]
+      },
+      "^GSPC": {
+        "name": "S&P 500",
+        "close": 7297.07,
+        "close_date": "2026-12-04",
+        "prev_week_close": 7297.49,
+        "week_pct": -0.01,
+        "day_pct": -1.47,
+        "month_pct": -5.09,
+        "high_52w": 7818.93,
+        "high_52w_date": "2026-10-06",
+        "from_high_pct": -6.67,
+        "week_closes": [
+          [
+            "2026-11-30",
+            7344.73
+          ],
+          [
+            "2026-12-01",
+            7404.2
+          ],
+          [
+            "2026-12-02",
+            7401.26
+          ],
+          [
+            "2026-12-03",
+            7405.98
+          ],
+          [
+            "2026-12-04",
+            7297.07
+          ]
+        ]
+      },
+      "^SOX": {
+        "name": "Chip index (SOX)",
+        "close": 9362.48,
+        "close_date": "2026-12-04",
+        "prev_week_close": 9186.71,
+        "week_pct": 1.91,
+        "day_pct": -6.4,
+        "month_pct": -8.82,
+        "high_52w": 14634.72,
+        "high_52w_date": "2026-06-22",
+        "from_high_pct": -36.03,
+        "week_closes": [
+          [
+            "2026-11-30",
+            9438.71
+          ],
+          [
+            "2026-12-01",
+            9883.19
+          ],
+          [
+            "2026-12-02",
+            9626.8
+          ],
+          [
+            "2026-12-03",
+            10002.29
+          ],
+          [
+            "2026-12-04",
+            9362.48
+          ]
+        ]
+      }
+    },
+    "sources": [
+      "Yahoo Finance",
+      "SEC EDGAR (shares outstanding)"
+    ]
+  },
+  "research_dropped": [],
+  "evidence": [
+    {
+      "id": "E1",
+      "tag": "STORY",
+      "date": null,
+      "text": "Nvidia fell 7.81% on Friday, Dec. 4, to close at $138.81 after Semafor reported it would miss the deadline for its quarterly 10-Q filing, on the same day a WSJ report said OpenAI is trailing its revenue targets.",
+      "sources": [
+        {
+          "url": "https://www.fool.com/coverage/stock-market-today/2026/12/04/stock-market-today-dec-4-nvidia-stock-sinks-8-as-sec-filing-fears-spark-a-semiconductor-sell-off/",
+          "title": "Stock Market Today, Dec. 4: Nvidia Stock Sinks 8% as SEC Filing Fears Spark a Semiconductor Sell-Off (Motley Fool)",
+          "cited_text": "shares fell 7.81% on Friday, Dec. 4, closing at $138.81",
+          "outlet": "fool.com",
+          "page_age": "Dec 4, 2026",
+          "verified": true
+        },
+        {
+          "url": "https://finance.yahoo.com/markets/stocks/articles/why-nvidia-stock-just-dropped-174502840.html",
+          "title": "Why Nvidia Stock Just Dropped Again (Motley Fool via Yahoo Finance)",
+          "cited_text": "Friday is the official deadline, but Semafor reported this morning that Nvidia is expected to miss it.",
+          "outlet": "finance.yahoo.com",
+          "page_age": "Dec 4, 2026",
+          "verified": true
+        }
+      ]
+    },
+    {
+      "id": "E2",
+      "tag": "CAUSE",
+      "date": null,
+      "text": "In its late-filing notice, Nvidia said it could not complete the 10-Q on time and that it identified material weaknesses in internal control over financial reporting.",
+      "sources": [
+        {
+          "url": "https://www.tipranks.com/news/company-announcements/nvidia-reports-delay-in-quarterly-filing-amid-reviews",
+          "title": "Nvidia Reports Delay in Quarterly Filing Amid Reviews (TipRanks)",
+          "cited_text": "identified material weaknesses in internal control over financial reporting",
+          "outlet": "tipranks.com",
+          "page_age": "Dec 4, 2026",
+          "verified": null
+        }
+      ]
+    },
+    {
+      "id": "E3",
+      "tag": "CAUSE",
+      "date": null,
+      "text": "Nvidia said the delay follows an independent board investigation begun Nov. 8 into executive relationships, and that it is also re-evaluating controlled-product shipments in Taiwan for compliance with US rules.",
+      "sources": [
+        {
+          "url": "https://www.tipranks.com/news/company-announcements/nvidia-reports-delay-in-quarterly-filing-amid-reviews",
+          "title": "Nvidia Reports Delay in Quarterly Filing Amid Reviews (TipRanks)",
+          "cited_text": "an independent Board investigation, begun November 8 after media reports, into executive relationships",
+          "outlet": "tipranks.com",
+          "page_age": "Dec 4, 2026",
+          "verified": null
+        },
+        {
+          "url": "https://www.tipranks.com/news/company-announcements/nvidia-reports-delay-in-quarterly-filing-amid-reviews",
+          "title": "Nvidia Reports Delay in Quarterly Filing Amid Reviews (TipRanks)",
+          "cited_text": "re-evaluating controlled-product shipments in Taiwan for compliance with U.S. rules",
+          "outlet": "tipranks.com",
+          "page_age": "Dec 4, 2026",
+          "verified": null
+        }
+      ]
+    },
+    {
+      "id": "E4",
+      "tag": "CONTEXT",
+      "date": null,
+      "text": "Nvidia said it intends to file the 10-Q within the extension period; SEC rules allow a five-calendar-day extension.",
+      "sources": [
+        {
+          "url": "https://www.tipranks.com/news/company-announcements/nvidia-reports-delay-in-quarterly-filing-amid-reviews",
+          "title": "Nvidia Reports Delay in Quarterly Filing Amid Reviews (TipRanks)",
+          "cited_text": "intends to file its Form 10-Q (Quarter Report) within the extension period allowed under the late-filing rules",
+          "outlet": "tipranks.com",
+          "page_age": "Dec 4, 2026",
+          "verified": null
+        }
+      ]
+    },
+    {
+      "id": "E5",
+      "tag": "CAUSE",
+      "date": null,
+      "text": "The Wall Street Journal reported that OpenAI ended November at about $50 billion in annualized revenue, nearly 20% below its internal fourth-quarter target.",
+      "sources": [
+        {
+          "url": "https://www.tipranks.com/news/u-s-tech-stocks-fall-amid-nvidia-turmoil-and-report-on-openais-q4-revenue-weakness",
+          "title": "U.S. Tech Stocks Fall amid Nvidia Turmoil and Report on OpenAI's Q4 Revenue Weakness (TipRanks)",
+          "cited_text": "OpenAI's annualized revenue stood at around $50 billion at the end of November, nearly 20% below its internal Q4 target.",
+          "outlet": "tipranks.com",
+          "page_age": "Dec 4, 2026",
+          "verified": null
+        },
+        {
+          "url": "https://finance.yahoo.com/markets/stocks/articles/nvidia-sinks-8-report-openai-162438770.html",
+          "title": "Nvidia Sinks 8% on Report OpenAI Revenue Stalled Nearly 20% Below Target (TIKR via Yahoo Finance)",
+          "cited_text": "OpenAI ended November with about $50 billion in annualized revenue, flat since September, according to the Journal.",
+          "outlet": "finance.yahoo.com",
+          "page_age": "Dec 4, 2026",
+          "verified": true
+        }
+      ]
+    },
+    {
+      "id": "E6",
+      "tag": "NUMBER",
+      "date": null,
+      "text": "According to the WSJ report, OpenAI's internal Q4 target was more than $60 billion in annualized revenue.",
+      "sources": [
+        {
+          "url": "https://parameter.io/microsoft-msft-stock-dips-as-outlook-outage-and-openai-miss-weigh-on-price/",
+          "title": "Microsoft (MSFT) Stock Dips as Outlook Outage and OpenAI Miss Weigh on Price (Parameter)",
+          "cited_text": "about 20% below its internal Q4 target of more than $60 billion",
+          "outlet": "parameter.io",
+          "page_age": "Dec 4, 2026",
+          "verified": true
+        }
+      ]
+    },
+    {
+      "id": "E7",
+      "tag": "CAUSE",
+      "date": null,
+      "text": "At a Senate Banking Committee hearing on Thursday, Dec. 3, Jensen Huang apologized, saying he fell short of Nvidia's standards, and admitted that computers with Nvidia chips are being smuggled.",
+      "sources": [
+        {
+          "url": "https://www.pbs.org/newshour/politics/3-takeaways-from-nvidia-ceo-jensen-huangs-senate-testimony",
+          "title": "3 takeaways from Nvidia CEO Jensen Huang's Senate testimony (PBS News)",
+          "cited_text": "I fell short of the standards expected of everyone at Nvidia",
+          "outlet": "pbs.org",
+          "page_age": "Dec 3, 2026",
+          "verified": true
+        },
+        {
+          "url": "https://www.pbs.org/newshour/politics/3-takeaways-from-nvidia-ceo-jensen-huangs-senate-testimony",
+          "title": "3 takeaways from Nvidia CEO Jensen Huang's Senate testimony (PBS News)",
+          "cited_text": "computers with Nvidia chips are being smuggled",
+          "outlet": "pbs.org",
+          "page_age": "Dec 3, 2026",
+          "verified": true
+        }
+      ]
+    },
+    {
+      "id": "E8",
+      "tag": "BEAR",
+      "date": null,
+      "text": "Sen. Elizabeth Warren told Huang at the hearing: \"You lied to the public and you lied to your investors.\"",
+      "sources": [
+        {
+          "url": "https://www.pbs.org/newshour/politics/3-takeaways-from-nvidia-ceo-jensen-huangs-senate-testimony",
+          "title": "3 takeaways from Nvidia CEO Jensen Huang's Senate testimony (PBS News)",
+          "cited_text": "You lied to the public and you lied to your investors.",
+          "outlet": "pbs.org",
+          "page_age": "Dec 3, 2026",
+          "verified": null
+        }
+      ]
+    },
+    {
+      "id": "E9",
+      "tag": "NUMBER",
+      "date": null,
+      "text": "Nvidia's Friday volume was 328.9 million shares, about 69% above its three-month average of 194.3 million.",
+      "sources": [
+        {
+          "url": "https://www.fool.com/coverage/stock-market-today/2026/12/04/stock-market-today-dec-4-nvidia-stock-sinks-8-as-sec-filing-fears-spark-a-semiconductor-sell-off/",
+          "title": "Stock Market Today, Dec. 4: Nvidia Stock Sinks 8% as SEC Filing Fears Spark a Semiconductor Sell-Off (Motley Fool)",
+          "cited_text": "Trading volume surged to 328.9 million shares, approximately 69% above its three-month average of 194.3 million.",
+          "outlet": "fool.com",
+          "page_age": "Dec 4, 2026",
+          "verified": null
+        }
+      ]
+    },
+    {
+      "id": "E10",
+      "tag": "NUMBER",
+      "date": null,
+      "text": "Other chipmakers fell with Nvidia on Friday: AMD dropped 8.01% to $451.14 and Broadcom 7.82% to $317.18.",
+      "sources": [
+        {
+          "url": "https://www.fool.com/coverage/stock-market-today/2026/12/04/stock-market-today-dec-4-nvidia-stock-sinks-8-as-sec-filing-fears-spark-a-semiconductor-sell-off/",
+          "title": "Stock Market Today, Dec. 4: Nvidia Stock Sinks 8% as SEC Filing Fears Spark a Semiconductor Sell-Off (Motley Fool)",
+          "cited_text": "tumbling 8.01% to $451.14",
+          "outlet": "fool.com",
+          "page_age": "Dec 4, 2026",
+          "verified": true
+        },
+        {
+          "url": "https://www.fool.com/coverage/stock-market-today/2026/12/04/stock-market-today-dec-4-nvidia-stock-sinks-8-as-sec-filing-fears-spark-a-semiconductor-sell-off/",
+          "title": "Stock Market Today, Dec. 4: Nvidia Stock Sinks 8% as SEC Filing Fears Spark a Semiconductor Sell-Off (Motley Fool)",
+          "cited_text": "falling 7.82% to $317.18",
+          "outlet": "fool.com",
+          "page_age": "Dec 4, 2026",
+          "verified": true
+        }
+      ]
+    },
+    {
+      "id": "E11",
+      "tag": "NUMBER",
+      "date": null,
+      "text": "The Philadelphia Semiconductor index dropped 6.4% on Friday as chip stocks led the selloff.",
+      "sources": [
+        {
+          "url": "https://thecompanychronicle.com/story/stocks-close-openai-nvidia-nasdaq-chips-slide-sp-500-flat-week-december-4-2026",
+          "title": "OpenAI worries wipe out the S&P 500's week: chips drop 6.4% and the Nasdaq falls 2.4% (The Company Chronicle)",
+          "cited_text": "chips drop 6.4% and the Nasdaq falls 2.4%",
+          "outlet": "thecompanychronicle.com",
+          "page_age": "Dec 4, 2026",
+          "verified": true
+        }
+      ]
+    },
+    {
+      "id": "E12",
+      "tag": "NUMBER",
+      "date": null,
+      "text": "The S&P 500 fell 1.47% on Friday to 7,297.07, ending the week unchanged, while the Nasdaq Composite dropped 2.37% to 24,187.",
+      "sources": [
+        {
+          "url": "https://thecompanychronicle.com/story/stocks-close-openai-nvidia-nasdaq-chips-slide-sp-500-flat-week-december-4-2026",
+          "title": "OpenAI worries wipe out the S&P 500's week: chips drop 6.4% and the Nasdaq falls 2.4% (The Company Chronicle)",
+          "cited_text": "fell 1.47% to 7,297.07, ending the week unchanged to the hundredth of a point",
+          "outlet": "thecompanychronicle.com",
+          "page_age": "Dec 4, 2026",
+          "verified": true
+        },
+        {
+          "url": "https://www.fool.com/coverage/stock-market-today/2026/12/04/stock-market-today-dec-4-oracle-falls-after-report-openai-revenue-stalled-near-usd50-billion/",
+          "title": "Stock Market Today, Dec. 4: Oracle Falls After Report OpenAI Revenue Stalled Near $50 Billion (Motley Fool)",
+          "cited_text": "S&P 500 closed at 7,297, down 1.47%, while the Nasdaq Composite finished at 24,187, down 2.37%.",
+          "outlet": "fool.com",
+          "page_age": "Dec 4, 2026",
+          "verified": null
+        }
+      ]
+    },
+    {
+      "id": "E13",
+      "tag": "CAUSE",
+      "date": null,
+      "text": "Microsoft fell on the OpenAI report because it owns about 27% of OpenAI, a stake valued at about $135 billion, and OpenAI has contracted to buy an incremental $250 billion of Azure services.",
+      "sources": [
+        {
+          "url": "https://finance.yahoo.com/markets/stocks/articles/microsoft-stocks-fall-2-9-192519013.html",
+          "title": "Microsoft Stocks Fall 2.9% as OpenAI Revenue Report Clouds Its 27% Stake (GuruFocus via Yahoo Finance)",
+          "cited_text": "its OpenAI stake was valued at about $135 billion, roughly 27% on an as-converted diluted basis",
+          "outlet": "finance.yahoo.com",
+          "page_age": "Dec 4, 2026",
+          "verified": true
+        },
+        {
+          "url": "https://finance.yahoo.com/markets/stocks/articles/microsoft-stocks-fall-2-9-192519013.html",
+          "title": "Microsoft Stocks Fall 2.9% as OpenAI Revenue Report Clouds Its 27% Stake (GuruFocus via Yahoo Finance)",
+          "cited_text": "OpenAI contracted to buy an incremental $250 billion of Azure services",
+          "outlet": "finance.yahoo.com",
+          "page_age": "Dec 4, 2026",
+          "verified": true
+        }
+      ]
+    },
+    {
+      "id": "E14",
+      "tag": "CONTEXT",
+      "date": null,
+      "text": "Parameter reported that a one-day Outlook outage in November is expected to cost Microsoft close to $500 million in revenue.",
+      "sources": [
+        {
+          "url": "https://parameter.io/microsoft-msft-stock-dips-as-outlook-outage-and-openai-miss-weigh-on-price/",
+          "title": "Microsoft (MSFT) Stock Dips as Outlook Outage and OpenAI Miss Weigh on Price (Parameter)",
+          "cited_text": "A one-day Outlook outage is expected to cost close to $500 million in revenue.",
+          "outlet": "parameter.io",
+          "page_age": "Dec 4, 2026",
+          "verified": true
+        }
+      ]
+    },
+    {
+      "id": "E15",
+      "tag": "CAUSE",
+      "date": null,
+      "text": "Microsoft fell 2.39% on Tuesday, Dec. 1, after Amazon unveiled AI-native rivals to Word, Excel and PowerPoint at AWS re:Invent.",
+      "sources": [
+        {
+          "url": "https://parameter.io/microsoft-msft-stock-slips-as-amazon-launches-rival-word-excel-apps/",
+          "title": "Microsoft (MSFT) Stock Slips as Amazon Launches Rival Word, Excel Apps (Parameter)",
+          "cited_text": "Later in the session it was down 2.39%, or $11.64.",
+          "outlet": "parameter.io",
+          "page_age": "Dec 1, 2026",
+          "verified": true
+        }
+      ]
+    },
+    {
+      "id": "E16",
+      "tag": "CONTEXT",
+      "date": null,
+      "text": "Amazon's Quick Docs, Sheets and Slides are included in AWS Quick's existing pricing and can import and export Word, Excel and PowerPoint files; Quick Docs enters preview in December.",
+      "sources": [
+        {
+          "url": "https://www.geekwire.com/2026/11/30/amazon-takes-on-microsoft-365-and-google-docs-with-its-own-ai-native-docs-spreadsheets-and-slides/",
+          "title": "Amazon takes on Microsoft 365 and Google Docs with its own AI-native docs, spreadsheets and slides (GeekWire)",
+          "cited_text": "included in Quick's existing pricing",
+          "outlet": "geekwire.com",
+          "page_age": "Nov 30, 2026",
+          "verified": true
+        },
+        {
+          "url": "https://parameter.io/microsoft-msft-stock-slips-as-amazon-launches-rival-word-excel-apps/",
+          "title": "Microsoft (MSFT) Stock Slips as Amazon Launches Rival Word, Excel Apps (Parameter)",
+          "cited_text": "Quick Docs enters preview in December.",
+          "outlet": "parameter.io",
+          "page_age": "Dec 1, 2026",
+          "verified": true
+        }
+      ]
+    },
+    {
+      "id": "E17",
+      "tag": "CAUSE",
+      "date": null,
+      "text": "Oracle closed at $97.43, down 9.53%, on the OpenAI report.",
+      "sources": [
+        {
+          "url": "https://www.fool.com/coverage/stock-market-today/2026/12/04/stock-market-today-dec-4-oracle-falls-after-report-openai-revenue-stalled-near-usd50-billion/",
+          "title": "Stock Market Today, Dec. 4: Oracle Falls After Report OpenAI Revenue Stalled Near $50 Billion (Motley Fool)",
+          "cited_text": "closed at $97.43, down 9.53%",
+          "outlet": "fool.com",
+          "page_age": "Dec 4, 2026",
+          "verified": true
+        }
+      ]
+    },
+    {
+      "id": "E18",
+      "tag": "CONTEXT",
+      "date": null,
+      "text": "Oracle has reported a $664 billion backlog, with OpenAI accounting for up to $300 billion of it.",
+      "sources": [
+        {
+          "url": "https://www.fool.com/coverage/stock-market-today/2026/12/04/stock-market-today-dec-4-oracle-falls-after-report-openai-revenue-stalled-near-usd50-billion/",
+          "title": "Stock Market Today, Dec. 4: Oracle Falls After Report OpenAI Revenue Stalled Near $50 Billion (Motley Fool)",
+          "cited_text": "Oracle reported a $664 billion backlog, with OpenAI accounting for up to $300 billion of it.",
+          "outlet": "fool.com",
+          "page_age": "Dec 4, 2026",
+          "verified": true
+        }
+      ]
+    },
+    {
+      "id": "E19",
+      "tag": "BEAR",
+      "date": null,
+      "text": "The Motley Fool noted OpenAI's reported computing commitments across all suppliers total about $750 billion through 2030, against about $50 billion in annualized revenue.",
+      "sources": [
+        {
+          "url": "https://www.fool.com/investing/2026/12/04/openai-is-reportedly-20-behind-its-revenue-target-here-s-the-stock-with-the-most-to-lose/",
+          "title": "OpenAI Is Reportedly 20% Behind Its Revenue Target. Here's the Stock With the Most to Lose. (Motley Fool)",
+          "cited_text": "across all suppliers total about $750 billion through 2030",
+          "outlet": "fool.com",
+          "page_age": "Dec 4, 2026",
+          "verified": true
+        }
+      ]
+    },
+    {
+      "id": "E20",
+      "tag": "CAUSE",
+      "date": null,
+      "text": "Alphabet rose 7.35% on Monday, Nov. 30, as Jefferies reiterated its Buy rating, citing improving Gemini traction.",
+      "sources": [
+        {
+          "url": "https://www.insiderfinance.io/news/alphabet-rises-7-35-on-nov-30-as-jefferies-reiterates-buy",
+          "title": "Alphabet Rises 7.35% on Nov. 30 as Jefferies Reiterates Buy (InsiderFinance)",
+          "cited_text": "Alphabet's Class A shares (GOOGL) rose 7.35% on Nov. 30, 2026",
+          "outlet": "insiderfinance.io",
+          "page_age": "Nov 30, 2026",
+          "verified": true
+        }
+      ]
+    },
+    {
+      "id": "E21",
+      "tag": "CONTEXT",
+      "date": null,
+      "text": "Chip Dispatch argued Alphabet sits on the other side of the trade from OpenAI's suppliers, writing that a slower OpenAI doesn't cut Google's revenue directly.",
+      "sources": [
+        {
+          "url": "https://chipdispatch.com/articles/alphabet-holds-near-287-as-openai-report-sinks-nvidia-amd-arm",
+          "title": "Alphabet Stock Holds Near $287 as AI Chip Stocks Sink (Chip Dispatch)",
+          "cited_text": "A slower OpenAI doesn't cut Google's revenue directly.",
+          "outlet": "chipdispatch.com",
+          "page_age": "Dec 4, 2026",
+          "verified": true
+        }
+      ]
+    },
+    {
+      "id": "E22",
+      "tag": "NUMBER",
+      "date": null,
+      "text": "The US economy unexpectedly lost 6,000 jobs in November, versus the 86,000 gain economists polled by Dow Jones expected, while unemployment edged down to 4.0% from 4.1%.",
+      "sources": [
+        {
+          "url": "https://stockanalysis.com/news/us-jobs-report-november-2026/",
+          "title": "US economy unexpectedly loses 6,000 jobs in November as unemployment rate falls to 4.0% (StockAnalysis)",
+          "cited_text": "The US economy unexpectedly lost 6K jobs in November, though the unemployment rate edged down from 4.1% to 4.0%.",
+          "outlet": "stockanalysis.com",
+          "page_age": "Dec 4, 2026",
+          "verified": null
+        },
+        {
+          "url": "https://stockanalysis.com/news/us-jobs-report-november-2026/",
+          "title": "US economy unexpectedly loses 6,000 jobs in November as unemployment rate falls to 4.0% (StockAnalysis)",
+          "cited_text": "Economists polled by Dow Jones had expected a gain of 86K jobs",
+          "outlet": "stockanalysis.com",
+          "page_age": "Dec 4, 2026",
+          "verified": true
+        }
+      ]
+    },
+    {
+      "id": "E23",
+      "tag": "NUMBER",
+      "date": null,
+      "text": "September and October payrolls were revised down by a combined 78,000 jobs, and average hourly earnings rose 0.2% in November.",
+      "sources": [
+        {
+          "url": "https://stockanalysis.com/news/us-jobs-report-november-2026/",
+          "title": "US economy unexpectedly loses 6,000 jobs in November as unemployment rate falls to 4.0% (StockAnalysis)",
+          "cited_text": "The two months before November were also revised downward by 78K jobs in total.",
+          "outlet": "stockanalysis.com",
+          "page_age": "Dec 4, 2026",
+          "verified": null
+        },
+        {
+          "url": "https://stockanalysis.com/news/us-jobs-report-november-2026/",
+          "title": "US economy unexpectedly loses 6,000 jobs in November as unemployment rate falls to 4.0% (StockAnalysis)",
+          "cited_text": "Average hourly earnings rose 0.2% MoM in November",
+          "outlet": "stockanalysis.com",
+          "page_age": "Dec 4, 2026",
+          "verified": true
+        }
+      ]
+    },
+    {
+      "id": "E24",
+      "tag": "CONTEXT",
+      "date": null,
+      "text": "Despite the weak jobs data, RSM's Joe Brusuelas said markets have already priced in a Fed rate hike next week; the 10-year Treasury yield was near 5.08% on Friday.",
+      "sources": [
+        {
+          "url": "https://finance.yahoo.com/markets/live/stock-market-today-friday-december-4-dow-sp-500-nasdaq-openai-november-jobs-report-140951828.html",
+          "title": "Stock market today: Dow, S&P 500, Nasdaq sink as AI sell-off deepens, bitcoin falls below $50K (Yahoo Finance)",
+          "cited_text": "Markets have already priced in a rate hike",
+          "outlet": "finance.yahoo.com",
+          "page_age": "Dec 4, 2026",
+          "verified": true
+        },
+        {
+          "url": "https://www.fool.com/coverage/stock-market-today/2026/12/04/stock-market-midday-dec-4-nasdaq-plunges-nearly-2-as-nvidia-and-amd-lead-ai-sell-off/",
+          "title": "Stock Market Midday, Dec. 4: Nasdaq Plunges Nearly 2% as Nvidia and AMD Lead AI Sell-Off (Motley Fool)",
+          "cited_text": "the 10-year Treasury yield was near 5.08%",
+          "outlet": "fool.com",
+          "page_age": "Dec 4, 2026",
+          "verified": null
+        }
+      ]
+    },
+    {
+      "id": "E25",
+      "tag": "CONTEXT",
+      "date": null,
+      "text": "Bitcoin fell below $50,000 on Friday for the first time in two years.",
+      "sources": [
+        {
+          "url": "https://finance.yahoo.com/markets/live/stock-market-today-friday-december-4-dow-sp-500-nasdaq-openai-november-jobs-report-140951828.html",
+          "title": "Stock market today: Dow, S&P 500, Nasdaq sink as AI sell-off deepens, bitcoin falls below $50K (Yahoo Finance)",
+          "cited_text": "bitcoin falls below $50K",
+          "outlet": "finance.yahoo.com",
+          "page_age": "Dec 4, 2026",
+          "verified": true
+        }
+      ]
+    },
+    {
+      "id": "E26",
+      "tag": "BULL",
+      "date": null,
+      "text": "TIKR's Chris Arnold noted Nvidia closed Thursday at 10 times forward earnings, far below its five-year average of 35 times.",
+      "sources": [
+        {
+          "url": "https://finance.yahoo.com/markets/stocks/articles/nvidia-sinks-8-report-openai-162438770.html",
+          "title": "Nvidia Sinks 8% on Report OpenAI Revenue Stalled Nearly 20% Below Target (TIKR via Yahoo Finance)",
+          "cited_text": "NVIDIA closed Thursday at 10x forward earnings, far below its five-year average of 35x",
+          "outlet": "finance.yahoo.com",
+          "page_age": "Dec 4, 2026",
+          "verified": true
+        }
+      ]
+    },
+    {
+      "id": "E27",
+      "tag": "BEAR",
+      "date": null,
+      "text": "The same TIKR analysis said the late 10-Q is the bigger worry than OpenAI because nobody outside Nvidia knows why it is late.",
+      "sources": [
+        {
+          "url": "https://finance.yahoo.com/markets/stocks/articles/nvidia-sinks-8-report-openai-162438770.html",
+          "title": "Nvidia Sinks 8% on Report OpenAI Revenue Stalled Nearly 20% Below Target (TIKR via Yahoo Finance)",
+          "cited_text": "The late 10-Q worries me more, since nobody outside the company knows yet why it's late.",
+          "outlet": "finance.yahoo.com",
+          "page_age": "Dec 4, 2026",
+          "verified": true
+        }
+      ]
+    },
+    {
+      "id": "E28",
+      "tag": "EVENT",
+      "date": "2026-12-09",
+      "text": "The Fed announces its rate decision on Wednesday, Dec. 9; all 93 economists in the latest Reuters poll expect a 25bp hike to 4.00-4.25%.",
+      "sources": [
+        {
+          "url": "https://www.newsquawk.com/headlines/week-in-focus-december-7-11th-2026---highlights-include-fomc-us-cpi-rba-rbnz-snb-boc-and-uk-gdp",
+          "title": "Week in Focus: December 7-11th 2026 (Newsquawk)",
+          "cited_text": "all 93 economists expect the Fed to raise rates by 25bps, lifting the FFR to 4.00-4.25%",
+          "outlet": "newsquawk.com",
+          "page_age": "Dec 4, 2026",
+          "verified": true
+        }
+      ]
+    },
+    {
+      "id": "E29",
+      "tag": "EVENT",
+      "date": "2026-12-09",
+      "text": "Broadcom reports fourth-quarter and fiscal 2026 results after the close on Wednesday, Dec. 9; Adobe also reports that day.",
+      "sources": [
+        {
+          "url": "https://www.stocktitan.net/articles/stock-market-today-live-december-4-2026",
+          "title": "Stock Market Today Live, December 4, 2026: Chip Stocks Lead the Market Lower (StockTitan)",
+          "cited_text": "Broadcom's fourth quarter and fiscal 2026 results and business outlook",
+          "outlet": "stocktitan.net",
+          "page_age": "Dec 4, 2026",
+          "verified": true
+        },
+        {
+          "url": "https://finwire.io/news/stock-markets-news/calendar-what-investors-need-to-know-for-the-week-ahead-48",
+          "title": "Calendar: What investors need to know for the week ahead (Finwire)",
+          "cited_text": "Adobe Inc.; Broadcom Inc.; GameStop Corp.",
+          "outlet": "finwire.io",
+          "page_age": "Dec 4, 2026",
+          "verified": true
+        }
+      ]
+    },
+    {
+      "id": "E30",
+      "tag": "EVENT",
+      "date": "2026-12-10",
+      "text": "November CPI is released on Thursday, Dec. 10; analysts expect headline CPI unchanged month on month, with the annual rate at 3.7%.",
+      "sources": [
+        {
+          "url": "https://www.newsquawk.com/headlines/week-in-focus-december-7-11th-2026---highlights-include-fomc-us-cpi-rba-rbnz-snb-boc-and-uk-gdp",
+          "title": "Week in Focus: December 7-11th 2026 (Newsquawk)",
+          "cited_text": "Analysts expect US headline CPI to be unchanged M/M (prev. +0.4%), with the annual rate remaining at 3.7% Y/Y.",
+          "outlet": "newsquawk.com",
+          "page_age": "Dec 4, 2026",
+          "verified": true
+        }
+      ]
+    }
+  ],
+  "rejected": [
+    {
+      "draft": {
+        "subject": "Why Nvidia fell 7.8%: a late filing and OpenAI",
+        "preheader": "Three causes, a Senate hearing, and what the Fed week decides.",
+        "headline": "A late filing and OpenAI sank Nvidia",
+        "lead": "Nvidia fell 7.8% on Friday after a late-filing notice and a report that OpenAI is missing its revenue target. That one day was its entire week, and the chip index dropped 6.4% with it.",
+        "what_happened": "Nvidia closed Friday at $138.81, down 7.81%. Two stories landed on the same day. Semafor reported that Nvidia would miss Friday's deadline for its quarterly 10-Q. Then the Wall Street Journal reported that OpenAI ended November at about $50 billion in annualized revenue, nearly 20% below its internal fourth-quarter target. In its late-filing notice, Nvidia said it could not complete the 10-Q on time and had identified material weaknesses in internal control over financial reporting. Trading volume was 328.9 million shares, about 69% above the three-month average of 194.3 million. The weekly change and the Friday change were both −7.8%, so the loss came in a single session. Over about a month the stock is −30.6%, and it sits −42.0% from its Oct 6 high. Its market value is about $3.35T, second among the stocks tracked here. The chip index fell 6.4% on Friday. AMD lost 8.01% and Broadcom 7.82%."
+      },
+      "problems": [
+        "next_week: needs at least one dated event",
+        "five: needs exactly 5 items",
+        "causes: needs exactly 3 items",
+        "Sunday report is about 232 words; aim for 1,300-1,900"
+      ]
+    }
+  ],
+  "writer_raw": [
+    "{\n \"featured\": \"Nvidia\",\n \"saturday\": {\n  \"subject\": \"Five numbers behind Nvidia's 7.8% Friday drop\",\n  \"preheader\": \"Plus the Fed, CPI and Broadcom earnings due next week.\"\n },\n \"sunday\": {\n  \"subject\": \"Why Nvidia fell 7.8%: a late filing and OpenAI\",\n  \"preheader\": \"Three causes, a Senate hearing, and what the Fed week decides.\",\n  \"headline\": \"A late filing and OpenAI sank Nvidia\",\n  \"lead\": \"Nvidia fell 7.8% on Friday after a late-filing notice and a report that OpenAI is missing its revenue target. That one day was its entire week, and the chip index dropped 6.4% with it.\",\n  \"what_happened\": \"Nvidia closed Friday at $138.81, down 7.81%. Two stories landed on the same day. Semafor reported that Nvidia would miss Friday's deadline for its quarterly 10-Q. Then the Wall Street Journal reported that OpenAI ended November at about $50 billion in annualized revenue, nearly 20% below its internal fourth-quarter target. In its late-filing notice, Nvidia said it could not complete the 10-Q on time and had identified material weaknesses in internal control over financial reporting. Trading volume was 328.9 million shares, about 69% above the three-month average of 194.3 million. The weekly change and the Friday change were both −7.8%, so the loss came in a single session. Over about a month the stock is −30.6%, and it sits −42.0% from its Oct 6 high. Its market value is about $3.35T, second among the stocks tracked here. The chip index fell 6.4% on Friday. AMD lost 8.01% and Broadcom 7.82%.\"\n },\n \"five\": [\n  {\"num\": \"−7.8%\", \"tone\": \"down\", \"text\": \"Nvidia closed Friday at $138.81 after a late-filing report and word that OpenAI is trailing its revenue targets.\", \"source\": \"fool.com · Dec 4\"},\n  {\"num\": \"−6.4%\", \"tone\": \"down\", \"text\": \"The Philadelphia Semiconductor index dropped on Friday as chip stocks led the market lower.\", \"source\": \"thecompanychronicle.com · Dec 4\"},\n  {\"num\": \"−8.7%\", \"tone\": \"down\", \"text\": \"Microsoft had the worst week of the tracked stocks, hit by the OpenAI report and Amazon's new Office rivals.\", \"source\": \"Closing prices · Dec 4\"},\n  {\"num\": \"+7.35%\", \"tone\": \"up\", \"text\": \"Alphabet jumped on Monday, Nov. 30, as Jefferies reiterated its Buy rating, citing improving Gemini traction.\", \"source\": \"insiderfinance.io · Nov 30\"},\n  {\"num\": \"#2\", \"tone\": \"gold\", \"text\": \"Nvidia ranks second by market value at $3.35T, just ahead of Microsoft at $3.34T.\", \"source\": \"Closing prices · Dec 4\"}\n ],\n \"next_week\": [\n  {\"date\": \"2026-12-09\", \"what\": \"The Fed announces its rate decision, and all 93 economists in the latest Reuters poll expect a 25bp hike to 4.00-4.25%.\", \"event\": \"Fed decision\", \"detail\": \"25bp hike expected\", \"source\": \"newsquawk.com · Dec 4\", \"evidence\": [\"E28\"]},\n  {\"date\": \"2026-12-09\", \"what\": \"Broadcom reports fourth-quarter and fiscal 2026 results after the close, and Adobe also reports that day.\", \"event\": \"Broadcom earnings\", \"detail\": \"After the close\", \"source\": \"stocktitan.net · Dec 4\", \"evidence\": [\"E29\"]},\n  {\"date\": \"2026-12-10\", \"what\": \"November CPI is released, with analysts expecting headline CPI unchanged month on month.\", \"event\": \"November CPI\", \"detail\": \"3.7% annual rate expected\", \"source\": \"newsquawk.com · Dec 4\", \"evidence\": [\"E30\"]}\n ],\n \"teaser\": \"Sunday's report answers what sent Nvidia down 7.8% in one Friday session: a late filing, OpenAI, or both.\",\n \"causes\": [\n  {\n   \"title\": \"Late 10-Q filing\",\n   \"stat\": \"328.9 million shares\",\n   \"text\": \"Nvidia's 10-Q is its quarterly report to the SEC, and the deadline was Friday. Semafor reported that morning that Nvidia was expected to miss it. Nvidia's late-filing notice then said it could not complete the report on time. The same notice said it had identified material weaknesses in internal control over financial reporting. That is a heavier phrase than a missed date. Nvidia said it intends to file within the extension period, and SEC rules allow a five-calendar-day extension, so the formal delay is short. The worry is the reason. The TIKR analysis said the late 10-Q is the bigger worry than OpenAI, since nobody outside Nvidia knows why it is late. Sellers did not wait to find out. Nvidia fell 7.81% to $138.81. Trading volume reached 328.9 million shares, about 69% above its three-month average of 194.3 million. Heavy volume says plenty of holders acted on the news at once.\",\n   \"source\": \"tipranks.com · Dec 4\",\n   \"evidence\": [\"E1\", \"E2\", \"E4\", \"E9\", \"E27\"]\n  },\n  {\n   \"title\": \"OpenAI revenue miss\",\n   \"stat\": \"$50 billion\",\n   \"text\": \"The Wall Street Journal reported that OpenAI ended November at about $50 billion in annualized revenue. That is nearly 20% below its internal fourth-quarter target of more than $60 billion, and flat since September, according to the Journal. Many companies are tied to OpenAI's growth. Oracle has reported a $664 billion backlog, with OpenAI accounting for up to $300 billion of it. Oracle closed at $97.43, down 9.53%. The Motley Fool noted OpenAI's reported computing commitments across all suppliers total about $750 billion through 2030. Its annualized revenue is about $50 billion. Chip Dispatch wrote that Alphabet sits on the other side of the trade from OpenAI's suppliers. Chips led Friday's selloff, with AMD down 8.01% and Broadcom 7.82%. Microsoft is exposed too. It",
+    "",
+    ""
+  ],
+  "status": {
+    "issue": "2026-12-04",
+    "status": "failed",
+    "problems": [
+      "ValueError: no JSON object in reply (stop_reason=max_tokens, 0 chars): ''"
+    ],
+    "steps": [
+      "market data: 8 stocks, 3 indices",
+      "research (Claude Code): 30 statements kept, 31 quotes confirmed on the page, 0 dropped",
+      "draft 1: 4 problems, rewriting",
+      "API use: 1,393 in / 48,000 out tokens, 21,676 cached, 0 searches, about $0.51"
+    ],
+    "usage": {
+      "input": 1393,
+      "output": 48000,
+      "cache_read": 21676,
+      "cache_write": 10838,
+      "searches": 0,
+      "est_cost_usd": 0.514
+    }
+  }
+}
