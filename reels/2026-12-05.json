@@ -1,0 +1,140 @@
+{
+  "video": "reels/2026-12-05.mp4",
+  "caption": "Microsoft closed Friday at $450, down 8.7% for the week, about $320 billion of market value gone.\nThe headline problem was its own: a bug hidden since July froze Outlook worldwide on Nov 12, and on Tuesday a Microsoft executive said it could cost nearly $500 million in sales as customers get service credits. But the worst day came Friday, after the Wall Street Journal reported OpenAI's sales stalled near $50 billion a year, about 20% under its goal. Microsoft owns about 27% of OpenAI.\n\nThis week's five just landed, free → link in bio.\n\n#microsoft #msft #openai #outlook #stockmarket\n\nSources: StockAnalysis (MSFT closes, Nov 27-Dec 4), CNBC via Wealth Professional (Dec 1), Channel Dive (Nov 16), gHacks (Nov 24), Crypto Briefing (Dec 5), GuruFocus via TradingView (Dec 4). Not investment advice.",
+  "posted": null,
+  "meta": {
+    "plan": "plans/daily/2026-12-05.json",
+    "id": "2026-12-05",
+    "kind": "daily",
+    "title": "Weekend special: Microsoft −8.7% for the week, about $320B, while its $500M Outlook outage was the small part",
+    "structure": "special edition: versus (the $500M bug vs the $320B week)",
+    "hookFamily": "belief break (the outage wasn't the big loss)",
+    "hookFamilyMain": "belief",
+    "music": "tense",
+    "opening": "open.cashRain",
+    "hookVoice": "Microsoft lost 8.7%.",
+    "hookCaption": "−$320B in five days.",
+    "hookScore": 57.199999999999996,
+    "scriptScore": 100,
+    "scenes": [
+      "open.cashRain",
+      "counter",
+      "priceSlam",
+      "illustration",
+      "causeChain",
+      "illustration",
+      "illustration",
+      "compareBars",
+      "calendarCta",
+      "endCard"
+    ],
+    "illustrations": 3,
+    "portrait": false,
+    "endCard": "save",
+    "seconds": 32.7,
+    "timing": "narrated",
+    "timeline": [
+      {
+        "i": 0,
+        "type": "open.cashRain",
+        "from": 0,
+        "to": 1.567,
+        "voice": "Microsoft lost 8.7%.",
+        "caption": "−$320B in five days."
+      },
+      {
+        "i": 1,
+        "type": "counter",
+        "from": 1.567,
+        "to": 2.8,
+        "voice": "Not mainly from its outage.",
+        "caption": "The outage: $500M."
+      },
+      {
+        "i": 2,
+        "type": "priceSlam",
+        "from": 2.8,
+        "to": 5.967,
+        "voice": "That's about $320 billion of value, gone in five days.",
+        "caption": "−8.7% this week."
+      },
+      {
+        "i": 3,
+        "type": "illustration",
+        "from": 5.967,
+        "to": 9,
+        "voice": "On November 12, a bug hidden since July froze Outlook worldwide.",
+        "caption": "A bug hidden since July."
+      },
+      {
+        "i": 4,
+        "type": "causeChain",
+        "from": 9,
+        "to": 13.167,
+        "voice": "Tuesday, shares slid after Microsoft estimated a bill of nearly $500 million.",
+        "caption": "Customers get paid back."
+      },
+      {
+        "i": 5,
+        "type": "illustration",
+        "from": 13.167,
+        "to": 16.433,
+        "voice": "But Friday's drop, the week's worst, followed a report OpenAI's sales stalled.",
+        "caption": "But Friday: OpenAI."
+      },
+      {
+        "i": 6,
+        "type": "illustration",
+        "from": 16.433,
+        "to": 19.9,
+        "voice": "Microsoft owns about 27% of OpenAI, its biggest AI bet.",
+        "caption": "It owns about 27%."
+      },
+      {
+        "i": 7,
+        "type": "compareBars",
+        "from": 19.9,
+        "to": 23.833,
+        "voice": "So the week's $320 billion loss was 640 times the outage bill.",
+        "caption": "640 times the outage."
+      },
+      {
+        "i": 8,
+        "type": "calendarCta",
+        "from": 23.833,
+        "to": 26.7,
+        "voice": "Next test: Azure growth, in Microsoft's earnings due late January.",
+        "caption": "Next: late January."
+      },
+      {
+        "i": 9,
+        "type": "endCard",
+        "from": 26.7,
+        "to": 32.7,
+        "voice": "Save this one. All five numbers, free every Saturday.",
+        "caption": ""
+      }
+    ],
+    "narrator": "af_heart",
+    "drawingStyle": "riso",
+    "account": "@fivebeforemonday",
+    "palette": "broadsheet",
+    "openingLayout": null,
+    "firstFrameFix": true,
+    "blocks": {
+      "lead": true,
+      "leadNumbers": [
+        "$450.00",
+        "$492.85"
+      ],
+      "loops": [
+        6
+      ],
+      "loop1": false,
+      "loop2": true,
+      "saveCard": true
+    },
+    "ab": null,
+    "trial": null
+  }
+}
