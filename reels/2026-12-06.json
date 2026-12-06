@@ -1,0 +1,130 @@
+{
+  "video": "reels/2026-12-06.mp4",
+  "caption": "In 1999 Larry Page and Sergey Brin offered Google to Excite, then one of the biggest search portals, for $1 million. Investor Vinod Khosla talked them down to $750,000. Excite still said no; its CEO later said Google wanted Excite's own search ripped out and replaced.\nExcite had just merged with @Home in a $6.7 billion stock deal. Excite@Home filed for bankruptcy in October 2001, and the Excite portal sold for $10 million. Google's parent Alphabet is worth about $3.5 trillion today.\n\nSunday special. Get this week's five, free every Saturday -> link in bio.\n\n#google #alphabet #investing #stockmarket #history\n\nSources: Fortune and TechCrunch (Sept 29, 2010) and CNBC (Mar 2, 2015) on the 1999 offer; Wikipedia on the @Home merger, bankruptcy and $10M sale; MarketBeat ($3.51T market cap) and FinanceFeeds (GOOGL $285.39 close, Dec 4, 2026). The 4.7 million times is our math ($3.51T / $750K). Not investment advice.",
+  "posted": null,
+  "meta": {
+    "plan": "plans/daily/2026-12-06.json",
+    "id": "2026-12-06",
+    "kind": "daily",
+    "title": "Sunday special: Excite passed on Google for $750,000 in 1999; Alphabet is worth ~$3.5T today",
+    "structure": "special edition: timeline (the 1999 offer, the 2001 collapse, the 2026 value)",
+    "hookFamily": "number + stake (then vs now)",
+    "hookFamilyMain": "number",
+    "music": "neutral",
+    "opening": "open.logo",
+    "hookVoice": "Excite never bought Google.",
+    "hookCaption": "Google for $750K.",
+    "hookScore": 57.199999999999996,
+    "scriptScore": 100,
+    "scenes": [
+      "open.logo",
+      "counter",
+      "priceSlam",
+      "illustration",
+      "causeChain",
+      "illustration",
+      "timeline",
+      "illustration",
+      "endCard"
+    ],
+    "illustrations": 3,
+    "portrait": false,
+    "endCard": "save",
+    "seconds": 29.2,
+    "timing": "narrated",
+    "timeline": [
+      {
+        "i": 0,
+        "type": "open.logo",
+        "from": 0,
+        "to": 1.367,
+        "voice": "Excite never bought Google.",
+        "caption": "Google for $750K."
+      },
+      {
+        "i": 1,
+        "type": "counter",
+        "from": 1.367,
+        "to": 3.2,
+        "voice": "It's now worth $3.5 trillion.",
+        "caption": "Now $3.5T."
+      },
+      {
+        "i": 2,
+        "type": "priceSlam",
+        "from": 3.2,
+        "to": 6.467,
+        "voice": "In 1999, its founders offered Google to Excite for $1 million.",
+        "caption": "Asking $1M in 1999."
+      },
+      {
+        "i": 3,
+        "type": "illustration",
+        "from": 6.467,
+        "to": 9.933,
+        "voice": "An investor cut the price to $750,000. Excite still said no.",
+        "caption": "Cut to $750K."
+      },
+      {
+        "i": 4,
+        "type": "causeChain",
+        "from": 9.933,
+        "to": 13.167,
+        "voice": "Excite's CEO says he refused because Google wanted Excite's search replaced.",
+        "caption": "Google wanted its search out."
+      },
+      {
+        "i": 5,
+        "type": "illustration",
+        "from": 13.167,
+        "to": 16.167,
+        "voice": "Excite had just merged with @Home for $6.7 billion of stock.",
+        "caption": "A $6.7B merger."
+      },
+      {
+        "i": 6,
+        "type": "timeline",
+        "from": 16.167,
+        "to": 19.333,
+        "voice": "But by 2001 it was bankrupt, and sold for only $10 million.",
+        "caption": "Sold for $10M."
+      },
+      {
+        "i": 7,
+        "type": "illustration",
+        "from": 19.333,
+        "to": 23.2,
+        "voice": "Google's parent is now worth 4.7 million times that $750,000.",
+        "caption": "4.7 million times more."
+      },
+      {
+        "i": 8,
+        "type": "endCard",
+        "from": 23.2,
+        "to": 29.2,
+        "voice": "Save this one. All five numbers, free every Saturday.",
+        "caption": ""
+      }
+    ],
+    "narrator": "bf_emma",
+    "drawingStyle": "riso",
+    "account": "@fivebeforemonday",
+    "palette": "broadsheet",
+    "openingLayout": null,
+    "firstFrameFix": true,
+    "blocks": {
+      "lead": true,
+      "leadNumbers": [
+        "$1m"
+      ],
+      "loops": [
+        7
+      ],
+      "loop1": false,
+      "loop2": true,
+      "saveCard": true
+    },
+    "ab": null,
+    "trial": null
+  }
+}
