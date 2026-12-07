@@ -1,0 +1,141 @@
+{
+  "video": "reels/2026-12-07.mp4",
+  "caption": "Tesla stock fell 10.4% on Monday after Tesla and SpaceX ended their merger talks, a loss of about $168 billion in market value, Tesla's biggest one-day dollar drop ever by Yahoo Finance's count.\nFilings say the two companies' special committees could not agree on terms, including valuation. The drop wiped out the whole rally since talks were reported in November, while SpaceX shares slipped only about 2%. Analyst Dan Ives says a deal could still happen someday, but it is clearly off for now.\n\nGet this week's five, free every Saturday → link in bio.\n\n#tesla #tsla #spacex #elonmusk #stockmarket\n\nSources: Yahoo Finance (Dec 7), Fortune (Dec 7), Stock Titan (Dec 7), JournalArta (Dec 7), The Motley Fool (Dec 7). Not investment advice.",
+  "posted": null,
+  "meta": {
+    "plan": "plans/daily/2026-12-07.json",
+    "id": "2026-12-07",
+    "kind": "daily",
+    "title": "Tesla −10.4%, a record $168B lost, as SpaceX merger talks end",
+    "structure": "escalation -> rehook -> open loop (the deal rally, the collapse, the price gap, the door left open)",
+    "hookFamily": "number + cause (the deal died)",
+    "hookFamilyMain": "number",
+    "music": "tense",
+    "opening": "open.ticker",
+    "hookVoice": "Tesla lost 10%.",
+    "hookCaption": "−$168B in one day.",
+    "hookScore": 54.8,
+    "scriptScore": 100,
+    "scenes": [
+      "open.ticker",
+      "headline",
+      "counter",
+      "causeChain",
+      "priceSlam",
+      "illustration",
+      "versus",
+      "headline",
+      "calendarCta",
+      "endCard"
+    ],
+    "illustrations": 1,
+    "portrait": false,
+    "endCard": "save",
+    "seconds": 29.467,
+    "timing": "narrated",
+    "timeline": [
+      {
+        "i": 0,
+        "type": "open.ticker",
+        "from": 0,
+        "to": 1.167,
+        "voice": "Tesla lost 10%.",
+        "caption": "−$168B in one day."
+      },
+      {
+        "i": 1,
+        "type": "headline",
+        "from": 1.167,
+        "to": 2.333,
+        "voice": "The SpaceX deal failed.",
+        "caption": "Merger off."
+      },
+      {
+        "i": 2,
+        "type": "counter",
+        "from": 2.333,
+        "to": 5.867,
+        "voice": "About $168 billion gone, Tesla's biggest one-day loss ever.",
+        "caption": "Biggest one-day loss ever."
+      },
+      {
+        "i": 3,
+        "type": "causeChain",
+        "from": 5.867,
+        "to": 8.233,
+        "voice": "Because the two sides couldn't agree on price, filings say.",
+        "caption": "No deal on price."
+      },
+      {
+        "i": 4,
+        "type": "priceSlam",
+        "from": 8.233,
+        "to": 12.167,
+        "voice": "Analyst Dan Ives says a deal needed Tesla above $475 a share.",
+        "caption": "Needed $475 a share."
+      },
+      {
+        "i": 5,
+        "type": "illustration",
+        "from": 12.167,
+        "to": 15.233,
+        "voice": "The drop erased every gain since talks were reported November 23.",
+        "caption": "Every deal gain gone."
+      },
+      {
+        "i": 6,
+        "type": "versus",
+        "from": 15.233,
+        "to": 18.067,
+        "voice": "Yet SpaceX shares slipped only about 2%. Tesla took the hit.",
+        "caption": "Yet SpaceX barely fell."
+      },
+      {
+        "i": 7,
+        "type": "headline",
+        "from": 18.067,
+        "to": 20.433,
+        "voice": "Ives says the deal could return someday, but it's off for now.",
+        "caption": "Off for now."
+      },
+      {
+        "i": 8,
+        "type": "calendarCta",
+        "from": 20.433,
+        "to": 23.467,
+        "voice": "After its record loss, Tesla's next test is Wednesday's Fed decision.",
+        "caption": "−10.4% meets Dec 9."
+      },
+      {
+        "i": 9,
+        "type": "endCard",
+        "from": 23.467,
+        "to": 29.467,
+        "voice": "Save this one. All five numbers, free every Saturday.",
+        "caption": ""
+      }
+    ],
+    "narrator": "af_heart",
+    "drawingStyle": "pencil",
+    "account": "@fivebeforemonday",
+    "palette": "broadsheet",
+    "openingLayout": null,
+    "firstFrameFix": true,
+    "blocks": {
+      "lead": true,
+      "leadNumbers": [
+        "$164b",
+        "168",
+        "2212"
+      ],
+      "loops": [
+        7
+      ],
+      "loop1": false,
+      "loop2": true,
+      "saveCard": true
+    },
+    "ab": null,
+    "trial": null
+  }
+}
