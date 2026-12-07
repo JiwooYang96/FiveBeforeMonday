@@ -1,0 +1,21 @@
+{
+  "date": "2026-12-07",
+  "lead": "Tesla fell 10.4% to about $368, losing roughly $168 billion of market value, its biggest one-day dollar loss ever by Yahoo Finance's count, after Tesla and SpaceX ended talks on a merger valued at about $3.5 trillion.",
+  "ticker": "TSLA",
+  "move": "-10.4%",
+  "why": [
+    "Securities filings released Monday morning said the two companies' special committees could not agree on terms, including valuation, and both committees were dissolved; SpaceX said it will focus on its stand-alone strategy (Fortune, Yahoo Finance).",
+    "Dan Ives (Yorkville) said 'price was always the issue' and that Tesla needed to be valued above $475 a share for a deal, nearly 30% above Monday's level (Fortune, Yahoo Finance).",
+    "The drop took Tesla below its Nov 23 close, before reports that both sides had named directors to lead talks, erasing the whole merger run; it beat the previous dollar record of about $164 billion on Nov 5 (Yahoo Finance).",
+    "Turn: SpaceX shares rose as much as 3.5% before slipping about 2% (Fortune). Ives: a deal 'could still happen at one point but is clearly off for now'. Next: the Fed's rate decision on Wednesday, Dec 9, with a hike widely expected (Motley Fool).",
+    "Market: Nasdaq about -1.6%, S&P 500 about -1.0%; Nvidia about -6% on its delayed 10-Q; neocloud stocks fell after Bloomberg Intelligence cut its AI spending forecast (Yahoo Finance, Stock Titan)."
+  ],
+  "sources": [
+    {"url": "https://finance.yahoo.com/markets/article/tesla-stock-sees-record-176b-wipeout-as-spacex-merger-talks-collapse-213853748.html", "title": "Tesla's record $168 billion wipeout erases its entire SpaceX merger run", "published": "Dec 7, 2026"},
+    {"url": "https://fortune.com/2026/12/07/elon-musk-tesla-spacex-3-6-trillion-merger-talks-collapse-valuation-disagreement-shareholder-approval-dan-ives-ai-business-empire/", "title": "Elon Musk's dream to consolidate his business empire hit a wall as Tesla and SpaceX abandon $3.5 trillion merger talks", "published": "Dec 7, 2026"},
+    {"url": "https://www.stocktitan.net/articles/stock-market-today-live-december-7-2026", "title": "Stock Market Today Live, December 7, 2026: Tesla and SpaceX End Merger Talks", "published": "Dec 7, 2026"},
+    {"url": "https://journalarta.com/en/2026/12/07/tesla-tsla-risks-testing-345-82-support-after-11-63-plunge-as-spacex-talks-end/", "title": "TSLA Stock Plunges 11.63% as SpaceX Merger Talks Collapse", "published": "Dec 7, 2026"},
+    {"url": "https://www.fool.com/coverage/stock-market-today/2026/12/07/stock-market-today-dec-7-nasdaq-slides-as-nvidia-s-troubles-deepen-and-tesla-plunges-10-on-spacex-merger-fallout/", "title": "Stock Market Today, Dec. 7: Nasdaq Slides as Nvidia's Troubles Deepen and Tesla Plunges 10% on SpaceX Merger Fallout", "published": "Dec 7, 2026"}
+  ],
+  "reel": "plans/daily/2026-12-07.json"
+}
