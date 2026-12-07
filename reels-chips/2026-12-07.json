@@ -1,0 +1,134 @@
+{
+  "video": "reels-chips/2026-12-07.mp4",
+  "caption": "Micron stock fell 6.7% on Monday to $678.12 after Bernstein downgraded it to Market Perform and cut its price target 42%, to $760 from $1,300.\nBernstein's Mark Li says Chinese cloud providers have been cutting orders under tighter export controls, and expects memory prices to peak within six to twelve months. Four days earlier, Goldman Sachs upgraded it to Buy. Micron reports earnings Dec 17.\n\nGet this week's five, free every Saturday → link in bio.\n\n#micron #mu #memorychips #semiconductors #chipstocks\n\nSources: The Motley Fool (Dec 7), TipRanks (Dec 7), Crypto Briefing (Dec 7), Yahoo Finance (Dec 7), Stock Titan (Dec 7). Not investment advice.",
+  "posted": null,
+  "meta": {
+    "plan": "plans/chips/2026-12-07.json",
+    "id": "chips-2026-12-07",
+    "kind": "daily",
+    "title": "Micron −6.7%: Bernstein's 42% target cut",
+    "structure": "what-happens-next (the cut, the reason, the split, the earnings test)",
+    "hookFamily": "number + analyst cut (the target fell 42%)",
+    "hookFamilyMain": "number",
+    "music": "tense",
+    "opening": "open.logo",
+    "hookVoice": "Micron lost 6.7%.",
+    "hookCaption": "−6.7% on one note.",
+    "hookScore": 57.199999999999996,
+    "scriptScore": 100,
+    "scenes": [
+      "open.logo",
+      "priceSlam",
+      "counter",
+      "causeChain",
+      "illustration",
+      "versus",
+      "counter",
+      "calendarCta",
+      "endCard"
+    ],
+    "illustrations": 1,
+    "portrait": false,
+    "endCard": "save",
+    "seconds": 27.167,
+    "timing": "narrated",
+    "timeline": [
+      {
+        "i": 0,
+        "type": "open.logo",
+        "from": 0,
+        "to": 1.567,
+        "voice": "Micron lost 6.7%.",
+        "caption": "−6.7% on one note."
+      },
+      {
+        "i": 1,
+        "type": "priceSlam",
+        "from": 1.567,
+        "to": 3.433,
+        "voice": "Bernstein cut its target 42%.",
+        "caption": "Target cut 42%."
+      },
+      {
+        "i": 2,
+        "type": "counter",
+        "from": 3.433,
+        "to": 5.9,
+        "voice": "That erased about 67 billion dollars of value in one day.",
+        "caption": "About −$67B in a day."
+      },
+      {
+        "i": 3,
+        "type": "causeChain",
+        "from": 5.9,
+        "to": 8.767,
+        "voice": "Bernstein says Chinese cloud buyers cut orders as export rules tightened.",
+        "caption": "China's clouds cut orders."
+      },
+      {
+        "i": 4,
+        "type": "illustration",
+        "from": 8.767,
+        "to": 11.067,
+        "voice": "It expects memory prices to peak within six to twelve months.",
+        "caption": "A peak within a year."
+      },
+      {
+        "i": 5,
+        "type": "versus",
+        "from": 11.067,
+        "to": 14.3,
+        "voice": "Four days earlier, Goldman upgraded it, with an 1,100 dollar target.",
+        "caption": "Four days, two calls."
+      },
+      {
+        "i": 6,
+        "type": "counter",
+        "from": 14.3,
+        "to": 17.3,
+        "voice": "Still, the stock is up 155% this year, per TipRanks.",
+        "caption": "Still +155% this year."
+      },
+      {
+        "i": 7,
+        "type": "calendarCta",
+        "from": 17.3,
+        "to": 21.167,
+        "voice": "Micron's 6.7% drop faces its first test: earnings, December 17.",
+        "caption": "The test: Dec 17."
+      },
+      {
+        "i": 8,
+        "type": "endCard",
+        "from": 21.167,
+        "to": 27.167,
+        "voice": "Save this one. All five numbers, free every Saturday.",
+        "caption": ""
+      }
+    ],
+    "narrator": "bf_emma",
+    "drawingStyle": "riso",
+    "account": "@5beforemonday",
+    "palette": "editorial",
+    "openingLayout": null,
+    "firstFrameFix": true,
+    "blocks": {
+      "lead": true,
+      "leadNumbers": [
+        "$678.12",
+        "$67b",
+        "2212",
+        "22126.7%",
+        "67b"
+      ],
+      "loops": [
+        7
+      ],
+      "loop1": false,
+      "loop2": true,
+      "saveCard": true
+    },
+    "ab": null,
+    "trial": null
+  }
+}
