@@ -1,0 +1,22 @@
+{
+  "date": "2026-12-08",
+  "lead": "Microsoft rose 3.99% to $476.88, adding about $136 billion of market value (our estimate from GuruFocus's share count), leading a software-driven tech rebound after two sessions of selling, on the same day its president Brad Smith urged Congress to pass an AI safety law.",
+  "ticker": "MSFT",
+  "move": "+4.0%",
+  "why": [
+    "Software and cybersecurity stocks led the market's rebound ahead of Wednesday's Fed decision, after two straight sessions of tech losses; Microsoft was the biggest gainer among major tech names (Yahoo Finance, Motley Fool, Crypto Briefing). No outlet confirms a single company-specific cause.",
+    "Brad Smith, Microsoft's vice chair and president, urged Congress in a blog post and on CNBC to pass a bipartisan AI safety law in the first half of 2027, including statutory power to halt or delay hazardous AI systems, limits on models that can break standard encryption, and know-your-customer rules for cloud providers (JKN, Yahoo Finance).",
+    "Tigress Financial raised its price target to $710 from $690 and kept a Buy rating (GuruFocus).",
+    "Turn: shares remain 14.7% below the 52-week high of $559.15 (JKN), after an 8.7% loss in the week to Dec 4. Next: the Fed's rate decision on Wednesday, Dec 9, with a hike widely expected (Vista Partners).",
+    "Market: S&P 500 +0.48% to 7,257.08, Nasdaq +0.84%, Dow +0.63%; SailPoint +11% on results, Tesla -0.9% after Monday's record drop, Alphabet -1.1% (Vista Partners, Unusual Whales)."
+  ],
+  "sources": [
+    {"url": "https://www.fool.com/coverage/stock-market-today/2026/12/08/stock-market-today-dec-8-nasdaq-rebounds-as-microsoft-surges-4-and-ai-stocks-find-their-footing/", "title": "Stock Market Today, Dec. 8: Nasdaq Rebounds as Microsoft Surges 4% and AI Stocks Find Their Footing", "published": "Dec 8, 2026"},
+    {"url": "https://finance.yahoo.com/markets/live/stock-market-today-tuesday-dec-8-dow-sp-500-nasdaq-091431911.html", "title": "Stock market today: Dow, S&P 500, Nasdaq rebound as software stocks climb, with Fed in focus", "published": "Dec 8, 2026"},
+    {"url": "https://news.jkn.co.kr/editions/english/post/1152741", "title": "Microsoft Shares Gain 4% as Tech Giant Urges Congress to Regulate Frontier AI", "published": "Dec 8, 2026"},
+    {"url": "https://www.gurufocus.com/news/9245527/why-microsoft-msft-stock-is-up-today-ai-safety-push-price-target-raise", "title": "Why Microsoft (MSFT) Stock Is Up Today: AI Safety Push, Price Target Raise", "published": "Dec 8, 2026"},
+    {"url": "https://vistapglobal.com/wall-street-closes-higher-as-tech-rebounds-ahead-of-wednesdays-fed-decision-daily-market-summary-for-tuesday-december-8-2026-amzn-ant-bug-eprx-gs-googl-modd-nvda-okta-panw-sail-ser/", "title": "Wall Street Closes Higher as Tech Rebounds Ahead of Wednesday's Fed Decision", "published": "Dec 8, 2026"},
+    {"url": "https://cryptobriefing.com/nasdaq-rebounds-microsoft-leads-tech-recovery", "title": "Nasdaq rebounds 0.84% as Microsoft leads a tech recovery", "published": "Dec 8, 2026"}
+  ],
+  "reel": "plans/daily/2026-12-08.json"
+}
