@@ -1,0 +1,135 @@
+{
+  "video": "reels/2026-12-08.mp4",
+  "caption": "Microsoft stock rose 4% on Tuesday to $476.88, adding about $136 billion of market value, as software stocks led a tech rebound after two days of selling.\nThe same day, Microsoft president Brad Smith urged Congress to pass an AI safety law in the first half of 2027, including power to halt dangerous AI models. Tigress Financial also raised its price target to $710. Shares are still about 15% below their 52-week high of $559.15.\n\nGet this week's five, free every Saturday → link in bio.\n\n#microsoft #msft #techstocks #aisafety #stockmarket\n\nSources: The Motley Fool (Dec 8), Yahoo Finance (Dec 8), JKN (Dec 8), GuruFocus (Dec 8), Vista Partners (Dec 8). Market value added is our estimate from GuruFocus's share count. Not investment advice.",
+  "posted": null,
+  "meta": {
+    "plan": "plans/daily/2026-12-08.json",
+    "id": "2026-12-08",
+    "kind": "daily",
+    "title": "Microsoft +4%, about $136B added, as it asks Congress for AI limits",
+    "structure": "what-happens-next (the bounce, the why, the ask, the gap, the Fed test)",
+    "hookFamily": "versus flip (+4% vs asking to stop ai risk)",
+    "hookFamilyMain": "versus",
+    "music": "lift",
+    "opening": "open.logo",
+    "hookVoice": "Microsoft rose 4%.",
+    "hookCaption": "+$136B in one day.",
+    "hookScore": 42.8,
+    "scriptScore": 100,
+    "scenes": [
+      "open.logo",
+      "headline",
+      "priceSlam",
+      "causeChain",
+      "illustration",
+      "causeChain",
+      "counter",
+      "calendarCta",
+      "endCard"
+    ],
+    "illustrations": 1,
+    "portrait": false,
+    "endCard": "save",
+    "seconds": 28.667,
+    "timing": "narrated",
+    "timeline": [
+      {
+        "i": 0,
+        "type": "open.logo",
+        "from": 0,
+        "to": 1.267,
+        "voice": "Microsoft rose 4%.",
+        "caption": "+$136B in one day."
+      },
+      {
+        "i": 1,
+        "type": "headline",
+        "from": 1.267,
+        "to": 2.8,
+        "voice": "It asked: stop AI risk.",
+        "caption": "Then: AI brakes."
+      },
+      {
+        "i": 2,
+        "type": "priceSlam",
+        "from": 2.8,
+        "to": 6.967,
+        "voice": "$136 billion added, while the S and P rose only 0.5%.",
+        "caption": "S&P 500: only +0.5%."
+      },
+      {
+        "i": 3,
+        "type": "causeChain",
+        "from": 6.967,
+        "to": 9.5,
+        "voice": "It rose as software stocks bounced after two days of selling.",
+        "caption": "Software bounced."
+      },
+      {
+        "i": 4,
+        "type": "illustration",
+        "from": 9.5,
+        "to": 12.433,
+        "voice": "Brad Smith wants regulators able to halt dangerous AI releases.",
+        "caption": "Halt unsafe AI."
+      },
+      {
+        "i": 5,
+        "type": "causeChain",
+        "from": 12.433,
+        "to": 15.867,
+        "voice": "He wants that law by mid-2027, covering AI that breaks encryption.",
+        "caption": "Law by mid-2027."
+      },
+      {
+        "i": 6,
+        "type": "counter",
+        "from": 15.867,
+        "to": 18.667,
+        "voice": "Still, shares sit nearly 15% under their 52-week high.",
+        "caption": "Still −15% from its high."
+      },
+      {
+        "i": 7,
+        "type": "calendarCta",
+        "from": 18.667,
+        "to": 22.667,
+        "voice": "The $136 billion rebound's first test: the Fed, on Wednesday.",
+        "caption": "+$136B meets Dec 9."
+      },
+      {
+        "i": 8,
+        "type": "endCard",
+        "from": 22.667,
+        "to": 28.667,
+        "voice": "Save this one. All five numbers, free every Saturday.",
+        "caption": ""
+      }
+    ],
+    "narrator": "af_bella",
+    "drawingStyle": "hatch",
+    "account": "@fivebeforemonday",
+    "palette": "broadsheet",
+    "openingLayout": null,
+    "firstFrameFix": true,
+    "blocks": {
+      "lead": true,
+      "leadNumbers": [
+        "$458.57",
+        "$476.88",
+        "0.48%",
+        "0.5%",
+        "3.99%",
+        "500"
+      ],
+      "loops": [
+        7
+      ],
+      "loop1": false,
+      "loop2": true,
+      "saveCard": true
+    },
+    "ab": null,
+    "trial": null
+  }
+}
