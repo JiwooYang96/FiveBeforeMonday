@@ -1,0 +1,131 @@
+{
+  "video": "reels-chips/2026-12-08.mp4",
+  "caption": "Supermicro stock fell as much as 10% on Tuesday after federal prosecutors added a third man to the case over $2.5 billion of Nvidia-chip servers allegedly smuggled to China.\nThe company says the accused are rogue individuals, that it blocked the buyer, Megaspeed, in early 2025, and that it is not charged. Shares closed down 3.2% at $22.34. Nvidia's delayed quarterly report is due Wednesday, Dec 9.\n\nGet this week's five, free every Saturday → link in bio.\n\n#supermicro #smci #semiconductors #exportcontrols #aiservers\n\nSources: The Motley Fool (Dec 8), The Company Chronicle (Dec 8), MarketScreener/Dow Jones (Dec 8), Crypto Briefing (Dec 8), The Register (Dec 8). Not investment advice.",
+  "posted": null,
+  "meta": {
+    "plan": "plans/chips/2026-12-08.json",
+    "id": "chips-2026-12-08",
+    "kind": "daily",
+    "title": "Supermicro −10% intraday: a third man charged",
+    "structure": "single number (the $2.5B case: who, how, the company's answer, the next date)",
+    "hookFamily": "number + cause (a third man charged)",
+    "hookFamilyMain": "number",
+    "music": "tense",
+    "opening": "open.logo",
+    "hookVoice": "Supermicro briefly lost 10%.",
+    "hookCaption": "−10% at Tuesday's low.",
+    "hookScore": 57.199999999999996,
+    "scriptScore": 100,
+    "scenes": [
+      "open.logo",
+      "stampList",
+      "counter",
+      "causeChain",
+      "illustration",
+      "priceSlam",
+      "counter",
+      "calendarCta",
+      "endCard"
+    ],
+    "illustrations": 1,
+    "portrait": false,
+    "endCard": "save",
+    "seconds": 28.267,
+    "timing": "narrated",
+    "timeline": [
+      {
+        "i": 0,
+        "type": "open.logo",
+        "from": 0,
+        "to": 1.567,
+        "voice": "Supermicro briefly lost 10%.",
+        "caption": "−10% at Tuesday's low."
+      },
+      {
+        "i": 1,
+        "type": "stampList",
+        "from": 1.567,
+        "to": 3.133,
+        "voice": "Prosecutors charged a third man.",
+        "caption": "A third man charged."
+      },
+      {
+        "i": 2,
+        "type": "counter",
+        "from": 3.133,
+        "to": 6.967,
+        "voice": "Shares fell after prosecutors alleged $2.5 billion of Nvidia servers reached China.",
+        "caption": "$2.5B of servers, to China."
+      },
+      {
+        "i": 3,
+        "type": "causeChain",
+        "from": 6.967,
+        "to": 9.867,
+        "voice": "Prosecutors say altered labels and front companies hid the real buyers.",
+        "caption": "Fake labels, front firms."
+      },
+      {
+        "i": 4,
+        "type": "illustration",
+        "from": 9.867,
+        "to": 12.833,
+        "voice": "Two of the three accused once worked at Supermicro, including a co-founder.",
+        "caption": "2 of 3: ex-staff."
+      },
+      {
+        "i": 5,
+        "type": "priceSlam",
+        "from": 12.833,
+        "to": 16.5,
+        "voice": "Still, Supermicro says it isn't charged, and shares closed down just 3.2%.",
+        "caption": "Closed −3.2%."
+      },
+      {
+        "i": 6,
+        "type": "counter",
+        "from": 16.5,
+        "to": 18.667,
+        "voice": "The stock now sits 56% below its June peak.",
+        "caption": "−56% from its June peak."
+      },
+      {
+        "i": 7,
+        "type": "calendarCta",
+        "from": 18.667,
+        "to": 22.267,
+        "voice": "Supermicro's 10% scare from Tuesday meets Nvidia's delayed report, December 9.",
+        "caption": "Next: Dec 9."
+      },
+      {
+        "i": 8,
+        "type": "endCard",
+        "from": 22.267,
+        "to": 28.267,
+        "voice": "Save this one. All five numbers, free every Saturday.",
+        "caption": ""
+      }
+    ],
+    "narrator": "bf_emma",
+    "drawingStyle": "riso",
+    "account": "@5beforemonday",
+    "palette": "midnight",
+    "openingLayout": null,
+    "firstFrameFix": true,
+    "blocks": {
+      "lead": true,
+      "leadNumbers": [
+        "$2.5b",
+        "13%"
+      ],
+      "loops": [
+        6
+      ],
+      "loop1": false,
+      "loop2": true,
+      "saveCard": true
+    },
+    "ab": null,
+    "trial": null
+  }
+}
