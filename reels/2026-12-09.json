@@ -1,0 +1,140 @@
+{
+  "video": "reels/2026-12-09.mp4",
+  "caption": "Adobe stock fell about 7% after hours on Wednesday, to $194, even though its fiscal fourth quarter set a record: revenue of $6.87 billion beat Wall Street's forecast.\nThe reason: Adobe expects 2027 sales of $27.9 to $28.1 billion, below the roughly $29 billion analysts expected. That is about 5% growth, after 12% this year, as investors worry AI tools will cut demand for its software. Shares had already fallen 5.7% in Wednesday's session and are down nearly 40% this year.\n\nThe full why, with charts, lands Sunday for members → link in bio.\n\n#adobe #adbe #adobestock #earnings #techstocks\n\nSources: Yahoo Finance / Investing.com (Dec 9), Yahoo Finance (Dec 9), Trefis (Dec 9). Growth rate is our math from Adobe's figures. After-hours prices can change by the open. Not investment advice.",
+  "posted": null,
+  "meta": {
+    "plan": "plans/daily/2026-12-09.json",
+    "id": "2026-12-09",
+    "kind": "daily",
+    "title": "Adobe −7% after hours: record quarter, 2027 forecast ~$1B short",
+    "structure": "myth vs fact (a record quarter vs the forecast that sank it)",
+    "hookFamily": "belief break (record quarter, stock still fell)",
+    "hookFamilyMain": "belief",
+    "music": "tense",
+    "opening": "open.illustration",
+    "hookVoice": "Adobe lost 7%.",
+    "hookCaption": "Record quarter. −7%.",
+    "hookScore": 54.8,
+    "scriptScore": 100,
+    "scenes": [
+      "open.illustration",
+      "headline",
+      "counter",
+      "causeChain",
+      "versus",
+      "counter",
+      "illustration",
+      "versus",
+      "calendarCta",
+      "endCard"
+    ],
+    "illustrations": 2,
+    "portrait": false,
+    "endCard": "save",
+    "seconds": 32.767,
+    "timing": "narrated",
+    "timeline": [
+      {
+        "i": 0,
+        "type": "open.illustration",
+        "from": 0,
+        "to": 1.267,
+        "voice": "Adobe lost 7%.",
+        "caption": "Record quarter. −7%."
+      },
+      {
+        "i": 1,
+        "type": "headline",
+        "from": 1.267,
+        "to": 2.533,
+        "voice": "Record sales didn't stop it.",
+        "caption": "A record wasn't enough."
+      },
+      {
+        "i": 2,
+        "type": "counter",
+        "from": 2.533,
+        "to": 6.533,
+        "voice": "Quarterly sales hit a record $6.87 billion, beating Wall Street's forecast.",
+        "caption": "Record sales."
+      },
+      {
+        "i": 3,
+        "type": "causeChain",
+        "from": 6.533,
+        "to": 10.5,
+        "voice": "Shares fell as Adobe forecast 2027 sales of $28 billion.",
+        "caption": "The 2027 forecast."
+      },
+      {
+        "i": 4,
+        "type": "versus",
+        "from": 10.5,
+        "to": 14.167,
+        "voice": "Analysts expected $29 billion, a billion more than Adobe's forecast.",
+        "caption": "About $1B short."
+      },
+      {
+        "i": 5,
+        "type": "counter",
+        "from": 14.167,
+        "to": 16.867,
+        "voice": "That means growth of about 5%, less than half this year's.",
+        "caption": "Growth halves."
+      },
+      {
+        "i": 6,
+        "type": "illustration",
+        "from": 16.867,
+        "to": 20.3,
+        "voice": "Investors fear AI tools will cut demand for Adobe's design software.",
+        "caption": "The AI worry."
+      },
+      {
+        "i": 7,
+        "type": "versus",
+        "from": 20.3,
+        "to": 23.9,
+        "voice": "Still, Adobe's 2027 profit forecast beat Wall Street's estimate.",
+        "caption": "Still, profit beats."
+      },
+      {
+        "i": 8,
+        "type": "calendarCta",
+        "from": 23.9,
+        "to": 26.767,
+        "voice": "Thursday's open is the first real test of that 7% drop.",
+        "caption": "−7% meets Thursday."
+      },
+      {
+        "i": 9,
+        "type": "endCard",
+        "from": 26.767,
+        "to": 32.767,
+        "voice": "Save this one. All five numbers, free every Saturday.",
+        "caption": ""
+      }
+    ],
+    "narrator": "af_bella",
+    "drawingStyle": "pencil",
+    "account": "@fivebeforemonday",
+    "palette": "broadsheet",
+    "openingLayout": "stack",
+    "firstFrameFix": true,
+    "blocks": {
+      "lead": true,
+      "leadNumbers": [
+        "$6.83b",
+        "$6.87b"
+      ],
+      "loops": [
+        8
+      ],
+      "loop1": false,
+      "loop2": true,
+      "saveCard": true
+    },
+    "ab": null,
+    "trial": null
+  }
+}
