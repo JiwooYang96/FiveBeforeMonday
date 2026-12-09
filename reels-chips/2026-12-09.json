@@ -1,0 +1,132 @@
+{
+  "video": "reels-chips/2026-12-09.mp4",
+  "caption": "Micron stock jumped 11% on Wednesday, the day the two-year CHIPS Act limit on its share buybacks expired.\nMicron took $6.2 billion in CHIPS Act funding, which barred large buybacks for two years. Now it can use a $35 billion authorization, and its CFO says it will return all excess cash. The catch: NAND contract prices fell 8% in November, the first drop in 23 months, and shares are still 41% below their $1,255 high. Earnings land Thursday, Dec 17.\n\nGet this week's five, free every Saturday → link in bio.\n\n#micron #mu #semiconductors #memorychips #chipstocks\n\nSources: The Motley Fool (Dec 9), Yahoo Finance (Dec 9), Briefs Finance (Dec 7), Vista Partners (Dec 9), DRAMeXchange via Yahoo Finance. Not investment advice.",
+  "posted": null,
+  "meta": {
+    "plan": "plans/chips/2026-12-09.json",
+    "id": "chips-2026-12-09",
+    "kind": "daily",
+    "title": "Micron +11%: the buyback limit ends",
+    "structure": "timeline (the two-year clock: grant, buyback plan, unlock day, earnings)",
+    "hookFamily": "number + deadline (banned from buybacks until today)",
+    "hookFamilyMain": "number",
+    "music": "lift",
+    "opening": "open.ticker",
+    "hookVoice": "Micron jumped 11%.",
+    "hookCaption": "+11% in one day.",
+    "hookScore": 42.8,
+    "scriptScore": 100,
+    "scenes": [
+      "open.ticker",
+      "headline",
+      "counter",
+      "timeline",
+      "counter",
+      "illustration",
+      "causeChain",
+      "calendarCta",
+      "endCard"
+    ],
+    "illustrations": 1,
+    "portrait": false,
+    "endCard": "save",
+    "seconds": 28.233,
+    "timing": "narrated",
+    "timeline": [
+      {
+        "i": 0,
+        "type": "open.ticker",
+        "from": 0,
+        "to": 1.4,
+        "voice": "Micron jumped 11%.",
+        "caption": "+11% in one day."
+      },
+      {
+        "i": 1,
+        "type": "headline",
+        "from": 1.4,
+        "to": 2.767,
+        "voice": "Banned from buybacks until today.",
+        "caption": "Buyback ban: over."
+      },
+      {
+        "i": 2,
+        "type": "counter",
+        "from": 2.767,
+        "to": 5.867,
+        "voice": "That added about $85 billion, a tenth of Micron's value.",
+        "caption": "+$85B in a day."
+      },
+      {
+        "i": 3,
+        "type": "timeline",
+        "from": 5.867,
+        "to": 9.633,
+        "voice": "Because its $6.2 billion CHIPS grant from 2024 barred big buybacks.",
+        "caption": "A two-year limit ended."
+      },
+      {
+        "i": 4,
+        "type": "counter",
+        "from": 9.633,
+        "to": 12.967,
+        "voice": "That frees a $35 billion buyback, 4% of Micron's value.",
+        "caption": "$35B buyback, unlocked."
+      },
+      {
+        "i": 5,
+        "type": "illustration",
+        "from": 12.967,
+        "to": 15.667,
+        "voice": "Its finance chief says Micron will return all of its excess cash.",
+        "caption": "100% of excess cash back."
+      },
+      {
+        "i": 6,
+        "type": "causeChain",
+        "from": 15.667,
+        "to": 19.033,
+        "voice": "Still, flash memory prices fell 8%, the first drop in 23 months.",
+        "caption": "Flash memory prices dipped."
+      },
+      {
+        "i": 7,
+        "type": "calendarCta",
+        "from": 19.033,
+        "to": 22.233,
+        "voice": "The 11% jump meets its first earnings test on December 17.",
+        "caption": "The test: Dec 17."
+      },
+      {
+        "i": 8,
+        "type": "endCard",
+        "from": 22.233,
+        "to": 28.233,
+        "voice": "Save this one. All five numbers, free every Saturday.",
+        "caption": ""
+      }
+    ],
+    "narrator": "af_heart",
+    "drawingStyle": "hatch",
+    "account": "@5beforemonday",
+    "palette": "broadsheet",
+    "openingLayout": null,
+    "firstFrameFix": true,
+    "blocks": {
+      "lead": true,
+      "leadNumbers": [
+        "$739.08",
+        "$852b",
+        "$85b"
+      ],
+      "loops": [
+        7
+      ],
+      "loop1": false,
+      "loop2": true,
+      "saveCard": true
+    },
+    "ab": null,
+    "trial": null
+  }
+}
