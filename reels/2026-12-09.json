@@ -31,7 +31,7 @@
     "illustrations": 2,
     "portrait": false,
     "endCard": "save",
-    "seconds": 32.767,
+    "seconds": 32.833,
     "timing": "narrated",
     "timeline": [
       {
@@ -102,15 +102,15 @@
         "i": 8,
         "type": "calendarCta",
         "from": 23.9,
-        "to": 26.767,
+        "to": 26.833,
         "voice": "Thursday's open is the first real test of that 7% drop.",
         "caption": "−7% meets Thursday."
       },
       {
         "i": 9,
         "type": "endCard",
-        "from": 26.767,
-        "to": 32.767,
+        "from": 26.833,
+        "to": 32.833,
         "voice": "Save this one. All five numbers, free every Saturday.",
         "caption": ""
       }
