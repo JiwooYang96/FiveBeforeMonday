@@ -1,0 +1,36 @@
+{
+  "date": "2026-12-09",
+  "lead": "Adobe fell about 6.8% after hours to $194.03 (from a $208.10 close, itself down 5.66% on the day) after a record fiscal fourth quarter came with a 2027 sales forecast of $27.9-28.1 billion, below the roughly $29.05 billion Wall Street expected.",
+  "ticker": "ADBE",
+  "move": "-6.8% after hours (-5.7% regular session)",
+  "why": [
+    "Adobe guided fiscal 2027 revenue to $27.90-28.10 billion vs a ~$29.05 billion consensus, roughly 5% growth after 12% in fiscal 2026 ($26.64 billion; growth is our math) (Yahoo Finance / Investing.com).",
+    "Q4 itself beat: record revenue of $6.87 billion (+11%) vs $6.83 billion expected, adjusted EPS $6.38 vs $6.33 (Yahoo Finance / Investing.com).",
+    "Backdrop: worries that generative AI tools could erode demand for Adobe's subscription software; shares were down nearly 40% this year before the report. It was the first report under new CEO Anil Chakravarthy, who took over Dec 1 (Yahoo Finance).",
+    "Turn: the FY27 adjusted EPS guide of $28.00-28.20 is above the $27.60 estimate. Next: first full session after results, Thursday Dec 10.",
+    "Market: the Fed raised rates 25 bp to 4-4.25% (12-0) and signalled more hikes in 2027; S&P 500 +0.01% to 7,258.07, Nasdaq +0.16%, Dow -0.01%. Microsoft -3.98% to $457.89 amid Copilot concerns (cause not verified in an opened page); Micron +11.13% as a CHIPS Act buyback limit expired (Vista Partners)."
+  ],
+  "sources": [
+    {
+      "url": "https://finance.yahoo.com/markets/stocks/articles/adobe-shares-fall-q4-beat-214330708.html",
+      "title": "Adobe shares fall after Q4 beat as FY27 outlook disappoints",
+      "published": "Dec 9, 2026"
+    },
+    {
+      "url": "https://finance.yahoo.com/markets/stocks/article/adobe-to-report-quarterly-results-as-software-stock-lags-amid-ai-disruption-worries-211236418.html",
+      "title": "Adobe stock sinks as 2027 revenue forecast disappoints",
+      "published": "Dec 9, 2026"
+    },
+    {
+      "url": "https://trefis.com/stock/adbe/articles/631712/adobe-s-profit-is-up-60-its-stock-down-68/2026-12-09",
+      "title": "Adobe's Profit Is Up 60%, Its Stock Down 68%",
+      "published": "Dec 9, 2026"
+    },
+    {
+      "url": "https://vistapglobal.com/sp-500-dow-and-nasdaq-close-little-changed-as-the-fed-signals-more-hikes-bitcoin-gold-micron-and-chewy-in-focus-december-9-2026-ant-avgo-chwy-coin-eprx-jpm-modd-mu-nvda-ser-s/",
+      "title": "S&P 500, Dow and Nasdaq Close Little Changed as the Fed Signals More Hikes",
+      "published": "Dec 9, 2026"
+    }
+  ],
+  "reel": "plans/daily/2026-12-09.json"
+}
