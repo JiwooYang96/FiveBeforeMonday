@@ -1,0 +1,131 @@
+{
+  "video": "reels/2026-12-10.mp4",
+  "caption": "Apple stock fell 3.1% on Thursday to $341.30, slipping below a $5 trillion market value and losing more than $100 billion in a day.\nThe cause wasn't Apple news: November inflation stayed at 3.7%, one day after the Fed raised rates to 4.00-4.25% and signaled more hikes in 2027. Higher rates make future profits worth less today, so the biggest stocks fell hardest, and nearly 95% of S&P 500 stocks fell with them. Next test: the Fed's January 27 decision.\n\nGet this week's five, free every Saturday → link in bio.\n\n#apple #aapl #applestock #inflation #stockmarket\n\nSources: AppleInsider (Dec 10), Yahoo Finance live coverage (Dec 10), AP via Yahoo Finance (Dec 10), FinanceFeeds (Dec 10), Reuters via BusinessDay (Dec 10), Thrive in Markets FOMC calendar. Not investment advice.",
+  "posted": null,
+  "meta": {
+    "plan": "plans/daily/2026-12-10.json",
+    "id": "2026-12-10",
+    "kind": "daily",
+    "title": "Apple −3.1%: under $5 trillion on sticky inflation",
+    "structure": "escalation -> rehook -> open loop (Apple, the cause, the whole market, the Fed test)",
+    "hookFamily": "number + cause (inflation cost apple $100b)",
+    "hookFamilyMain": "number",
+    "music": "tense",
+    "opening": "open.logo",
+    "hookVoice": "Apple lost over $100 billion on inflation.",
+    "hookCaption": "Inflation cost Apple $100B+.",
+    "hookScore": 66.19999999999999,
+    "scriptScore": 100,
+    "scenes": [
+      "open.logo",
+      "priceSlam",
+      "causeChain",
+      "priceSlam",
+      "illustration",
+      "lineMove",
+      "grid100",
+      "calendarCta",
+      "endCard"
+    ],
+    "illustrations": 1,
+    "portrait": false,
+    "endCard": "save",
+    "seconds": 50.3,
+    "timing": "narrated",
+    "timeline": [
+      {
+        "i": 0,
+        "type": "open.logo",
+        "from": 0,
+        "to": 3.567,
+        "voice": "Apple lost over $100 billion on inflation.",
+        "caption": "Inflation cost Apple $100B+."
+      },
+      {
+        "i": 1,
+        "type": "priceSlam",
+        "from": 3.567,
+        "to": 10.167,
+        "voice": "Shares fell 3.1%, pushing Apple below the $5 trillion value it first hit in July.",
+        "caption": "Below $5 trillion."
+      },
+      {
+        "i": 2,
+        "type": "causeChain",
+        "from": 10.167,
+        "to": 15.633,
+        "voice": "Because November inflation stayed at 3.7%, no better than the month before.",
+        "caption": "Inflation stuck at 3.7%."
+      },
+      {
+        "i": 3,
+        "type": "priceSlam",
+        "from": 15.633,
+        "to": 21.633,
+        "voice": "That came one day after the Fed raised rates to 4.25%, up from 4%.",
+        "caption": "A rate hike the day before."
+      },
+      {
+        "i": 4,
+        "type": "illustration",
+        "from": 21.633,
+        "to": 26.1,
+        "voice": "Higher rates make the future profits big tech is priced on worth less today.",
+        "caption": "Higher rates, smaller future."
+      },
+      {
+        "i": 5,
+        "type": "lineMove",
+        "from": 26.1,
+        "to": 32.133,
+        "voice": "So the selloff spread: the S&P 500 closed 9.9% below its record high.",
+        "caption": "S&P 500: 9.9% off its high."
+      },
+      {
+        "i": 6,
+        "type": "grid100",
+        "from": 32.133,
+        "to": 38.433,
+        "voice": "Still, no Apple news caused this: nearly 95% of S&P 500 stocks fell too.",
+        "caption": "Not just Apple: 95% fell."
+      },
+      {
+        "i": 7,
+        "type": "calendarCta",
+        "from": 38.433,
+        "to": 44.3,
+        "voice": "The next test for Apple's $5 trillion mark comes from the Fed on January 27.",
+        "caption": "Next test: Jan 27."
+      },
+      {
+        "i": 8,
+        "type": "endCard",
+        "from": 44.3,
+        "to": 50.3,
+        "voice": "Save this one. All five numbers, free every Saturday.",
+        "caption": ""
+      }
+    ],
+    "narrator": "af_heart",
+    "drawingStyle": "hatch",
+    "account": "@fivebeforemonday",
+    "palette": "broadsheet",
+    "openingLayout": null,
+    "firstFrameFix": true,
+    "blocks": {
+      "lead": true,
+      "leadNumbers": [
+        "$5t",
+        "3.1%"
+      ],
+      "loops": [
+        7
+      ],
+      "loop1": false,
+      "loop2": true,
+      "saveCard": true
+    },
+    "ab": null,
+    "trial": null
+  }
+}
