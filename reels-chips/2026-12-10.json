@@ -1,0 +1,150 @@
+{
+  "video": "reels-chips/2026-12-10.mp4",
+  "caption": "Nvidia stock fell 5.5% Thursday to $125.57, about a dollar above its 52-week low, after its late quarterly report warned of possible export-control fines, on a day the S&P 500 fell 2.9%.\nThe 10-Q, filed five days late, says Nvidia is reviewing Taiwan deliveries of controlled chips to one customer, will self-report any violations, and that fines are \"reasonably possible and could be material.\" It can't yet estimate the amount. Shares had first risen 2.9% after hours Wednesday. Next earnings are due in late February.\n\nGet this week's five, free every Saturday → link in bio.\n\n#nvidia #nvda #semiconductors #exportcontrols #chipstocks\n\nSources: The Motley Fool (Dec 10), Tom's Hardware (Dec 10), Nacionale News (Dec 9), Investing.com (Dec 10). Not investment advice.",
+  "posted": null,
+  "meta": {
+    "plan": "plans/chips/2026-12-10.json",
+    "id": "chips-2026-12-10",
+    "kind": "daily",
+    "title": "Nvidia -5.5%: the export fine warning",
+    "structure": "versus (filing night +2.9% vs Thursday close -5.5%; the warning, the size of fines, the unknown)",
+    "hookFamily": "number + unknown (a fine it can't size yet)",
+    "hookFamilyMain": "number",
+    "music": "tense",
+    "opening": "open.illustration",
+    "hookVoice": "Nvidia lost 5.5% on a fine warning.",
+    "hookCaption": "−5.5% on a fine warning.",
+    "hookScore": 63.199999999999996,
+    "scriptScore": 100,
+    "scenes": [
+      "open.illustration",
+      "headline",
+      "priceSlam",
+      "causeChain",
+      "counter",
+      "headline",
+      "counter",
+      "illustration",
+      "versus",
+      "calendarCta",
+      "endCard"
+    ],
+    "illustrations": 2,
+    "portrait": false,
+    "endCard": "save",
+    "seconds": 58.867,
+    "timing": "narrated",
+    "timeline": [
+      {
+        "i": 0,
+        "type": "open.illustration",
+        "from": 0,
+        "to": 3.467,
+        "voice": "Nvidia lost 5.5% on a fine warning.",
+        "caption": "−5.5% on a fine warning."
+      },
+      {
+        "i": 1,
+        "type": "headline",
+        "from": 3.467,
+        "to": 5.867,
+        "voice": "Even Nvidia can't size it.",
+        "caption": "The bill: unknown."
+      },
+      {
+        "i": 2,
+        "type": "priceSlam",
+        "from": 5.867,
+        "to": 12.467,
+        "voice": "Shares closed at $125.57, a dollar above their 52-week low.",
+        "caption": "$125.57, near a 1-year low."
+      },
+      {
+        "i": 3,
+        "type": "causeChain",
+        "from": 12.467,
+        "to": 18.133,
+        "voice": "Because its quarterly report, five days late, says export fines are reasonably possible.",
+        "caption": "A late filing, a fine warning."
+      },
+      {
+        "i": 4,
+        "type": "counter",
+        "from": 18.133,
+        "to": 24.6,
+        "voice": "Nvidia sold $69.3 billion in Taiwan in nine months; one buyer is under review.",
+        "caption": "$69.3B of Taiwan sales."
+      },
+      {
+        "i": 5,
+        "type": "headline",
+        "from": 24.6,
+        "to": 29.767,
+        "voice": "Top chips need US permission to ship; Nvidia will self-report any violations.",
+        "caption": "Top chips need US permission."
+      },
+      {
+        "i": 6,
+        "type": "counter",
+        "from": 29.767,
+        "to": 36,
+        "voice": "Such fines run up to twice a shipment; Applied Materials paid $252 million.",
+        "caption": "Fines up to 2x the shipment."
+      },
+      {
+        "i": 7,
+        "type": "illustration",
+        "from": 36,
+        "to": 41.467,
+        "voice": "Nvidia is now down almost 50% since early October, the Motley Fool notes.",
+        "caption": "Down almost 50% since Oct."
+      },
+      {
+        "i": 8,
+        "type": "versus",
+        "from": 41.467,
+        "to": 47.633,
+        "voice": "Yet shares first rose 2.9% after hours Wednesday, when the late filing finally arrived.",
+        "caption": "Up first, then down."
+      },
+      {
+        "i": 9,
+        "type": "calendarCta",
+        "from": 47.633,
+        "to": 52.867,
+        "voice": "Nvidia can't estimate the fine yet; its next earnings come in late February.",
+        "caption": "Next test: late February."
+      },
+      {
+        "i": 10,
+        "type": "endCard",
+        "from": 52.867,
+        "to": 58.867,
+        "voice": "Save this one. All five numbers, free every Saturday.",
+        "caption": ""
+      }
+    ],
+    "narrator": "af_heart",
+    "drawingStyle": "pencil",
+    "account": "@5beforemonday",
+    "palette": "terminal",
+    "openingLayout": "stack",
+    "firstFrameFix": true,
+    "blocks": {
+      "lead": true,
+      "leadNumbers": [
+        "$124.50",
+        "$125.57",
+        "$132.82"
+      ],
+      "loops": [
+        9
+      ],
+      "loop1": false,
+      "loop2": true,
+      "saveCard": true
+    },
+    "ab": null,
+    "trial": null
+  }
+}
