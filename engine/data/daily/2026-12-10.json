@@ -1,0 +1,20 @@
+{
+  "date": "2026-12-10",
+  "lead": "Apple fell 3.1% to $341.30 and closed below a $5 trillion market value, losing more than $100 billion, as November inflation stayed at 3.7% a day after the Fed's rate hike, in a selloff where the S&P 500 fell 2.9% and nearly 95% of its stocks declined.",
+  "ticker": "AAPL",
+  "move": "-3.1%",
+  "why": [
+    "November CPI rose 3.7% year over year, unchanged from the prior reading, keeping inflation sticky (Yahoo Finance).",
+    "The Fed raised rates a quarter point to 4.00-4.25% on Dec 9 and its dot plot showed at least two more hikes in 2027; traders added bets on a January hike (Yahoo Finance, FinanceFeeds).",
+    "AI financing worries (Nscale pausing a West Virginia data center, Nvidia's delayed 10-Q) hit tech broadly; Reuters gave no Apple-specific reason (Reuters via BusinessDay).",
+    "S&P 500 -2.91%, Dow -1,586.58 points (-3.1%), Nasdaq -3.0%; S&P closed about 9.9% below its record (AP via Yahoo Finance). Microsoft -3.56%, Alphabet -3.74%, Amazon -2.97%."
+  ],
+  "sources": [
+    {"url": "https://appleinsider.com/articles/26/12/10/aapl-closes-below-5t-as-tech-stocks-shrink-post-nvidia-scandal", "title": "AAPL closes below $5T as tech stocks shrink post Nvidia scandal", "published": "Dec 10, 2026"},
+    {"url": "https://finance.yahoo.com/markets/live/stock-market-today-thursday-december-10-dow-sp-500-nasdaq-cpi-report-jensen-huang-135446470.html", "title": "Stock market today: Dow falls 1,500 points, S&P 500 and Nasdaq tank as Fed, AI angst returns", "published": "Dec 10, 2026"},
+    {"url": "https://finance.yahoo.com/markets/world-indices/articles/major-us-stock-indexes-fared-214633896.html", "title": "How major US stock indexes fared Thursday 12/10/2026", "published": "Dec 10, 2026"},
+    {"url": "https://www.businessday.co.za/markets/2026-12-10-wall-st-tumbles-as-renewed-ai-fears-jolt-tech-shares/", "title": "Wall St tumbles as renewed AI fears jolt tech shares", "published": "Dec 10, 2026"},
+    {"url": "https://financefeeds.com/oracle-orcl-stock-99-thursday-truist-buy-before-q2-results-bull-108-bear-90/", "title": "Oracle Stock $99.35: Truist Starts at Buy Before Q2 Results", "published": "Dec 10, 2026"}
+  ],
+  "reel": "plans/daily/2026-12-10.json"
+}
