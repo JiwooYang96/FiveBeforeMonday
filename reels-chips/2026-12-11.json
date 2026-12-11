@@ -1,0 +1,153 @@
+{
+  "video": "reels-chips/2026-12-11.mp4",
+  "caption": "Broadcom stock jumped 8.7% Friday to $350.80, two days after its earnings, as chip stocks rebounded from Thursday's selloff.\nAI chip sales rose 245% to $22.3 billion last quarter, and Broadcom raised its fiscal 2027 AI revenue forecast to $125 billion from $115 billion. It also raised its dividend 11% to 72 cents and approved up to $20 billion in buybacks. Still, shares sit about 29% below their $495 52-week high, and several analysts trimmed targets.\n\nGet this week's five, free every Saturday → link in bio.\n\n#broadcom #avgo #semiconductors #aichips #chipstocks\n\nSources: The Motley Fool (Dec 11), Benzinga (Dec 11), JKN (Dec 11). Not investment advice.",
+  "posted": null,
+  "meta": {
+    "plan": "plans/chips/2026-12-11.json",
+    "id": "chips-2026-12-11",
+    "kind": "daily",
+    "title": "Broadcom +8.7%: the AI forecast bounce",
+    "structure": "build-up (the quarter, the forecast, the catch)",
+    "hookFamily": "number + turn (jumped 8.7%, still 29% down)",
+    "hookFamilyMain": "number",
+    "music": "lift",
+    "opening": "open.logo",
+    "hookVoice": "Broadcom jumped 8.7% on its AI forecast.",
+    "hookCaption": "+8.7% on an AI forecast.",
+    "hookScore": 47.6,
+    "scriptScore": 100,
+    "scenes": [
+      "open.logo",
+      "illustration",
+      "priceSlam",
+      "chapters",
+      "causeChain",
+      "chapters",
+      "counter",
+      "chapters",
+      "compareBars",
+      "calendarCta",
+      "endCard"
+    ],
+    "illustrations": 1,
+    "portrait": false,
+    "endCard": "save",
+    "seconds": 55.867,
+    "timing": "narrated",
+    "timeline": [
+      {
+        "i": 0,
+        "type": "open.logo",
+        "from": 0,
+        "to": 3.667,
+        "voice": "Broadcom jumped 8.7% on its AI forecast.",
+        "caption": "+8.7% on an AI forecast."
+      },
+      {
+        "i": 1,
+        "type": "illustration",
+        "from": 3.667,
+        "to": 6.067,
+        "voice": "But it's still 29% down.",
+        "caption": "Still 29% below its high."
+      },
+      {
+        "i": 2,
+        "type": "priceSlam",
+        "from": 6.067,
+        "to": 12.667,
+        "voice": "It closed at $350.80, adding about $124 billion of value.",
+        "caption": "$350.80, about $124B added."
+      },
+      {
+        "i": 3,
+        "type": "chapters",
+        "from": 12.667,
+        "to": 16.633,
+        "voice": "The jump has three parts: the quarter, the forecast, and the catch.",
+        "caption": "The jump, in three parts."
+      },
+      {
+        "i": 4,
+        "type": "causeChain",
+        "from": 16.633,
+        "to": 23.033,
+        "voice": "Because its AI chip sales jumped 245% from a year ago, Broadcom reported.",
+        "caption": "AI chip sales up 245%."
+      },
+      {
+        "i": 5,
+        "type": "chapters",
+        "from": 23.033,
+        "to": 28.767,
+        "voice": "Results came Wednesday night; Thursday's tech selloff hid them until Friday's chip rebound.",
+        "caption": "Friday: chips rebounded."
+      },
+      {
+        "i": 6,
+        "type": "counter",
+        "from": 28.767,
+        "to": 35.367,
+        "voice": "Next year's AI goal rose to $125 billion, from $115 billion.",
+        "caption": "$125B of AI chips in FY27."
+      },
+      {
+        "i": 7,
+        "type": "chapters",
+        "from": 35.367,
+        "to": 38.367,
+        "voice": "Last, the catch.",
+        "caption": "Last: the catch."
+      },
+      {
+        "i": 8,
+        "type": "compareBars",
+        "from": 38.367,
+        "to": 43.6,
+        "voice": "Still, shares sit 29% below their high of $495.",
+        "caption": "Still 29% below its high."
+      },
+      {
+        "i": 9,
+        "type": "calendarCta",
+        "from": 43.6,
+        "to": 49.867,
+        "voice": "Next, Broadcom pays its raised dividend, 72 cents a share, on December 31.",
+        "caption": "Next: Dec 31 dividend."
+      },
+      {
+        "i": 10,
+        "type": "endCard",
+        "from": 49.867,
+        "to": 55.867,
+        "voice": "Save this one. All five numbers, free every Saturday.",
+        "caption": ""
+      }
+    ],
+    "narrator": "af_bella",
+    "drawingStyle": "riso",
+    "account": "@5beforemonday",
+    "palette": "gold",
+    "openingLayout": null,
+    "firstFrameFix": true,
+    "blocks": {
+      "lead": true,
+      "leadNumbers": [
+        "$124b",
+        "$322.66",
+        "$350.80"
+      ],
+      "loops": [
+        4,
+        6,
+        8,
+        9
+      ],
+      "loop1": true,
+      "loop2": true,
+      "saveCard": true
+    },
+    "ab": null,
+    "trial": null
+  }
+}
