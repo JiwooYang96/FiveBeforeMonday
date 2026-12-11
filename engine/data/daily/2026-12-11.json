@@ -1,0 +1,20 @@
+{
+  "date": "2026-12-11",
+  "lead": "Meta jumped 5.85% after JPMorgan named it one of its three top internet picks for 2027, betting 2027 marks 'peak burn' for big tech's AI cash drain, though analysts still expect Meta to be cash-short in 2028.",
+  "ticker": "META",
+  "move": "+5.85%",
+  "why": [
+    "JPMorgan named Meta, Amazon and Alphabet its top internet picks for 2027; Doug Anmuth expects 2027 to be the trough for hyperscaler free cash flow ('peak burn'), with improvement from 2028, and sees Meta revenue up 23% in 2027 (Investing.com, Yahoo Finance).",
+    "Meta guides 2026 capex to $135-145B, nearly double 2025's $72.2B; consensus free cash flow goes from $43.6B (2025) to -$48.7B (2027) and -$14.9B (2028) (Yahoo Finance/TIKR).",
+    "Also: Stifel started Meta at Buy with a $765 target, and Meta's Muse AI agent hit No. 1 on the iPhone free chart in all 27 EU countries after its Dec 7 launch (Investing.com, Stocktwits).",
+    "Tech rebounded after Thursday's selloff: Nasdaq +1.09%, S&P 500 +0.28%, Dow -0.31%; energy -4.8% as Brent fell about 6% (Vista Partners, Unusual Whales). Next: Meta's 2027 spending plan with Q4 results in late January."
+  ],
+  "sources": [
+    {"url": "https://www.investing.com/news/stock-market-news/these-are-jpmorgans-top-internet-picks-for-2027-5081839", "title": "These are JPMorgan's top internet picks for 2027", "published": "Dec 11, 2026"},
+    {"url": "https://finance.yahoo.com/markets/stocks/articles/meta-soars-5-jpmorgan-top-194624497.html", "title": "Meta Soars 5% on JPMorgan's Top 2027 Pick: Analyst Expects 2027 to Mark \"Peak Burn\"", "published": "Dec 11, 2026"},
+    {"url": "https://stocktwits.com/news-articles/markets/equity/meta-stock-jumps-as-jp-morgan-names-it-among-top-internet-picks-for-2027-muse-tops-eu-app-store-charts/cN580FaR9yD", "title": "Why Is Meta Stock Rising Today?", "published": "Dec 11, 2026"},
+    {"url": "https://www.chaincatcher.com/en/article/2312390", "title": "U.S. stock market close: Meta rose over 5%", "published": "Dec 12, 2026"},
+    {"url": "https://za.investing.com/news/stock-market-news/why-is-meta-platforms-stock-rallying-today-93CH-4624753", "title": "Why is Meta Platforms stock rallying today?", "published": "Dec 11, 2026"}
+  ],
+  "reel": "plans/daily/2026-12-11.json"
+}
