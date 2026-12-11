@@ -1,0 +1,130 @@
+{
+  "video": "reels/2026-12-11.mp4",
+  "caption": "Meta stock jumped 5.9% on Friday after JPMorgan named it one of its three top internet picks for 2027.\nThe bet is about cash: Meta is spending up to $145 billion this year on AI data centers, and analysts expect it to be $48.7 billion short of cash in 2027. JPMorgan's Doug Anmuth thinks 2027 is the worst of that burn, with improvement from 2028. The catch: analysts still see Meta cash-short in 2028. Next test: Meta's 2027 spending plan in late January.\n\nGet this week's five, free every Saturday → link in bio.\n\n#meta #metastock #jpmorgan #aistocks #stockmarket\n\nSources: Investing.com (Dec 11), Yahoo Finance / TIKR (Dec 11), Stocktwits (Dec 11), Around Prague via Yahoo Finance quotes (Dec 11), ChainCatcher closing summary (Dec 11). Not investment advice.",
+  "posted": null,
+  "meta": {
+    "plan": "plans/daily/2026-12-11.json",
+    "id": "2026-12-11",
+    "kind": "daily",
+    "title": "Meta +5.9%: JPMorgan bets the cash burn peaks in 2027",
+    "structure": "what-happens-next (the call, the burn, the peak, the catch, January's plan)",
+    "hookFamily": "contradiction (shares jumped on a cash-burn call)",
+    "hookFamilyMain": "contradiction",
+    "music": "lift",
+    "opening": "open.illustration",
+    "hookVoice": "Meta jumped 5.9% before its worst cash year.",
+    "hookCaption": "Meta +5.9%, cash burn ahead.",
+    "hookScore": 63.199999999999996,
+    "scriptScore": 100,
+    "scenes": [
+      "open.illustration",
+      "counter",
+      "causeChain",
+      "priceSlam",
+      "priceSlam",
+      "illustration",
+      "priceSlam",
+      "calendarCta",
+      "endCard"
+    ],
+    "illustrations": 2,
+    "portrait": false,
+    "endCard": "save",
+    "seconds": 50,
+    "timing": "narrated",
+    "timeline": [
+      {
+        "i": 0,
+        "type": "open.illustration",
+        "from": 0,
+        "to": 3.8,
+        "voice": "Meta jumped 5.9% before its worst cash year.",
+        "caption": "Meta +5.9%, cash burn ahead."
+      },
+      {
+        "i": 1,
+        "type": "counter",
+        "from": 3.8,
+        "to": 10.333,
+        "voice": "It rose after JPMorgan made it a top pick, seeing sales up 23% over 2026.",
+        "caption": "A top pick, +23% sales."
+      },
+      {
+        "i": 2,
+        "type": "causeChain",
+        "from": 10.333,
+        "to": 16.4,
+        "voice": "Analyst Doug Anmuth expects 2027 to be big tech's worst year of cash burn.",
+        "caption": "The why: peak burn in 2027."
+      },
+      {
+        "i": 3,
+        "type": "priceSlam",
+        "from": 16.4,
+        "to": 21.133,
+        "voice": "Cash burn is spending more than you earn: Meta's building budget nearly doubled.",
+        "caption": "Spending nearly doubled."
+      },
+      {
+        "i": 4,
+        "type": "priceSlam",
+        "from": 21.133,
+        "to": 27.733,
+        "voice": "That leaves Meta $48.7 billion short of cash in 2027, analysts estimate.",
+        "caption": "2027: $48.7B short."
+      },
+      {
+        "i": 5,
+        "type": "illustration",
+        "from": 27.733,
+        "to": 31.533,
+        "voice": "So investors bought the bet that the worst drain is a year away.",
+        "caption": "The worst, a year away?"
+      },
+      {
+        "i": 6,
+        "type": "priceSlam",
+        "from": 31.533,
+        "to": 38.133,
+        "voice": "Still, analysts expect Meta to be $14.9 billion short of cash in 2028 too.",
+        "caption": "Still short in 2028."
+      },
+      {
+        "i": 7,
+        "type": "calendarCta",
+        "from": 38.133,
+        "to": 44,
+        "voice": "Meta's spending plan lands in late January, the test of this 5.9% jump.",
+        "caption": "Next test: late January."
+      },
+      {
+        "i": 8,
+        "type": "endCard",
+        "from": 44,
+        "to": 50,
+        "voice": "Save this one. All five numbers, free every Saturday.",
+        "caption": ""
+      }
+    ],
+    "narrator": "af_bella",
+    "drawingStyle": "pencil",
+    "account": "@fivebeforemonday",
+    "palette": "broadsheet",
+    "openingLayout": "flip",
+    "firstFrameFix": true,
+    "blocks": {
+      "lead": true,
+      "leadNumbers": [
+        "23%"
+      ],
+      "loops": [
+        7
+      ],
+      "loop1": false,
+      "loop2": true,
+      "saveCard": true
+    },
+    "ab": null,
+    "trial": null
+  }
+}
