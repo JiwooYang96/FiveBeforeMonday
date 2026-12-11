@@ -1,0 +1,602 @@
+{
+  "week_end": "2026-12-11",
+  "made_by": "claude-code",
+  "items": [
+    {
+      "tag": "STORY",
+      "date": null,
+      "text": "Tesla fell 10.4% on Monday, Dec. 7, to about $368 from a $410 close the Friday before, after Tesla and SpaceX said in a securities filing that they had ended merger talks.",
+      "sources": [
+        {
+          "url": "https://www.techtimes.com/articles/332334/20261208/tesla-spacex-merger-talks-end-over-valuation-tesla-stock-falls-104-takeover-premium-vanishes.htm",
+          "title": "Tesla SpaceX Merger Talks End Over Valuation: Tesla Stock Falls 10.4% as Takeover Premium Vanishes",
+          "published": "Dec 8, 2026",
+          "quote": "Tesla stock tumbled 10.4% on Monday"
+        },
+        {
+          "url": "https://www.techtimes.com/articles/332334/20261208/tesla-spacex-merger-talks-end-over-valuation-tesla-stock-falls-104-takeover-premium-vanishes.htm",
+          "title": "Tesla SpaceX Merger Talks End Over Valuation: Tesla Stock Falls 10.4% as Takeover Premium Vanishes",
+          "published": "Dec 8, 2026",
+          "quote": "Tesla traded at $368 Monday"
+        },
+        {
+          "url": "https://cryptobriefing.com/tesla-stock-falls-spacex-merger-talks-end/",
+          "title": "Tesla stock falls over 10% as SpaceX merger talks collapse",
+          "published": "Dec 7, 2026",
+          "quote": "Tesla shares fell more than 10% on Monday after a Securities and Exchange Commission filing"
+        }
+      ]
+    },
+    {
+      "tag": "NUMBER",
+      "date": null,
+      "text": "Tesla shareholders lost about $168 billion of market value in Monday's session, the largest one-day loss of market value in the company's history.",
+      "sources": [
+        {
+          "url": "https://www.thewealthadvisor.com/article/tesla-suffers-record-168-billion-wipeout-musks-spacex-merger-falls-apart",
+          "title": "Tesla Suffers Record $168 Billion Wipeout As Musk's SpaceX Merger Falls Apart",
+          "published": "Dec 8, 2026",
+          "quote": "Tesla shareholders lost approximately $168 billion in a single trading session Monday"
+        },
+        {
+          "url": "https://www.thewealthadvisor.com/article/tesla-suffers-record-168-billion-wipeout-musks-spacex-merger-falls-apart",
+          "title": "Tesla Suffers Record $168 Billion Wipeout As Musk's SpaceX Merger Falls Apart",
+          "published": "Dec 8, 2026",
+          "quote": "producing the largest one-day loss of market capitalization in Tesla's history."
+        }
+      ]
+    },
+    {
+      "tag": "CAUSE",
+      "date": null,
+      "text": "The companies said their special committees were unable to reach agreement on terms, including valuation, and both special committees have been dissolved.",
+      "sources": [
+        {
+          "url": "https://fool.com/investing/2026/12/07/why-tesla-stock-crashed-today",
+          "title": "Here's Why Tesla Stock Crashed Today",
+          "published": "Dec 7, 2026",
+          "quote": "unable to reach agreement on the terms, including among other things, with respect to valuation."
+        },
+        {
+          "url": "https://fortune.com/2026/12/07/elon-musk-tesla-spacex-3-6-trillion-merger-talks-collapse-valuation-disagreement-shareholder-approval-dan-ives-ai-business-empire/",
+          "title": "Elon Musk's dream to consolidate his business empire hit a wall as Tesla and SpaceX abandon $3.5 trillion merger talks",
+          "published": "Dec 7, 2026",
+          "quote": "Both special committees have been dissolved."
+        }
+      ]
+    },
+    {
+      "tag": "CONTEXT",
+      "date": null,
+      "text": "Fortune described the abandoned deal as a potential $3.5 trillion merger; CNN put SpaceX at $1.8 trillion and Tesla at $1.6 trillion.",
+      "sources": [
+        {
+          "url": "https://fortune.com/2026/12/07/elon-musk-tesla-spacex-3-6-trillion-merger-talks-collapse-valuation-disagreement-shareholder-approval-dan-ives-ai-business-empire/",
+          "title": "Elon Musk's dream to consolidate his business empire hit a wall as Tesla and SpaceX abandon $3.5 trillion merger talks",
+          "published": "Dec 7, 2026",
+          "quote": "The companies ended talks on a potential $3.5 trillion merger Monday"
+        },
+        {
+          "url": "https://keyt.com/news/money-and-business/cnn-business-consumer/2026/12/07/tesla-and-spacex-call-off-talks-for-historys-biggest-corporate-merger/",
+          "title": "Tesla and SpaceX call off talks for history's biggest corporate merger (CNN)",
+          "published": "Dec 7, 2026",
+          "quote": "one is a $1.8 trillion rocket company and the other is a $1.6 trillion electric vehicle company"
+        }
+      ]
+    },
+    {
+      "tag": "CAUSE",
+      "date": null,
+      "text": "Wedbush's Dan Ives said price was always the issue and that Tesla had to be valued above $475 per share for a deal to get done.",
+      "sources": [
+        {
+          "url": "https://fortune.com/2026/12/07/elon-musk-tesla-spacex-3-6-trillion-merger-talks-collapse-valuation-disagreement-shareholder-approval-dan-ives-ai-business-empire/",
+          "title": "Elon Musk's dream to consolidate his business empire hit a wall as Tesla and SpaceX abandon $3.5 trillion merger talks",
+          "published": "Dec 7, 2026",
+          "quote": "Price was always the issue, and in our view Tesla had to be valued above $475 per share for a deal to get done"
+        }
+      ]
+    },
+    {
+      "tag": "CONTEXT",
+      "date": null,
+      "text": "The roughly 10% decline erased the entire rally tied to the latest round of SpaceX merger negotiations.",
+      "sources": [
+        {
+          "url": "https://www.thewealthadvisor.com/article/tesla-suffers-record-168-billion-wipeout-musks-spacex-merger-falls-apart",
+          "title": "Tesla Suffers Record $168 Billion Wipeout As Musk's SpaceX Merger Falls Apart",
+          "published": "Dec 8, 2026",
+          "quote": "The roughly 10% decline erased the entire rally associated with the latest round of SpaceX merger negotiations"
+        }
+      ]
+    },
+    {
+      "tag": "CAUSE",
+      "date": null,
+      "text": "Baird's Ben Kallo downgraded Tesla to Neutral from Outperform and cut his price target to $375 from $475.",
+      "sources": [
+        {
+          "url": "https://eletric-vehicles.com/tesla/tesla-gets-baird-downgrade-jpmorgan-target-cut-after-spacex-talks-end/",
+          "title": "Tesla Gets Baird Downgrade, JPMorgan Target Cut After SpaceX Talks End",
+          "published": "Dec 7, 2026",
+          "quote": "downgraded Tesla to ‘Neutral’ from ‘Outperform’"
+        },
+        {
+          "url": "https://eletric-vehicles.com/tesla/tesla-gets-baird-downgrade-jpmorgan-target-cut-after-spacex-talks-end/",
+          "title": "Tesla Gets Baird Downgrade, JPMorgan Target Cut After SpaceX Talks End",
+          "published": "Dec 7, 2026",
+          "quote": "cut his price target to $375 from $475."
+        }
+      ]
+    },
+    {
+      "tag": "BEAR",
+      "date": null,
+      "text": "JPMorgan analyst Rajat Gupta cut his Tesla target to $380 from $430, keeping a Neutral rating, and wrote that the end of talks is negative for Tesla's \"merger optionality.\"",
+      "sources": [
+        {
+          "url": "https://eletric-vehicles.com/tesla/tesla-gets-baird-downgrade-jpmorgan-target-cut-after-spacex-talks-end/",
+          "title": "Tesla Gets Baird Downgrade, JPMorgan Target Cut After SpaceX Talks End",
+          "published": "Dec 7, 2026",
+          "quote": "JPMorgan Analyst Rajat Gupta cut his target to $380 from $430 and kept a ‘Neutral’ rating."
+        }
+      ]
+    },
+    {
+      "tag": "BEAR",
+      "date": null,
+      "text": "TIKR noted Tesla's forward P/E was 193x before Monday's drop, against a five-year average of 108x.",
+      "sources": [
+        {
+          "url": "https://www.tikr.com/blog/tesla-sinks-11-in-a-week-as-spacex-talks-end-bairds-ben-kallo-i-dont-think-its-over-yet",
+          "title": "Tesla Sinks 11% in a Week as SpaceX Talks End. Baird's Ben Kallo: \"I Don't Think It's Over Yet\"",
+          "published": "Dec 8, 2026",
+          "quote": "Tesla’s forward P/E was 193x before Monday’s drop, against a five-year average of 108x"
+        }
+      ]
+    },
+    {
+      "tag": "BULL",
+      "date": null,
+      "text": "Baird's Kallo said of the merger talks, \"I don't think it's over yet,\" and Elon Musk said there is a lot of merit to combining the companies.",
+      "sources": [
+        {
+          "url": "https://www.tikr.com/blog/tesla-sinks-11-in-a-week-as-spacex-talks-end-bairds-ben-kallo-i-dont-think-its-over-yet",
+          "title": "Tesla Sinks 11% in a Week as SpaceX Talks End. Baird's Ben Kallo: \"I Don't Think It's Over Yet\"",
+          "published": "Dec 8, 2026",
+          "quote": "I don’t think it’s over yet."
+        },
+        {
+          "url": "https://keyt.com/news/money-and-business/cnn-business-consumer/2026/12/07/tesla-and-spacex-call-off-talks-for-historys-biggest-corporate-merger/",
+          "title": "Tesla and SpaceX call off talks for history's biggest corporate merger (CNN)",
+          "published": "Dec 7, 2026",
+          "quote": "I do think there's a lot of merit to combining the companies,"
+        }
+      ]
+    },
+    {
+      "tag": "NUMBER",
+      "date": null,
+      "text": "SpaceX shares rose as much as 3.5% on Monday before giving back the gains and falling about 2%.",
+      "sources": [
+        {
+          "url": "https://fortune.com/2026/12/07/elon-musk-tesla-spacex-3-6-trillion-merger-talks-collapse-valuation-disagreement-shareholder-approval-dan-ives-ai-business-empire/",
+          "title": "Elon Musk's dream to consolidate his business empire hit a wall as Tesla and SpaceX abandon $3.5 trillion merger talks",
+          "published": "Dec 7, 2026",
+          "quote": "SpaceX shares rose by as much as 3.5% before giving back those gains and falling about 2%."
+        }
+      ]
+    },
+    {
+      "tag": "CAUSE",
+      "date": null,
+      "text": "Nvidia fell 5.72% on Monday to $130.87 after its delayed 10-Q disclosed material weaknesses in internal controls; volume reached 325.8 million shares.",
+      "sources": [
+        {
+          "url": "https://www.fool.com/coverage/stock-market-today/2026/12/07/stock-market-today-dec-7-nvidia-falls-after-delayed-10-q-filing-discloses-material-internal-control-weaknesses/",
+          "title": "Stock Market Today, Dec. 7: Nvidia Falls After Delayed 10-Q Filing Discloses Material Internal-Control Weaknesses",
+          "published": "Dec 7, 2026",
+          "quote": "closed at $130.87, down 5.72%"
+        },
+        {
+          "url": "https://www.fool.com/coverage/stock-market-today/2026/12/07/stock-market-today-dec-7-nvidia-falls-after-delayed-10-q-filing-discloses-material-internal-control-weaknesses/",
+          "title": "Stock Market Today, Dec. 7: Nvidia Falls After Delayed 10-Q Filing Discloses Material Internal-Control Weaknesses",
+          "published": "Dec 7, 2026",
+          "quote": "Trading volume reached 325.8 million shares"
+        }
+      ]
+    },
+    {
+      "tag": "CONTEXT",
+      "date": null,
+      "text": "Nvidia said past financials are not expected to require restatement, and Citigroup lowered its price target to $190 from $240 while keeping a buy rating.",
+      "sources": [
+        {
+          "url": "https://www.fool.com/coverage/stock-market-today/2026/12/07/stock-market-today-dec-7-nvidia-falls-after-delayed-10-q-filing-discloses-material-internal-control-weaknesses/",
+          "title": "Stock Market Today, Dec. 7: Nvidia Falls After Delayed 10-Q Filing Discloses Material Internal-Control Weaknesses",
+          "published": "Dec 7, 2026",
+          "quote": "said past financials are not expected to require restatement"
+        },
+        {
+          "url": "https://www.fool.com/coverage/stock-market-today/2026/12/07/stock-market-today-dec-7-nvidia-falls-after-delayed-10-q-filing-discloses-material-internal-control-weaknesses/",
+          "title": "Stock Market Today, Dec. 7: Nvidia Falls After Delayed 10-Q Filing Discloses Material Internal-Control Weaknesses",
+          "published": "Dec 7, 2026",
+          "quote": "Citigroup lowered its price target to $190 from $240 while keeping a buy rating."
+        }
+      ]
+    },
+    {
+      "tag": "NUMBER",
+      "date": null,
+      "text": "Nvidia closed Thursday at $125.57, down 5.5%, just 4 cents above where it was before Jensen Huang returned as CEO on Nov. 23, erasing a rally that had added nearly $1 trillion in value.",
+      "sources": [
+        {
+          "url": "https://techcrunch.com/2026/12/10/nvidias-stock-gives-back-its-huang-bump-entirely",
+          "title": "Nvidia's stock gives back its Huang bump entirely",
+          "published": "Dec 10, 2026",
+          "quote": "Nvidia’s stock closed Thursday at $125.57, down 5.5%"
+        },
+        {
+          "url": "https://techcrunch.com/2026/12/10/nvidias-stock-gives-back-its-huang-bump-entirely",
+          "title": "Nvidia's stock gives back its Huang bump entirely",
+          "published": "Dec 10, 2026",
+          "quote": "just 4 cents above where it sat before Huang returned as CEO on Nov. 23."
+        },
+        {
+          "url": "https://techcrunch.com/2026/12/10/nvidias-stock-gives-back-its-huang-bump-entirely",
+          "title": "Nvidia's stock gives back its Huang bump entirely",
+          "published": "Dec 10, 2026",
+          "quote": "The rally that added nearly $1 trillion in value upon his reinstatement has all but vanished."
+        }
+      ]
+    },
+    {
+      "tag": "CAUSE",
+      "date": null,
+      "text": "The Fed raised its overnight rate by a quarter point to a 4.00%-4.25% range on Wednesday, Dec. 9, in a unanimous vote.",
+      "sources": [
+        {
+          "url": "https://www.staradvertiser.com/2026/12/09/breaking-news/fed-raises-rates-signals-more-hikes-in-2027/",
+          "title": "Fed raises rates, signals more hikes in 2027",
+          "published": "Dec 9, 2026",
+          "quote": "The hike, which pushed the central bank’s overnight interest rate to the 4.00%-4.25% range"
+        },
+        {
+          "url": "https://www.staradvertiser.com/2026/12/09/breaking-news/fed-raises-rates-signals-more-hikes-in-2027/",
+          "title": "Fed raises rates, signals more hikes in 2027",
+          "published": "Dec 9, 2026",
+          "quote": "was approved unanimously by a central bank united in the need for higher rates"
+        }
+      ]
+    },
+    {
+      "tag": "CAUSE",
+      "date": null,
+      "text": "New Fed projections show rates rising by at least another half of a percentage point in 2027, with 8 of 18 officials seeing a third quarter-point increase.",
+      "sources": [
+        {
+          "url": "https://www.staradvertiser.com/2026/12/09/breaking-news/fed-raises-rates-signals-more-hikes-in-2027/",
+          "title": "Fed raises rates, signals more hikes in 2027",
+          "published": "Dec 9, 2026",
+          "quote": "New projections show the Fed hiking rates by at least another half of a percentage point in 2027"
+        },
+        {
+          "url": "https://www.staradvertiser.com/2026/12/09/breaking-news/fed-raises-rates-signals-more-hikes-in-2027/",
+          "title": "Fed raises rates, signals more hikes in 2027",
+          "published": "Dec 9, 2026",
+          "quote": "8 of 18 officials see a third quarter-percentage-point increase over the year."
+        }
+      ]
+    },
+    {
+      "tag": "NUMBER",
+      "date": null,
+      "text": "On Thursday, Dec. 10, after consumer prices came in 3.7% higher in November than a year earlier, the Dow dropped 1,586 points, or 3.1%, the S&P 500 fell 2.9% and nearly 95% of S&P 500 stocks declined.",
+      "sources": [
+        {
+          "url": "https://www.bnnbloomberg.ca/markets/2026/12/10/the-sp-500-tumbles-2-and-the-dow-drops-1300-points-in-a-near-wipeout-on-wall-street/",
+          "title": "The S&P 500 sinks 2.9%, and the Dow drops 1,500 in a wipeout on Wall Street as inflation stays high",
+          "published": "Dec 10, 2026",
+          "quote": "were 3.7 per cent higher overall in November than a year earlier"
+        },
+        {
+          "url": "https://www.bnnbloomberg.ca/markets/2026/12/10/the-sp-500-tumbles-2-and-the-dow-drops-1300-points-in-a-near-wipeout-on-wall-street/",
+          "title": "The S&P 500 sinks 2.9%, and the Dow drops 1,500 in a wipeout on Wall Street as inflation stays high",
+          "published": "Dec 10, 2026",
+          "quote": "The Dow Jones Industrial Average dropped 1,586 points, or 3.1 per cent"
+        },
+        {
+          "url": "https://www.bnnbloomberg.ca/markets/2026/12/10/the-sp-500-tumbles-2-and-the-dow-drops-1300-points-in-a-near-wipeout-on-wall-street/",
+          "title": "The S&P 500 sinks 2.9%, and the Dow drops 1,500 in a wipeout on Wall Street as inflation stays high",
+          "published": "Dec 10, 2026",
+          "quote": "Nearly 95 per cent of the stocks within the S&P 500 fell in a wipeout."
+        }
+      ]
+    },
+    {
+      "tag": "NUMBER",
+      "date": null,
+      "text": "The 10-year Treasury yield climbed as high as 4.99% on Thursday before easing back to 4.92%.",
+      "sources": [
+        {
+          "url": "https://www.bnnbloomberg.ca/markets/2026/12/10/the-sp-500-tumbles-2-and-the-dow-drops-1300-points-in-a-near-wipeout-on-wall-street/",
+          "title": "The S&P 500 sinks 2.9%, and the Dow drops 1,500 in a wipeout on Wall Street as inflation stays high",
+          "published": "Dec 10, 2026",
+          "quote": "After climbing as high as 4.99 per cent, the yield on the 10-year Treasury later eased back to 4.92 per cent."
+        }
+      ]
+    },
+    {
+      "tag": "CAUSE",
+      "date": null,
+      "text": "AI funding fears added to Thursday's selloff after Nscale paused a West Virginia data center while it sorts out financing; Anthropic can cancel its roughly $45 billion contract if Nscale misses financing or delivery targets.",
+      "sources": [
+        {
+          "url": "https://techcrunch.com/2026/12/10/nvidias-stock-gives-back-its-huang-bump-entirely",
+          "title": "Nvidia's stock gives back its Huang bump entirely",
+          "published": "Dec 10, 2026",
+          "quote": "a major West Virginia data center while it figures out its financing situation."
+        },
+        {
+          "url": "https://finance.yahoo.com/markets/stocks/articles/dow-jones-suffers-worst-day-000100207.html",
+          "title": "Dow Jones Suffers Worst Day in 5 Weeks as AI Funding Fears Meet Sticky Inflation",
+          "published": "Dec 10, 2026",
+          "quote": "Anthropic can cancel its roughly $45 billion contract if Nscale misses financing or delivery targets."
+        }
+      ]
+    },
+    {
+      "tag": "NUMBER",
+      "date": null,
+      "text": "Nscale held $5.5 billion in debt on Sept. 30, up from $137.4 million in June, and on Thursday CoreWeave fell 15%, Nebius 10% and Oracle 7.3%.",
+      "sources": [
+        {
+          "url": "https://finance.yahoo.com/markets/stocks/articles/dow-jones-suffers-worst-day-000100207.html",
+          "title": "Dow Jones Suffers Worst Day in 5 Weeks as AI Funding Fears Meet Sticky Inflation",
+          "published": "Dec 10, 2026",
+          "quote": "Nscale held $5.5 billion in debt on Sept. 30, up from $137.4 million in June."
+        },
+        {
+          "url": "https://finance.yahoo.com/markets/stocks/articles/dow-jones-suffers-worst-day-000100207.html",
+          "title": "Dow Jones Suffers Worst Day in 5 Weeks as AI Funding Fears Meet Sticky Inflation",
+          "published": "Dec 10, 2026",
+          "quote": "hotter-than-expected inflation sent CoreWeave down 15%, Nebius down 10%, and Oracle down 7.3%."
+        }
+      ]
+    },
+    {
+      "tag": "CAUSE",
+      "date": null,
+      "text": "Microsoft fell 4.0% on Wednesday, its biggest one-day drop since June 2, on worries about AI-driven cyberattacks and new European rules for its Azure cloud business, erasing Tuesday's 4.0% gain.",
+      "sources": [
+        {
+          "url": "https://stockanalysis.com/news/microsoft-stock-falls-cybersecurity-eu-cloud-rules/",
+          "title": "Microsoft sinks 4% on cybersecurity fears and new EU cloud rules",
+          "published": "Dec 9, 2026",
+          "quote": "their biggest one-day drop since June 2"
+        },
+        {
+          "url": "https://stockanalysis.com/news/microsoft-stock-falls-cybersecurity-eu-cloud-rules/",
+          "title": "Microsoft sinks 4% on cybersecurity fears and new EU cloud rules",
+          "published": "Dec 9, 2026",
+          "quote": "worries about AI-driven cyberattacks and new European rules for its Azure cloud business"
+        },
+        {
+          "url": "https://stockanalysis.com/news/microsoft-stock-falls-cybersecurity-eu-cloud-rules/",
+          "title": "Microsoft sinks 4% on cybersecurity fears and new EU cloud rules",
+          "published": "Dec 9, 2026",
+          "quote": "The decline erased all of Tuesday's 4.0% gain"
+        }
+      ]
+    },
+    {
+      "tag": "CONTEXT",
+      "date": null,
+      "text": "After Wednesday's drop, Microsoft stood about 18% below its Nov. 4 close.",
+      "sources": [
+        {
+          "url": "https://stockanalysis.com/news/microsoft-stock-falls-cybersecurity-eu-cloud-rules/",
+          "title": "Microsoft sinks 4% on cybersecurity fears and new EU cloud rules",
+          "published": "Dec 9, 2026",
+          "quote": "left the stock about 18% below its November 4 close"
+        }
+      ]
+    },
+    {
+      "tag": "CAUSE",
+      "date": null,
+      "text": "Broadcom's fourth-quarter revenue rose 97% to $35.44 billion, and AI chip revenue rose 245% from a year earlier to $22.3 billion, ahead of the $21.3 billion analysts expected.",
+      "sources": [
+        {
+          "url": "https://stockanalysis.com/news/avgo-q4-fy2026-earnings-beat/",
+          "title": "Broadcom forecasts $38.7B quarter as AI chip revenue more than triples",
+          "published": "Dec 9, 2026",
+          "quote": "Total revenue nearly doubled, up 97% to $35.44B in the quarter ended November 1"
+        },
+        {
+          "url": "https://stockanalysis.com/news/avgo-q4-fy2026-earnings-beat/",
+          "title": "Broadcom forecasts $38.7B quarter as AI chip revenue more than triples",
+          "published": "Dec 9, 2026",
+          "quote": "revenue from its AI chips more than tripled, rising 245% from a year earlier to $22.3B"
+        },
+        {
+          "url": "https://stockanalysis.com/news/avgo-q4-fy2026-earnings-beat/",
+          "title": "Broadcom forecasts $38.7B quarter as AI chip revenue more than triples",
+          "published": "Dec 9, 2026",
+          "quote": "The AI chip figure came in ahead of the $21.3B analysts had estimated"
+        }
+      ]
+    },
+    {
+      "tag": "NUMBER",
+      "date": null,
+      "text": "Broadcom guided first-quarter revenue to about $38.7 billion, above the $37.21 billion analysts expected, including AI chip revenue of $26.0 billion.",
+      "sources": [
+        {
+          "url": "https://stockanalysis.com/news/avgo-q4-fy2026-earnings-beat/",
+          "title": "Broadcom forecasts $38.7B quarter as AI chip revenue more than triples",
+          "published": "Dec 9, 2026",
+          "quote": "expects revenue of about $38.7B, double the year-earlier figure and above the $37.21B analysts were expecting"
+        },
+        {
+          "url": "https://stockanalysis.com/news/avgo-q4-fy2026-earnings-beat/",
+          "title": "Broadcom forecasts $38.7B quarter as AI chip revenue more than triples",
+          "published": "Dec 9, 2026",
+          "quote": "It sees AI chip revenue of $26.0B and an adjusted operating margin of about 66%"
+        }
+      ]
+    },
+    {
+      "tag": "NUMBER",
+      "date": null,
+      "text": "Broadcom surged 8.72% on Friday, Dec. 11, as its AI chip outlook revived confidence in semiconductors; the Nasdaq climbed 1.09% to 23,588 and the S&P 500 gained 0.27% to 7,066.",
+      "sources": [
+        {
+          "url": "https://finance.yahoo.com/markets/stocks/articles/stock-market-today-dec-11-222517190.html",
+          "title": "Stock Market Today, Dec. 11: Broadcom Jumps Nearly 9% as Nasdaq Bounces, but Dow Slips",
+          "published": "Dec 11, 2026",
+          "quote": "surged 8.72% as its upbeat AI chip sales outlook helped revive investor confidence in the semiconductor sector"
+        },
+        {
+          "url": "https://finance.yahoo.com/markets/stocks/articles/stock-market-today-dec-11-222517190.html",
+          "title": "Stock Market Today, Dec. 11: Broadcom Jumps Nearly 9% as Nasdaq Bounces, but Dow Slips",
+          "published": "Dec 11, 2026",
+          "quote": "climbed 1.09% to 23,588 as semiconductor stocks rebounded from earlier losses."
+        },
+        {
+          "url": "https://finance.yahoo.com/markets/stocks/articles/stock-market-today-dec-11-222517190.html",
+          "title": "Stock Market Today, Dec. 11: Broadcom Jumps Nearly 9% as Nasdaq Bounces, but Dow Slips",
+          "published": "Dec 11, 2026",
+          "quote": "gained 0.27% to close at 7,066 on Friday"
+        }
+      ]
+    },
+    {
+      "tag": "NUMBER",
+      "date": null,
+      "text": "Meta rose 3.98% to $650.60 on Monday, Dec. 7, a day the Nasdaq Composite fell 1.49%; Morgan Stanley kept an Overweight rating and $720 price target.",
+      "sources": [
+        {
+          "url": "https://247wallst.com/investing/2026/12/08/meta-stock-jumped-4-on-a-day-the-nasdaq-sank-heres-why/",
+          "title": "Meta Stock Jumped 4% on a Day the Nasdaq Sank. Here's Why",
+          "published": "Dec 8, 2026",
+          "quote": "rose $24.90, or 3.98%, to close at $650.60 on Monday, December 7, 2026"
+        },
+        {
+          "url": "https://247wallst.com/investing/2026/12/08/meta-stock-jumped-4-on-a-day-the-nasdaq-sank-heres-why/",
+          "title": "Meta Stock Jumped 4% on a Day the Nasdaq Sank. Here's Why",
+          "published": "Dec 8, 2026",
+          "quote": "Overweight rating and $720 price target"
+        }
+      ]
+    },
+    {
+      "tag": "NUMBER",
+      "date": null,
+      "text": "Amazon closed at $249.89 on Dec. 10, down 2.97%, as it fell with the market on AI-spending and interest-rate fears, according to Trefis.",
+      "sources": [
+        {
+          "url": "https://www.trefis.com/stock/amzn/articles/634205/is-amazon-stock-down-on-ai-or-new-york/2026-12-11",
+          "title": "Is Amazon Stock Down On AI Or New York?",
+          "published": "Dec 11, 2026",
+          "quote": "Amazon stock closed at $249.89 on Dec 10, down 2.97% that day"
+        }
+      ]
+    },
+    {
+      "tag": "EVENT",
+      "date": "2026-12-14",
+      "text": "Oracle reports fiscal second-quarter results after the close on Monday, Dec. 14.",
+      "sources": [
+        {
+          "url": "https://investor.oracle.com/investor-news/news-details/2026/Oracle-Sets-the-Date-for-its-Second-Quarter-Fiscal-Year-2027-Earnings-Announcement/",
+          "title": "Oracle Sets the Date for its Second Quarter Fiscal Year 2027 Earnings Announcement",
+          "published": "Dec 7, 2026",
+          "quote": "will be released on Monday, December 14th, after the close of the market"
+        }
+      ]
+    },
+    {
+      "tag": "EVENT",
+      "date": "2026-12-15",
+      "text": "An EU committee vote on approving Tesla's FSD is scheduled for Dec. 15, according to Croatia's regulator, though the European Commission's draft agenda leaves open whether a vote will be held.",
+      "sources": [
+        {
+          "url": "https://teslanorth.com/2026/12/09/tesla-fsd-eu-vote-december-15-croatia/",
+          "title": "Croatia Expects a December 15 Vote on Tesla FSD in Europe",
+          "published": "Dec 9, 2026",
+          "quote": "Please be informed that the vote is scheduled for December 15, 2026,"
+        },
+        {
+          "url": "https://teslanorth.com/2026/12/09/tesla-fsd-eu-vote-december-15-croatia/",
+          "title": "Croatia Expects a December 15 Vote on Tesla FSD in Europe",
+          "published": "Dec 9, 2026",
+          "quote": "but still leaves open whether the committee will actually hold a vote."
+        }
+      ]
+    },
+    {
+      "tag": "EVENT",
+      "date": "2026-12-16",
+      "text": "US November retail sales are due Wednesday, Dec. 16; analysts expect sales unchanged after a 0.2% rise in October (CMC Markets).",
+      "sources": [
+        {
+          "url": "https://www.cmcmarkets.com/en-gb/news-and-analysis/the-week-ahead-central-banks-us-retail-sales-oracle-earnings",
+          "title": "The Week Ahead: Central banks, US retail sales, Oracle earnings",
+          "published": "Dec 4, 2026",
+          "quote": "analysts expect sales to remain unchanged in November, following a 0.2% rise in October"
+        }
+      ]
+    },
+    {
+      "tag": "EVENT",
+      "date": "2026-12-17",
+      "text": "Micron reports fiscal first-quarter results on Thursday, Dec. 17, after the market closes.",
+      "sources": [
+        {
+          "url": "https://fool.com/investing/2026/12/04/micron-reports-dec-17-the-memory-cycle-number-to-watch",
+          "title": "Micron Reports Dec. 17: The Memory-Cycle Number to Watch",
+          "published": "Dec 4, 2026",
+          "quote": "on Thursday, Dec. 17, after the market closes."
+        }
+      ]
+    }
+  ],
+  "reels": [
+    {
+      "topic": "Tesla-SpaceX merger collapse",
+      "hook": "Tesla and SpaceX called off the deal. Tesla fell 10.4%.",
+      "figure": "-10.4%",
+      "why": "The talks ended over valuation, and the drop cost shareholders about $168 billion, a Tesla record.",
+      "item": 0
+    },
+    {
+      "topic": "Nvidia gives back the Huang bump",
+      "hook": "Nvidia's $1 trillion Huang rally is gone.",
+      "figure": "$125.57",
+      "why": "Nvidia closed Thursday just 4 cents above where it sat before Huang returned as CEO.",
+      "item": 13
+    },
+    {
+      "topic": "Thursday's 1,586-point Dow drop",
+      "hook": "Inflation stuck at 3.7%. The Dow lost 1,586 points.",
+      "figure": "-1,586 points",
+      "why": "Sticky inflation a day after a Fed hike, plus AI funding fears, hit nearly 95% of S&P 500 stocks.",
+      "item": 16
+    },
+    {
+      "topic": "Broadcom's AI chip surge",
+      "hook": "Broadcom's AI chip sales jumped 245%.",
+      "figure": "$22.3 billion",
+      "why": "Broadcom's results and outlook lifted chip stocks on Friday after a brutal week.",
+      "item": 22
+    },
+    {
+      "topic": "Nscale and AI financing",
+      "hook": "Nscale paused a data center for Anthropic's $45B deal.",
+      "figure": "$45 billion",
+      "why": "A paused AI data center fed fears about who pays for the AI buildout.",
+      "item": 18
+    }
+  ]
+}
