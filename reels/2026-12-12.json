@@ -1,0 +1,141 @@
+{
+  "video": "reels/2026-12-12.mp4",
+  "caption": "Netflix won the US rights to the 2030 and 2034 men's World Cups, Bloomberg and AP report, with a bid of about $3.8 billion, roughly $700 million more than Amazon and a Fox-Univision offer. Fox aired the last three.\nThe why: live games bring appointment viewing and scarce ad slots for Netflix's cheaper ad plan, months after it cut its 2026 ad forecast to $2.7 billion. Shares rose 3.2% Friday to $61.89, up about 6.7% on the week. The catch: the same morning Piper Sandler downgraded the stock, saying viewing hours are down 23% from a year ago. Netflix's first World Cup is the women's tournament in Brazil, June 2027. Neither Netflix nor FIFA has confirmed the deal yet.\n\nThis week's five just landed, free → link in bio.\n\n#netflix #worldcup #nflx #stockmarket #streaming\n\nSources: Bloomberg via Yahoo Finance/Stocktwits (Dec 11), AP and CNBC via StockAnalysis (Dec 11), 24/7 Wall St. (Dec 12), Motley Fool (Dec 11 close), Parameter (Dec 11), StockAnalysis (Dec 4 close). Not investment advice.",
+  "posted": null,
+  "meta": {
+    "plan": "plans/daily/2026-12-12.json",
+    "id": "2026-12-12",
+    "kind": "daily",
+    "title": "Netflix takes the World Cup from Fox",
+    "structure": "special edition: single number (the $3.8 billion bid: who lost, why, the catch)",
+    "hookFamily": "versus flip (fox out, netflix in)",
+    "hookFamilyMain": "versus",
+    "music": "lift",
+    "opening": "open.illustration",
+    "hookVoice": "Fox lost the World Cup to Netflix.",
+    "hookCaption": "$3.8B for the World Cup.",
+    "hookScore": 62.6,
+    "scriptScore": 100,
+    "scenes": [
+      "open.illustration",
+      "counter",
+      "priceSlam",
+      "causeChain",
+      "illustration",
+      "counter",
+      "illustration",
+      "counter",
+      "calendarCta",
+      "endCard"
+    ],
+    "illustrations": 3,
+    "portrait": false,
+    "endCard": "save",
+    "seconds": 48.1,
+    "timing": "narrated",
+    "timeline": [
+      {
+        "i": 0,
+        "type": "open.illustration",
+        "from": 0,
+        "to": 2.533,
+        "voice": "Fox lost the World Cup to Netflix.",
+        "caption": "$3.8B for the World Cup."
+      },
+      {
+        "i": 1,
+        "type": "counter",
+        "from": 2.533,
+        "to": 5.2,
+        "voice": "Outbid by $700 million.",
+        "caption": "Outbid by $700M."
+      },
+      {
+        "i": 2,
+        "type": "priceSlam",
+        "from": 5.2,
+        "to": 10.733,
+        "voice": "Netflix shares rose 3.2% Friday, after Bloomberg first reported the deal.",
+        "caption": "Shares +3.2%."
+      },
+      {
+        "i": 3,
+        "type": "causeChain",
+        "from": 10.733,
+        "to": 15.7,
+        "voice": "It wants live games because they sell scarce ads, 24/7 Wall St. says.",
+        "caption": "The why: scarce ads."
+      },
+      {
+        "i": 4,
+        "type": "illustration",
+        "from": 15.7,
+        "to": 19.5,
+        "voice": "Fox, which aired the last three, says fans now face a paywall.",
+        "caption": "Fox: a paywall."
+      },
+      {
+        "i": 5,
+        "type": "counter",
+        "from": 19.5,
+        "to": 26.1,
+        "voice": "On Fox, this year's games averaged 7.7 million US viewers, nearly three times 2018.",
+        "caption": "7.7M a game, nearly 3x."
+      },
+      {
+        "i": 6,
+        "type": "illustration",
+        "from": 26.1,
+        "to": 31.033,
+        "voice": "Yet that same morning, Piper Sandler downgraded Netflix to Neutral from Buy.",
+        "caption": "Same day: a downgrade."
+      },
+      {
+        "i": 7,
+        "type": "counter",
+        "from": 31.033,
+        "to": 36.167,
+        "voice": "It says viewing hours are down 23% from a year ago, a fifth straight drop.",
+        "caption": "Viewing hours −23%."
+      },
+      {
+        "i": 8,
+        "type": "calendarCta",
+        "from": 36.167,
+        "to": 42.1,
+        "voice": "Netflix's first World Cup, the women's tournament in Brazil, starts June 2027.",
+        "caption": "First World Cup: June 2027."
+      },
+      {
+        "i": 9,
+        "type": "endCard",
+        "from": 42.1,
+        "to": 48.1,
+        "voice": "Save this one. All five numbers, free every Saturday.",
+        "caption": ""
+      }
+    ],
+    "narrator": "af_heart",
+    "drawingStyle": "riso",
+    "account": "@fivebeforemonday",
+    "palette": "broadsheet",
+    "openingLayout": "flip",
+    "firstFrameFix": true,
+    "blocks": {
+      "lead": true,
+      "leadNumbers": [
+        "$59.99",
+        "$61.89",
+        "3.2%"
+      ],
+      "loops": [
+        7
+      ],
+      "loop1": false,
+      "loop2": true,
+      "saveCard": true
+    },
+    "ab": null,
+    "trial": null
+  }
+}
