@@ -1,6 +1,6 @@
 {
   "snapshot": {
-    "as_of": "2026-12-11",
+    "as_of": "2026-12-12",
     "week_start": "2026-12-07",
     "week_end": "2026-12-11",
     "stocks": {
@@ -1115,7 +1115,7 @@
     "issue": "2026-12-11",
     "status": "failed",
     "problems": [
-      "RuntimeError: Claude API error 400: {\"type\":\"error\",\"error\":{\"type\":\"invalid_request_error\",\"message\":\"Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits.\"},\"request_id\":\"req_011Chvm7T4xFs5hsLYpWCfU2\"}"
+      "RuntimeError: Claude API error 401: {\"type\":\"error\",\"error\":{\"type\":\"authentication_error\",\"message\":\"invalid x-api-key\"},\"request_id\":\"req_011ChxHDDmvNV97cnwKcUUHL\"}"
     ],
     "steps": [
       "market data: 8 stocks, 3 indices",
