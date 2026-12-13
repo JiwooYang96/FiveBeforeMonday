@@ -1,0 +1,140 @@
+{
+  "video": "reels/2026-12-13.mp4",
+  "caption": "In February 2008 Microsoft offered $31 a share for Yahoo, $44.6 billion, 62% above its stock price. Yahoo's board said it undervalued the company and held out for at least $37. Microsoft raised to $33, then walked away in May.\nIn 2016 Verizon agreed to buy Yahoo's core internet business for $4.83 billion, then cut $350 million after two huge data breaches. It closed at $4.48 billion in June 2017, about a tenth of the 2008 bid. Microsoft was worth about $3.4 trillion at Monday's close.\n\nSunday special. Get this week's five, free every Saturday -> link in bio.\n\n#yahoo #microsoft #verizon #investing #businesshistory\n\nSources: PBS NewsHour (Feb 1, 2008) on the $31, $44.6B, 62% bid; ITPro timeline (rejection Feb 11, 2008; walkaway May 2008); MIT Technology Review (May 5, 2008) on $33 and Yahoo's $37 ask; TechCrunch (Feb 21, 2017) on the $4.83B price and $350M cut; SC Media (June 2017) on the $4.48B close; 24/7 Wall St. (Dec 8, 2026) on Microsoft's $3.41T. The 2008 bid was for all of Yahoo; Verizon bought the core business, not Yahoo's Asian stakes. \"A tenth\" is our math. Not investment advice.",
+  "posted": null,
+  "meta": {
+    "plan": "plans/daily/2026-12-13.json",
+    "id": "2026-12-13",
+    "kind": "daily",
+    "title": "Sunday special: Yahoo said no to Microsoft's $44.6B in 2008; Verizon paid $4.48B in 2017",
+    "structure": "special edition: timeline (the 2008 bid, the walkaway, the 2016 sale, the 2017 price cut)",
+    "hookFamily": "number + turn (then vs later)",
+    "hookFamilyMain": "number",
+    "music": "tense",
+    "opening": "open.logo",
+    "hookVoice": "Yahoo refused $44.6 billion.",
+    "hookCaption": "$44.6B? Yahoo said no.",
+    "hookScore": 62.6,
+    "scriptScore": 100,
+    "scenes": [
+      "open.logo",
+      "priceSlam",
+      "counter",
+      "causeChain",
+      "illustration",
+      "illustration",
+      "illustration",
+      "counter",
+      "compareBars",
+      "endCard"
+    ],
+    "illustrations": 3,
+    "portrait": false,
+    "endCard": "save",
+    "seconds": 53.933,
+    "timing": "narrated",
+    "timeline": [
+      {
+        "i": 0,
+        "type": "open.logo",
+        "from": 0,
+        "to": 3.333,
+        "voice": "Yahoo refused $44.6 billion.",
+        "caption": "$44.6B? Yahoo said no."
+      },
+      {
+        "i": 1,
+        "type": "priceSlam",
+        "from": 3.333,
+        "to": 6.533,
+        "voice": "Verizon paid $4.48 billion.",
+        "caption": "Sold for a tenth."
+      },
+      {
+        "i": 2,
+        "type": "counter",
+        "from": 6.533,
+        "to": 13.133,
+        "voice": "In 2008, Microsoft offered $31 a share, 62% above Yahoo's price.",
+        "caption": "A 62% premium."
+      },
+      {
+        "i": 3,
+        "type": "causeChain",
+        "from": 13.133,
+        "to": 18.233,
+        "voice": "Yahoo refused because it said the bid was too low; it wanted $37.",
+        "caption": "Yahoo wanted $37."
+      },
+      {
+        "i": 4,
+        "type": "illustration",
+        "from": 18.233,
+        "to": 23.2,
+        "voice": "Microsoft raised its offer to $33 a share, then walked away in May.",
+        "caption": "Up to $33. Then gone."
+      },
+      {
+        "i": 5,
+        "type": "illustration",
+        "from": 23.2,
+        "to": 29.8,
+        "voice": "In 2016, Verizon agreed to buy Yahoo's core web business for $4.83 billion.",
+        "caption": "2016: $4.83B."
+      },
+      {
+        "i": 6,
+        "type": "illustration",
+        "from": 29.8,
+        "to": 35.767,
+        "voice": "But after two huge data breaches, Verizon cut $350 million from the price.",
+        "caption": "Breaches cut $350M."
+      },
+      {
+        "i": 7,
+        "type": "counter",
+        "from": 35.767,
+        "to": 42.067,
+        "voice": "Microsoft, the buyer Yahoo turned away, was worth $3.4 trillion as of Monday's close.",
+        "caption": "Microsoft: $3.4T."
+      },
+      {
+        "i": 8,
+        "type": "compareBars",
+        "from": 42.067,
+        "to": 47.933,
+        "voice": "Verizon's price was about a tenth of the $44.6 billion Yahoo refused.",
+        "caption": "About a tenth."
+      },
+      {
+        "i": 9,
+        "type": "endCard",
+        "from": 47.933,
+        "to": 53.933,
+        "voice": "Save this one. All five numbers, free every Saturday.",
+        "caption": ""
+      }
+    ],
+    "narrator": "af_heart",
+    "drawingStyle": "riso",
+    "account": "@fivebeforemonday",
+    "palette": "broadsheet",
+    "openingLayout": null,
+    "firstFrameFix": true,
+    "blocks": {
+      "lead": true,
+      "leadNumbers": [
+        "$31",
+        "62%"
+      ],
+      "loops": [
+        7
+      ],
+      "loop1": false,
+      "loop2": true,
+      "saveCard": true
+    },
+    "ab": null,
+    "trial": null
+  }
+}
