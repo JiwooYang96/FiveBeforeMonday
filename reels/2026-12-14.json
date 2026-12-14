@@ -1,0 +1,141 @@
+{
+  "video": "reels/2026-12-14.mp4",
+  "caption": "Oracle stock rose about 3% after hours on Monday after its earnings beat forecasts.\nThe reason: sales of its cloud infrastructure, the computing power it rents to AI companies, jumped 146% to $10 billion in one quarter. The cost: building those data centers drained $24.4 billion more cash than came in. Shares still closed about 61% under their 52-week high. Tuesday is the first full session on the numbers.\n\nGet this week's five, free every Saturday → link in bio.\n\n#oracle #oraclestock #earnings #aistocks #cloudcomputing\n\nSources: Benzinga (Dec 14), Motley Fool (Dec 14), Unusual Whales (Dec 14), Around Prague (Dec 14), Yahoo Finance (Dec 14). Not investment advice.",
+  "posted": null,
+  "meta": {
+    "plan": "plans/daily/2026-12-14.json",
+    "id": "2026-12-14",
+    "kind": "daily",
+    "title": "Oracle burned $24.4B, shares still rose",
+    "structure": "versus (the cloud sales vs the cash it burned)",
+    "hookFamily": "number + cost (burned $24 billion, still rose)",
+    "hookFamilyMain": "number",
+    "music": "lift",
+    "opening": "open.illustration",
+    "hookVoice": "Oracle burned $24 billion but still rose.",
+    "hookCaption": "$24B burned, shares still up.",
+    "hookScore": 66.19999999999999,
+    "scriptScore": 100,
+    "scenes": [
+      "open.illustration",
+      "counter",
+      "causeChain",
+      "priceSlam",
+      "versus",
+      "counter",
+      "illustration",
+      "priceSlam",
+      "calendarCta",
+      "endCard"
+    ],
+    "illustrations": 2,
+    "portrait": false,
+    "endCard": "save",
+    "seconds": 53.433,
+    "timing": "narrated",
+    "timeline": [
+      {
+        "i": 0,
+        "type": "open.illustration",
+        "from": 0,
+        "to": 3.767,
+        "voice": "Oracle burned $24 billion but still rose.",
+        "caption": "$24B burned, shares still up."
+      },
+      {
+        "i": 1,
+        "type": "counter",
+        "from": 3.767,
+        "to": 9.8,
+        "voice": "Sales of computing rented to AI firms jumped 146% from a year ago.",
+        "caption": "AI cloud sales +146%."
+      },
+      {
+        "i": 2,
+        "type": "causeChain",
+        "from": 9.8,
+        "to": 15.5,
+        "voice": "Shares rose about 3% from Monday's close after hours, as growth beat forecasts.",
+        "caption": "Why it rose: AI demand."
+      },
+      {
+        "i": 3,
+        "type": "priceSlam",
+        "from": 15.5,
+        "to": 20.6,
+        "voice": "Total sales hit $22.1 billion, above Wall Street's forecast.",
+        "caption": "Sales beat forecasts."
+      },
+      {
+        "i": 4,
+        "type": "versus",
+        "from": 20.6,
+        "to": 26,
+        "voice": "That cash went into data centers: $24.4 billion more out than in.",
+        "caption": "Where it went: data centers."
+      },
+      {
+        "i": 5,
+        "type": "counter",
+        "from": 26,
+        "to": 31.433,
+        "voice": "Oracle expects sales to grow up to 40% next quarter, above Wall Street's estimate.",
+        "caption": "Next quarter: up to 40%."
+      },
+      {
+        "i": 6,
+        "type": "illustration",
+        "from": 31.433,
+        "to": 37.2,
+        "voice": "Oracle says its building plan is fully funded through fiscal 2030, Benzinga reports.",
+        "caption": "Paid for, through 2030."
+      },
+      {
+        "i": 7,
+        "type": "priceSlam",
+        "from": 37.2,
+        "to": 41.7,
+        "voice": "Still, the stock closed about 61% under its 52-week high.",
+        "caption": "Still 61% under its high."
+      },
+      {
+        "i": 8,
+        "type": "calendarCta",
+        "from": 41.7,
+        "to": 47.433,
+        "voice": "Tuesday is the first full trading day to judge Oracle's $24 billion quarter.",
+        "caption": "First full test: Tuesday."
+      },
+      {
+        "i": 9,
+        "type": "endCard",
+        "from": 47.433,
+        "to": 53.433,
+        "voice": "Save this one. All five numbers, free every Saturday.",
+        "caption": ""
+      }
+    ],
+    "narrator": "af_heart",
+    "drawingStyle": "hatch",
+    "account": "@fivebeforemonday",
+    "palette": "broadsheet",
+    "openingLayout": "flip",
+    "firstFrameFix": true,
+    "blocks": {
+      "lead": true,
+      "leadNumbers": [
+        "$10b",
+        "146",
+        "146%"
+      ],
+      "loops": [
+        8
+      ],
+      "loop1": false,
+      "loop2": true,
+      "saveCard": true
+    },
+    "ab": null,
+    "trial": null
+  }
+}
