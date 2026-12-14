@@ -1,0 +1,20 @@
+{
+  "date": "2026-12-14",
+  "lead": "Oracle closed up 1.46% at $98.60 and rose about 3% after hours as fiscal Q2 cloud infrastructure sales jumped 146% to $10B and revenue beat forecasts, even though free cash flow was -$24.4B in the quarter.",
+  "ticker": "ORCL",
+  "move": "+1.46% (about +3% after hours)",
+  "why": [
+    "Fiscal Q2 revenue $22.1B (+38%) vs $21.32B expected; adjusted EPS $2.04 vs $1.89, helped by a $2.7B pre-tax gain on its Ampere stake (Benzinga, Unusual Whales).",
+    "Cloud infrastructure (OCI) sales +146% to $10B; total cloud +80% to $14.3B; RPO $638B (Benzinga, Motley Fool).",
+    "Q3 guide: revenue growth 36-40%, $23.38-24.07B vs $23.35B est.; FY27 capex reaffirmed at $90-95B; Oracle says it is fully funded through FY2030 (Motley Fool, Benzinga).",
+    "The cost: free cash flow of -$24.4B in the quarter (Motley Fool). Shares still ~61% under the $250.25 52-week high. Market: S&P 500 -1.15% on AI-financing worries and Fed-hike fears; Meta -4.1%, Netflix -4.0%, Microsoft -2.7%, Tesla +3.8% (Around Prague). Next: first full session Tue Dec 15."
+  ],
+  "sources": [
+    {"url": "https://www.benzinga.com/markets/earnings/26/12/64145572/oracle-tops-q2-estimates-as-cloud-revenue-jumps-80", "title": "Oracle Tops Q2 Estimates as Cloud Revenue Jumps 80%", "published": "Dec 14, 2026"},
+    {"url": "https://www.fool.com/coverage/stock-market-today/2026/12/14/stock-market-today-dec-14-oracle-s-ai-revenue-surges-146-but-massive-spending-raises-questions/", "title": "Stock Market Today, Dec. 14: Oracle's AI Revenue Surges 146%, but Massive Spending Raises Questions", "published": "Dec 14, 2026"},
+    {"url": "https://unusualwhales.com/news/stock-market-close-tech-slides-oracle-after-hours-2026-12-14", "title": "Tech drags stocks lower as SPY falls 1.1%; Oracle rises after the bell", "published": "Dec 14, 2026"},
+    {"url": "https://aroundprague.cz/en/news/us/why-the-stock-market-fell-today-dow-drops-494-points-s-p-500-slides-1-15-as", "title": "Why the Stock Market Fell Today: Dow Drops 494 Points, S&P 500 Slides 1.15% as Tech Sells Off", "published": "Dec 14, 2026"},
+    {"url": "https://finance.yahoo.com/markets/stocks/articles/oracle-stocks-jump-6-18-174444142.html", "title": "Oracle Stocks Jump 6.18% Hours Before Its Make-or-Break AI Cloud Report", "published": "Dec 14, 2026"}
+  ],
+  "reel": "plans/daily/2026-12-14.json"
+}
