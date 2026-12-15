@@ -1,0 +1,22 @@
+{
+  "date": "2026-12-15",
+  "lead": "Cloudflare closed up 10.27% at $343.54 after signing a seven-year deal worth more than $8.6B with an unnamed US AI company, its biggest ever, while the S&P 500 fell 1.30%.",
+  "ticker": "NET",
+  "move": "+10.27%",
+  "why": [
+    "The deal: a $7.9B contract for dedicated CPU computing plus more than $750M of cloud services, averaging more than $1.2B a year, about 40% of expected 2026 revenue of $2.99B (Cloudflare 8-K, The Next Web, 24/7 Wall St.).",
+    "Cloudflare says AI agents need large amounts of ordinary CPU computing, not the GPU clusters used for training (Cloudflare 8-K, The Next Web).",
+    "Q4 revenue guide raised to $875-876M from $845-846M; the deal's own contribution to it is de minimis (Yahoo Finance, Cloudflare 8-K).",
+    "The catch: about $2.3B of extra equipment spending from $5.1B of cash, and the filing warns a significant share of future revenue could depend on this one customer (FinanceFeeds, The Next Web). Next: about 45% of capacity due by the end of June 2027.",
+    "Also today: Oracle +9.86% to $108.32 on its Dec 14 results (Motley Fool); Nvidia at a 52-week low (Unusual Whales); EU member states backed Tesla Assisted Driving, Commission decision due in January (Yahoo Finance)."
+  ],
+  "sources": [
+    {"url": "https://www.sec.gov/Archives/edgar/data/0001477333/000147733326000063/net8k12142026exhibit991.htm", "title": "Cloudflare, Inc. - Form 8-K, exhibit 99.1", "published": "Dec 14, 2026"},
+    {"url": "https://finance.yahoo.com/markets/stocks/article/cloudflare-stock-jumps-after-landing-an-86b-ai-deal-its-biggest-ever-154118466.html", "title": "Cloudflare stock jumps after landing an $8.6B AI deal, its biggest ever", "published": "Dec 15, 2026"},
+    {"url": "https://thenextweb.com/news/cloudflare-8-6b-cpu-deal-unnamed-ai-company", "title": "Cloudflare signs $8.6B deal to supply CPUs to an unnamed AI company", "published": "Dec 14, 2026"},
+    {"url": "https://247wallst.com/investing/2026/12/15/a-mystery-ai-company-will-pay-cloudflare-1-2-billion-a-year/", "title": "A Mystery AI Company Will Pay Cloudflare $1.2 Billion a Year", "published": "Dec 15, 2026"},
+    {"url": "https://financefeeds.com/cloudflare-stock-jumps-6-on-8-6-billion-ai-deal/", "title": "Cloudflare Stock Up 6% on $8.6B AI Deal, $2.3B Upfront Cost", "published": "Dec 15, 2026"},
+    {"url": "https://unusualwhales.com/news/stock-market-close-oracle-cloudflare-nvidia-low-2026-12-15", "title": "SPY falls 1.3% as every sector drops; Oracle jumps 9.9%", "published": "Dec 15, 2026"}
+  ],
+  "reel": "plans/daily/2026-12-15.json"
+}
