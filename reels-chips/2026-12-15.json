@@ -1,0 +1,143 @@
+{
+  "video": "reels-chips/2026-12-15.mp4",
+  "caption": "Nvidia stock fell 3.6% Tuesday to $119.22, about half its October record close, after Reuters reported it has paused shipments to China of four AI chips that comply with US export rules.\nReuters' two sources gave no reason and no end date, and Nvidia had not immediately commented. Customers based in China and Hong Kong brought in $11.05 billion last quarter, up from $2.97 billion a year earlier and about 9.5% of Nvidia's sales; that covers all products, not only the paused chips. The S&P 500 also fell 1.3%, while AMD and Broadcom rose. Next: Commerce chief Howard Lutnick testifies to senators on Thursday.\n\nGet this week's five, free every Saturday → link in bio.\n\n#nvidia #nvda #semiconductors #chipstocks #aichips\n\nSources: Reuters via Yahoo Finance (Dec 15), Yahoo Finance (Dec 15), The Motley Fool (Dec 15), TECHi (Dec 15), 24/7 Wall St. (Dec 15). The $106 billion is our estimate: $4.40 a share times 24.0 billion shares. Not investment advice.",
+  "posted": null,
+  "meta": {
+    "plan": "plans/chips/2026-12-15.json",
+    "id": "chips-2026-12-15",
+    "kind": "daily",
+    "title": "Nvidia pauses its China chips",
+    "structure": "what-happens-next (the pause, what it was worth, the missing reason, Thursday's hearing)",
+    "hookFamily": "contradiction (lost $106b pausing legal chip sales)",
+    "hookFamilyMain": "contradiction",
+    "music": "tense",
+    "opening": "open.breaking",
+    "hookVoice": "Nvidia lost $106 billion.",
+    "hookCaption": "−$106B: China chips paused.",
+    "hookScore": 63.8,
+    "scriptScore": 100,
+    "scenes": [
+      "open.breaking",
+      "illustration",
+      "lineMove",
+      "headline",
+      "causeChain",
+      "compareBars",
+      "illustration",
+      "scoreboard",
+      "calendarCta",
+      "endCard"
+    ],
+    "illustrations": 2,
+    "portrait": false,
+    "endCard": "save",
+    "seconds": 50.933,
+    "timing": "narrated",
+    "timeline": [
+      {
+        "i": 0,
+        "type": "open.breaking",
+        "from": 0,
+        "to": 3.033,
+        "voice": "Nvidia lost $106 billion.",
+        "caption": "−$106B: China chips paused."
+      },
+      {
+        "i": 1,
+        "type": "illustration",
+        "from": 3.033,
+        "to": 6.167,
+        "voice": "It reportedly paused legal chip sales to China.",
+        "caption": "US rules allow them."
+      },
+      {
+        "i": 2,
+        "type": "lineMove",
+        "from": 6.167,
+        "to": 10.667,
+        "voice": "Shares closed down 3.6%, at half of their October record.",
+        "caption": "Half its October record."
+      },
+      {
+        "i": 3,
+        "type": "headline",
+        "from": 10.667,
+        "to": 15.733,
+        "voice": "The drop came after Reuters sources said Nvidia paused four AI chips in China.",
+        "caption": "Four AI chips, on hold."
+      },
+      {
+        "i": 4,
+        "type": "causeChain",
+        "from": 15.733,
+        "to": 22.2,
+        "voice": "Since 2022, U.S. limits had left Nvidia selling China slower, approved chips instead.",
+        "caption": "Built to fit the rules."
+      },
+      {
+        "i": 5,
+        "type": "compareBars",
+        "from": 22.2,
+        "to": 28.167,
+        "voice": "Chinese customers spent $11 billion last quarter, nearly four times a year earlier.",
+        "caption": "China sales had taken off."
+      },
+      {
+        "i": 6,
+        "type": "illustration",
+        "from": 28.167,
+        "to": 33.633,
+        "voice": "The sources gave no reason, but lawmakers are pressing Nvidia over chips reaching China.",
+        "caption": "No reason given. Pressure is on."
+      },
+      {
+        "i": 7,
+        "type": "scoreboard",
+        "from": 33.633,
+        "to": 39.167,
+        "voice": "Yet rival AMD rose 1.8%, even as most of the stock market fell.",
+        "caption": "Not every chip stock fell."
+      },
+      {
+        "i": 8,
+        "type": "calendarCta",
+        "from": 39.167,
+        "to": 44.933,
+        "voice": "On Thursday, senators question Commerce chief Howard Lutnick about Nvidia's chips in China.",
+        "caption": "Next: Thursday's hearing."
+      },
+      {
+        "i": 9,
+        "type": "endCard",
+        "from": 44.933,
+        "to": 50.933,
+        "voice": "Save this one. All five numbers, free every Saturday.",
+        "caption": ""
+      }
+    ],
+    "narrator": "af_heart",
+    "drawingStyle": "riso",
+    "account": "@5beforemonday",
+    "palette": "terminal",
+    "openingLayout": null,
+    "firstFrameFix": true,
+    "blocks": {
+      "lead": true,
+      "leadNumbers": [
+        "$119.22",
+        "$239.24",
+        "2192",
+        "221250%",
+        "3.6%"
+      ],
+      "loops": [
+        8
+      ],
+      "loop1": false,
+      "loop2": true,
+      "saveCard": true
+    },
+    "ab": null,
+    "trial": null
+  }
+}
