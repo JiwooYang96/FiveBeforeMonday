@@ -1,0 +1,139 @@
+{
+  "video": "reels/2026-12-15.mp4",
+  "caption": "Cloudflare stock jumped 10% on Tuesday to $343.54 after it signed its biggest deal ever, with an AI company it won't name.\nThe customer agreed to pay more than $8.6 billion over seven years, mostly for ordinary processors (CPUs) rather than the graphics chips that train AI. Cloudflare says AI agents, software that completes tasks for you, need lots of them. The catch: it must first spend about $2.3 billion on equipment, and its filing warns that much of its future revenue could depend on this one customer. The S&P 500 fell 1.3% the same day.\n\nGet this week's five, free every Saturday → link in bio.\n\n#cloudflare #cloudflarestock #aistocks #aiagents #stockmarket\n\nSources: Cloudflare 8-K (Dec 14), Yahoo Finance (Dec 15), The Next Web (Dec 14), 24/7 Wall St. (Dec 15), FinanceFeeds (Dec 15), Unusual Whales (Dec 15). Not investment advice.",
+  "posted": null,
+  "meta": {
+    "plan": "plans/daily/2026-12-15.json",
+    "id": "2026-12-15",
+    "kind": "daily",
+    "title": "Cloudflare +10% on a mystery $8.6B AI customer",
+    "structure": "myth vs fact (big AI deals mean graphics chips; this one buys ordinary processors)",
+    "hookFamily": "curiosity gap + number (a mystery customer, +10%)",
+    "hookFamilyMain": "curiosity",
+    "music": "lift",
+    "opening": "open.logo",
+    "hookVoice": "Cloudflare jumped 10%, but won't name the customer.",
+    "hookCaption": "Cloudflare +10%: mystery customer.",
+    "hookScore": 63.199999999999996,
+    "scriptScore": 100,
+    "scenes": [
+      "open.logo",
+      "headline",
+      "causeChain",
+      "compareBars",
+      "versus",
+      "illustration",
+      "counter",
+      "illustration",
+      "calendarCta",
+      "endCard"
+    ],
+    "illustrations": 2,
+    "portrait": false,
+    "endCard": "save",
+    "seconds": 53.867,
+    "timing": "narrated",
+    "timeline": [
+      {
+        "i": 0,
+        "type": "open.logo",
+        "from": 0,
+        "to": 3.567,
+        "voice": "Cloudflare jumped 10%, but won't name the customer.",
+        "caption": "Cloudflare +10%: mystery customer."
+      },
+      {
+        "i": 1,
+        "type": "headline",
+        "from": 3.567,
+        "to": 8,
+        "voice": "Cloudflare, known for protecting websites, just signed its biggest deal ever.",
+        "caption": "Its biggest deal ever."
+      },
+      {
+        "i": 2,
+        "type": "causeChain",
+        "from": 8,
+        "to": 13.567,
+        "voice": "Shares rose because an AI firm will pay $8.6 billion over seven years.",
+        "caption": "Why it jumped: $8.6 billion."
+      },
+      {
+        "i": 3,
+        "type": "compareBars",
+        "from": 13.567,
+        "to": 19.233,
+        "voice": "Each year of it equals about 40% of Cloudflare's expected 2026 sales.",
+        "caption": "One customer, 40% of sales."
+      },
+      {
+        "i": 4,
+        "type": "versus",
+        "from": 19.233,
+        "to": 25.167,
+        "voice": "The money buys ordinary processors, called CPUs, not the graphics chips that train AI.",
+        "caption": "Not AI chips. Ordinary ones."
+      },
+      {
+        "i": 5,
+        "type": "illustration",
+        "from": 25.167,
+        "to": 31.233,
+        "voice": "Cloudflare says AI agents, software that completes tasks, run on those everyday processors.",
+        "caption": "AI agents need them."
+      },
+      {
+        "i": 6,
+        "type": "counter",
+        "from": 31.233,
+        "to": 36.833,
+        "voice": "First, Cloudflare must spend about $2.3 billion on equipment, from its own cash.",
+        "caption": "But first, it has to spend."
+      },
+      {
+        "i": 7,
+        "type": "illustration",
+        "from": 36.833,
+        "to": 42.1,
+        "voice": "Still, its filing warns that much of its future revenue could depend on one customer.",
+        "caption": "The catch: one customer."
+      },
+      {
+        "i": 8,
+        "type": "calendarCta",
+        "from": 42.1,
+        "to": 47.867,
+        "voice": "Cloudflare must deliver about 45% to its mystery customer by the end of June.",
+        "caption": "First delivery: 45% by June 30."
+      },
+      {
+        "i": 9,
+        "type": "endCard",
+        "from": 47.867,
+        "to": 53.867,
+        "voice": "Save this one. All five numbers, free every Saturday.",
+        "caption": ""
+      }
+    ],
+    "narrator": "af_heart",
+    "drawingStyle": "hatch",
+    "account": "@fivebeforemonday",
+    "palette": "broadsheet",
+    "openingLayout": null,
+    "firstFrameFix": true,
+    "blocks": {
+      "lead": true,
+      "leadNumbers": [
+        "$8.6b"
+      ],
+      "loops": [
+        8
+      ],
+      "loop1": false,
+      "loop2": true,
+      "saveCard": true
+    },
+    "ab": null,
+    "trial": null
+  }
+}
