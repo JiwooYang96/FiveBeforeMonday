@@ -31,7 +31,7 @@
     "illustrations": 2,
     "portrait": false,
     "endCard": "save",
-    "seconds": 56.233,
+    "seconds": 56.267,
     "timing": "narrated",
     "timeline": [
       {
@@ -62,55 +62,55 @@
         "i": 3,
         "type": "compareBars",
         "from": 13.8,
-        "to": 20.4,
+        "to": 20.433,
         "voice": "It surveyed tech chiefs: 38% expect AI to shrink software spending, up from 14%.",
         "caption": "Expecting AI to cut software."
       },
       {
         "i": 4,
         "type": "illustration",
-        "from": 20.4,
-        "to": 25.867,
+        "from": 20.433,
+        "to": 25.9,
         "voice": "KeyBanc says AI, security and hardware are now competing for the same company budgets.",
         "caption": "One budget, more mouths."
       },
       {
         "i": 5,
         "type": "priceSlam",
-        "from": 25.867,
-        "to": 32.467,
+        "from": 25.9,
+        "to": 32.5,
         "voice": "It estimates growth in Salesforce's new orders slowed to 6.2%, from 9% a year earlier.",
         "caption": "New orders are slowing."
       },
       {
         "i": 6,
         "type": "counter",
-        "from": 32.467,
-        "to": 38.333,
+        "from": 32.5,
+        "to": 38.367,
         "voice": "Still, Salesforce just reported the highest quarterly sales in its history, up 13%.",
         "caption": "Still, sales hit a record."
       },
       {
         "i": 7,
         "type": "versus",
-        "from": 38.333,
-        "to": 44.233,
+        "from": 38.367,
+        "to": 44.267,
         "voice": "But for this quarter, the company itself forecasts slower growth, of 8% to 10%.",
         "caption": "Its own forecast is slower."
       },
       {
         "i": 8,
         "type": "calendarCta",
-        "from": 44.233,
-        "to": 50.233,
+        "from": 44.267,
+        "to": 50.267,
         "voice": "Salesforce's next results, likely in late February, will show whether AI is taking its budgets.",
         "caption": "Next test for Salesforce."
       },
       {
         "i": 9,
         "type": "endCard",
-        "from": 50.233,
-        "to": 56.233,
+        "from": 50.267,
+        "to": 56.267,
         "voice": "Save this one. All five numbers, free every Saturday.",
         "caption": ""
       }
