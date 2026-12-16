@@ -1,0 +1,134 @@
+{
+  "video": "reels-chips/2026-12-16.mp4",
+  "caption": "AMD stock jumped 9.3% Wednesday to $454.45 after China said President Trump told Xi Jinping the U.S. is willing to export more chips to China.\nChina and Hong Kong customers made up about 22% of AMD's 2025 sales, so looser export limits would matter. But the account comes from Beijing only: it named no specific chips, and the White House had not confirmed it as of Wednesday afternoon. The wider chip index rose 6%, and Apple's $8.5 billion memory deal with Micron helped the mood too. Next: Commerce chief Howard Lutnick testifies to the Senate Banking Committee on Thursday at 9 a.m. ET.\n\nGet this week's five, free every Saturday → link in bio.\n\n#amd #amdstock #semiconductors #chipstocks #exportcontrols\n\nSources: The Motley Fool (Dec 16), ABC News Australia (Dec 16), ABC News (Dec 16), Forbes (Dec 16), The Company Chronicle (Dec 16), MarketBeat (Dec 16), TradingKey (AMD 2025 sales by region), PBS News (Dec 16). The $64 billion is our estimate: $38.66 a share times about 1.66 billion shares. Not investment advice.",
+  "posted": null,
+  "meta": {
+    "plan": "plans/chips/2026-12-16.json",
+    "id": "chips-2026-12-16",
+    "kind": "daily",
+    "title": "AMD +9.3%: the dinner nobody confirmed",
+    "structure": "timeline (dinner Tuesday, jump Wednesday, hearing Thursday)",
+    "hookFamily": "number + unconfirmed cause (+$64b, only beijing is talking)",
+    "hookFamilyMain": "number",
+    "music": "lift",
+    "opening": "open.ticker",
+    "hookVoice": "AMD's up $64 billion since Trump met Xi.",
+    "hookCaption": "AMD +9.3%: on Beijing's word.",
+    "hookScore": 62.6,
+    "scriptScore": 100,
+    "scenes": [
+      "open.ticker",
+      "illustration",
+      "scoreboard",
+      "headline",
+      "donut",
+      "causeChain",
+      "illustration",
+      "calendarCta",
+      "endCard"
+    ],
+    "illustrations": 2,
+    "portrait": false,
+    "endCard": "save",
+    "seconds": 45.2,
+    "timing": "narrated",
+    "timeline": [
+      {
+        "i": 0,
+        "type": "open.ticker",
+        "from": 0,
+        "to": 3.8,
+        "voice": "AMD's up $64 billion since Trump met Xi.",
+        "caption": "AMD +9.3%: on Beijing's word."
+      },
+      {
+        "i": 1,
+        "type": "illustration",
+        "from": 3.8,
+        "to": 6.2,
+        "voice": "But only Beijing is talking.",
+        "caption": "Only one side is talking."
+      },
+      {
+        "i": 2,
+        "type": "scoreboard",
+        "from": 6.2,
+        "to": 12.267,
+        "voice": "AMD closed up 9.3%, more than the 6% jump for chip stocks overall.",
+        "caption": "Chips rallied. AMD led them."
+      },
+      {
+        "i": 3,
+        "type": "headline",
+        "from": 12.267,
+        "to": 16.7,
+        "voice": "Shares rose because China said Trump is willing to sell it more U.S. chips.",
+        "caption": "Why: the word from Beijing."
+      },
+      {
+        "i": 4,
+        "type": "donut",
+        "from": 16.7,
+        "to": 22.8,
+        "voice": "That matters because 22% of AMD's sales last year came from China and Hong Kong.",
+        "caption": "Why AMD cares: 22% of sales."
+      },
+      {
+        "i": 5,
+        "type": "causeChain",
+        "from": 22.8,
+        "to": 29.033,
+        "voice": "Last year, new export licenses left AMD with charges of about $800 million.",
+        "caption": "Limits have cost it before."
+      },
+      {
+        "i": 6,
+        "type": "illustration",
+        "from": 29.033,
+        "to": 33.467,
+        "voice": "But Beijing named no chips, and the White House hasn't confirmed the offer.",
+        "caption": "No chip named. No U.S. word yet."
+      },
+      {
+        "i": 7,
+        "type": "calendarCta",
+        "from": 33.467,
+        "to": 39.2,
+        "voice": "AMD's next test is Thursday, when senators question the Commerce chief on chip exports.",
+        "caption": "Next test: Thursday, 9 a.m."
+      },
+      {
+        "i": 8,
+        "type": "endCard",
+        "from": 39.2,
+        "to": 45.2,
+        "voice": "Save this one. All five numbers, free every Saturday.",
+        "caption": ""
+      }
+    ],
+    "narrator": "af_heart",
+    "drawingStyle": "hatch",
+    "account": "@5beforemonday",
+    "palette": "gold",
+    "openingLayout": null,
+    "firstFrameFix": true,
+    "blocks": {
+      "lead": true,
+      "leadNumbers": [
+        "$454.45",
+        "3.4%",
+        "6%",
+        "6.0%",
+        "7.9%"
+      ],
+      "loops": [
+        7
+      ],
+      "loop1": false,
+      "loop2": true,
+      "saveCard": true
+    },
+    "ab": null,
+    "trial": null
+  }
+}
