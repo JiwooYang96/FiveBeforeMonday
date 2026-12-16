@@ -1,0 +1,24 @@
+{
+  "date": "2026-12-16",
+  "lead": "Salesforce fell 2.73% to $156.71 after KeyBanc cut it to Underweight (a sell equivalent), warning that AI will compete for the budgets companies spend on software, while the S&P 500 rose 1.2%.",
+  "ticker": "CRM",
+  "move": "-2.73%",
+  "why": [
+    "KeyBanc (Jackson Ader) cut Salesforce to Underweight with a $145 price target, about 10% below Tuesday's $161.10 close (Invezz).",
+    "In KeyBanc's survey of CIOs, 38% expect AI to reduce spending on traditional software, up from 14% in the first half of 2026 (Invezz, Benzinga).",
+    "KeyBanc estimates bookings growth, excluding acquisitions and currency, slowed to 6.2% in fiscal Q3 from 9% a year earlier, and expects IT budget competition to weigh on enterprise applications in 2027 (Invezz).",
+    "The other side: record quarterly revenue of $11.6B, up 13%, though Q4 is guided to 8-10% growth (Salesforce, Dec 2); Oppenheimer kept Outperform but cut its target to $225 from $275 (Invezz).",
+    "Closing price is from one quote page (INDmoney); check it against the weekly price file.",
+    "Also today: chips led a rebound, AMD +9.30% and Nvidia +3.41%; Meta +3.07% (Around Prague); four states sued Anthropic, OpenAI, Meta, SpaceX and Alphabet over AI safety (CNBC headline; page not opened)."
+  ],
+  "sources": [
+    {"url": "https://invezz.com/za/news/2026/12/16/salesforce-stock-falls-as-keybanc-downgrade-highlights-ai-spending-risks/", "title": "Salesforce stock falls as KeyBanc downgrade highlights AI spending risks", "published": "Dec 16, 2026"},
+    {"url": "https://www.benzinga.com/analyst-stock-ratings/downgrades/26/12/64222151/salesforce-gets-a-wall-street-downgrade-as-growth-risks-mount", "title": "Salesforce Gets a Wall Street Downgrade As Growth Risks Mount", "published": "Dec 16, 2026"},
+    {"url": "https://thebayareabrief.com/articles/salesforce-stock-downgraded-keybanc-underweight-sell-145-price-target-ai-software-budgets-cio-survey-bookings-benioff-dec-16-2026", "title": "Why KeyBanc Downgraded Salesforce Stock to Sell", "published": "Dec 16, 2026"},
+    {"url": "https://www.indmoney.com/us-stocks/salesforce-inc-share-price-crm", "title": "Salesforce (CRM) Live Share Price", "published": "Dec 16, 2026"},
+    {"url": "https://finance.yahoo.com/markets/world-indices/articles/major-us-stock-indexes-fared-212030028.html", "title": "How major US stock indexes fared Wednesday 12/16/2026", "published": "Dec 16, 2026"},
+    {"url": "https://www.salesforce.com/news/press-releases/2026/12/02/fy27-q3-earnings/", "title": "Salesforce Q3 fiscal 2027 results", "published": "Dec 2, 2026"},
+    {"url": "https://aroundprague.cz/en/news/us/why-the-stock-market-rose-today-nasdaq-jumps-1-48-s-p-500-gains-1-17-as-chip", "title": "Why the Stock Market Rose Today", "published": "Dec 16, 2026"}
+  ],
+  "reel": "plans/daily/2026-12-16.json"
+}
