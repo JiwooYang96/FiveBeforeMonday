@@ -1,0 +1,142 @@
+{
+  "video": "reels/2026-12-17.mp4",
+  "caption": "Robinhood stock jumped 12.1% on Thursday to $72.43 after it applied for a national trust bank charter, on a day the Nasdaq rose 4.1% and bitcoin rebounded too.\nThe bank would hold customers' crypto under one national rulebook instead of state licenses. It couldn't take deposits or make loans, and Robinhood didn't ask for FDIC insurance. It's the company's second try: it applied for a full bank charter in 2019, then withdrew. The catch: its crypto trading volume fell 48% in November from a year earlier. Public comments close January 7, and approval isn't guaranteed.\n\nGet this week's five, free every Saturday → link in bio.\n\n#robinhood #robinhoodstock #hoodstock #cryptonews #stockmarket\n\nSources: Yahoo Finance (Dec 17), Benzinga (Dec 17), Around Prague closing prices (Dec 17), The Crypto Basic (Dec 17), Unusual Whales (Dec 17). Not investment advice.",
+  "posted": null,
+  "meta": {
+    "plan": "plans/daily/2026-12-17.json",
+    "id": "2026-12-17",
+    "kind": "daily",
+    "title": "Robinhood +12%: it wants a bank",
+    "structure": "versus (the crypto trust bank it wants vs an everyday bank)",
+    "hookFamily": "contradiction (jumped 12% on a bank that can't take deposits)",
+    "hookFamilyMain": "contradiction",
+    "music": "lift",
+    "opening": "open.illustration",
+    "hookVoice": "Robinhood jumped 12% on a bank plan.",
+    "hookCaption": "Robinhood +12%: it wants a bank.",
+    "hookScore": 47.6,
+    "scriptScore": 100,
+    "scenes": [
+      "open.illustration",
+      "stampList",
+      "compareBars",
+      "causeChain",
+      "counter",
+      "illustration",
+      "timeline",
+      "lineMove",
+      "calendarCta",
+      "endCard"
+    ],
+    "illustrations": 2,
+    "portrait": false,
+    "endCard": "save",
+    "seconds": 53.033,
+    "timing": "narrated",
+    "timeline": [
+      {
+        "i": 0,
+        "type": "open.illustration",
+        "from": 0,
+        "to": 3,
+        "voice": "Robinhood jumped 12% on a bank plan.",
+        "caption": "Robinhood +12%: it wants a bank."
+      },
+      {
+        "i": 1,
+        "type": "stampList",
+        "from": 3,
+        "to": 5.4,
+        "voice": "But this bank can't take deposits.",
+        "caption": "A bank with no deposits?"
+      },
+      {
+        "i": 2,
+        "type": "compareBars",
+        "from": 5.4,
+        "to": 10.467,
+        "voice": "That's nearly three times the Nasdaq's 4.1% gain, on a strong day.",
+        "caption": "Triple the Nasdaq's day."
+      },
+      {
+        "i": 3,
+        "type": "causeChain",
+        "from": 10.467,
+        "to": 16.4,
+        "voice": "Shares jumped after Robinhood applied to open a national trust bank for customers' crypto.",
+        "caption": "Why it jumped: a bank filing."
+      },
+      {
+        "i": 4,
+        "type": "counter",
+        "from": 16.4,
+        "to": 23,
+        "voice": "A trust bank keeps assets safe: here, $37.9 billion of customers' crypto.",
+        "caption": "The coins it would guard."
+      },
+      {
+        "i": 5,
+        "type": "illustration",
+        "from": 23,
+        "to": 28.667,
+        "voice": "What Robinhood would gain is one national rulebook, instead of licenses state by state.",
+        "caption": "One rulebook, nationwide."
+      },
+      {
+        "i": 6,
+        "type": "timeline",
+        "from": 28.667,
+        "to": 34.633,
+        "voice": "It's the second try: Robinhood applied for a full bank charter in 2019, then withdrew.",
+        "caption": "Its second try at a bank."
+      },
+      {
+        "i": 7,
+        "type": "lineMove",
+        "from": 34.633,
+        "to": 40.933,
+        "voice": "Still, customers are trading less crypto: November volume fell 48% from a year earlier.",
+        "caption": "Still, crypto trading is down."
+      },
+      {
+        "i": 8,
+        "type": "calendarCta",
+        "from": 40.933,
+        "to": 47.033,
+        "voice": "Public comments close January 7, then regulators decide whether Robinhood gets its bank.",
+        "caption": "Next: the public weighs in."
+      },
+      {
+        "i": 9,
+        "type": "endCard",
+        "from": 47.033,
+        "to": 53.033,
+        "voice": "Save this one. All five numbers, free every Saturday.",
+        "caption": ""
+      }
+    ],
+    "narrator": "af_bella",
+    "drawingStyle": "riso",
+    "account": "@fivebeforemonday",
+    "palette": "broadsheet",
+    "openingLayout": "stack",
+    "firstFrameFix": true,
+    "blocks": {
+      "lead": true,
+      "leadNumbers": [
+        "12.1%",
+        "3.2%",
+        "4.1%",
+        "500"
+      ],
+      "loops": [
+        8
+      ],
+      "loop1": false,
+      "loop2": true,
+      "saveCard": true
+    },
+    "ab": null,
+    "trial": null
+  }
+}
