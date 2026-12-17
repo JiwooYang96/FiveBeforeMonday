@@ -1,0 +1,27 @@
+{
+  "date": "2026-12-17",
+  "lead": "Robinhood jumped 12.12% to $72.43 after its application for a national trust bank charter became public, on a day the Nasdaq rose 4.14% as Nvidia and other chip stocks led a broad rally.",
+  "ticker": "HOOD",
+  "move": "+12.12%",
+  "why": [
+    "Robinhood applied to the OCC for a charter for Robinhood National Trust Bank, which would hold customers' crypto under one national rulebook instead of state licenses (Yahoo Finance, Benzinga).",
+    "The trust bank couldn't take deposits or make loans, and Robinhood didn't request FDIC insurance; it is a second try after a 2019 full-bank application was withdrawn (Yahoo Finance).",
+    "Market tailwinds also helped: the S&P 500 rose 3.19% and the Nasdaq 4.14% (Around Prague), and bitcoin was rebounding (Longbridge/Benzinga).",
+    "The other side: Robinhood's November crypto volume was $14.9B, down 48% from a year earlier (Benzinga).",
+    "Next: OCC public comments close January 7, 2027; no decision date is set (Benzinga, Unusual Whales).",
+    "Closing price is from one outlet (Around Prague); check it before using it in the issue.",
+    "Bigger market story for the weekly lead: Nvidia closed up about 12%, adding roughly $350B, and the Nasdaq 100 gained more than $1.5T after Commerce chief Lutnick's Senate testimony (Yahoo Finance); Alphabet's GOOGL +5.23% (Motley Fool quote)."
+  ],
+  "sources": [
+    {"url": "https://finance.yahoo.com/markets/article/is-robinhood-a-bank-now-what-its-new-charter-bid-would--and-wouldnt-do--for-your-money-190211033.html", "title": "Is Robinhood a bank now? What its new charter bid would — and wouldn't do — for your money.", "published": "Dec 17, 2026"},
+    {"url": "https://www.benzinga.com/crypto/cryptocurrency/26/12/64241694/robinhood-seeks-crypto-trust-charter-as-crypto-trading-volume-falls-48", "title": "Robinhood Seeks Crypto Trust Charter as Crypto Trading Volume Falls 48%", "published": "Dec 17, 2026"},
+    {"url": "https://aroundprague.cz/en/news/us/why-is-robinhood-stock-up-today-shares-jump-9-7-to-70-89-as-nasdaq-surges-3-8", "title": "Why Is Robinhood Stock Up Today?", "published": "Dec 17, 2026"},
+    {"url": "https://aroundprague.cz/en/news/us/why-the-stock-market-rose-today-nasdaq-surges-4-14-s-p-500-gains-3-19-and-dow", "title": "Why the Stock Market Rose Today", "published": "Dec 17, 2026"},
+    {"url": "https://thecryptobasic.com/2026/12/17/robinhood-applies-for-us-national-trust-bank-charter-as-its-crypto-custody-business-holds-37-9-billion-in-customer-assets", "title": "Robinhood Applies for US National Trust Bank Charter as Its Crypto Custody Business Holds $37.9 Billion in Customer Assets", "published": "Dec 17, 2026"},
+    {"url": "https://unusualwhales.com/news/robinhood-national-trust-bank-occ-application-hood", "title": "Robinhood Files for a US National Trust Bank Charter", "published": "Dec 17, 2026"},
+    {"url": "https://longbridge.com/en/news/309073210", "title": "Robinhood Stock Climbs as Bitcoin Rebounds 4%", "published": "Dec 17, 2026"},
+    {"url": "https://finance.yahoo.com/markets/stocks/articles/tech-stocks-gain-1-5-185011319.html", "title": "Tech stocks gain $1.5 trillion in value after Lutnick says 'unlikely' Nvidia chips went directly to China", "published": "Dec 17, 2026"},
+    {"url": "https://fool.com/investing/2026/12/17/here-s-why-alphabet-shares-moved-higher-today", "title": "Here's Why Alphabet Shares Moved Higher Today", "published": "Dec 17, 2026"}
+  ],
+  "reel": "plans/daily/2026-12-17.json"
+}
