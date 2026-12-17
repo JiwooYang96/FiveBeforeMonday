@@ -1,0 +1,140 @@
+{
+  "video": "reels-chips/2026-12-17.mp4",
+  "caption": "Nvidia stock jumped 11.75% Thursday to $137.77, adding more than $300 billion in value, after Commerce Secretary Howard Lutnick told senators it was unlikely that Nvidia sold chips directly to Megaspeed.\nMegaspeed is the Singapore firm U.S. officials suspect of smuggling AI chips to China. Lutnick said Nvidia sells to server makers, which resell the machines, though he also said some of Megaspeed's chips did reach China. Shares were already higher before the hearing on a report that Anthropic is in talks to finance a $17 billion Nvidia chip purchase, and the whole Nasdaq rose 4.1%. Nvidia still closed about 42% below its October record, and several investigations remain open. Next: senators have asked Nvidia's top lawyer to testify by January 29.\n\nGet this week's five, free every Saturday → link in bio.\n\n#nvda #nvidiastock #semiconductors #chipstocks #exportcontrols\n\nSources: The Motley Fool (Dec 17, Dec 14), Reuters via Investing.com and AOL (Dec 17), Yahoo Finance (Dec 16, Dec 17), Nacionale (Dec 17), The Next Web (Dec 17), CBS News (Dec 17), MarketBeat (Dec 17). The 42% is our math from the closing prices. Not investment advice.",
+  "posted": null,
+  "meta": {
+    "plan": "plans/chips/2026-12-17.json",
+    "id": "chips-2026-12-17",
+    "kind": "daily",
+    "title": "Nvidia +11.75%: the relief rally",
+    "structure": "escalation -> rehook -> open loop (the jump, the fear, the answer, the sector, the catch, January 29)",
+    "hookFamily": "number + open risk (+12% as a hearing eased fears, the probes stay open)",
+    "hookFamilyMain": "number",
+    "music": "lift",
+    "opening": "open.spotlight",
+    "hookVoice": "Nvidia jumped 12% as a hearing eased fears.",
+    "hookCaption": "Nvidia +12%: a relief rally.",
+    "hookScore": 47.6,
+    "scriptScore": 100,
+    "scenes": [
+      "open.spotlight",
+      "illustration",
+      "counter",
+      "headline",
+      "causeChain",
+      "counter",
+      "barRank",
+      "compareBars",
+      "calendarCta",
+      "endCard"
+    ],
+    "illustrations": 1,
+    "portrait": false,
+    "endCard": "save",
+    "seconds": 53.833,
+    "timing": "narrated",
+    "timeline": [
+      {
+        "i": 0,
+        "type": "open.spotlight",
+        "from": 0,
+        "to": 3.433,
+        "voice": "Nvidia jumped 12% as a hearing eased fears.",
+        "caption": "Nvidia +12%: a relief rally."
+      },
+      {
+        "i": 1,
+        "type": "illustration",
+        "from": 3.433,
+        "to": 5.833,
+        "voice": "But probes are still open.",
+        "caption": "The probes stay open."
+      },
+      {
+        "i": 2,
+        "type": "counter",
+        "from": 5.833,
+        "to": 11.033,
+        "voice": "That added over $300 billion, its best day since its CEO returned.",
+        "caption": "Best day since its CEO came back."
+      },
+      {
+        "i": 3,
+        "type": "headline",
+        "from": 11.033,
+        "to": 17.233,
+        "voice": "The fear: U.S. officials suspect a customer, Megaspeed, of smuggling AI chips to China.",
+        "caption": "The fear: smuggled chips."
+      },
+      {
+        "i": 4,
+        "type": "causeChain",
+        "from": 17.233,
+        "to": 23.1,
+        "voice": "Fear eased when Commerce chief Lutnick called direct Nvidia sales to Megaspeed unlikely.",
+        "caption": "What calmed it: one answer."
+      },
+      {
+        "i": 5,
+        "type": "counter",
+        "from": 23.1,
+        "to": 29.167,
+        "voice": "Shares were already up on a report Anthropic may finance $17 billion of chips.",
+        "caption": "Also helping: a $17B order?"
+      },
+      {
+        "i": 6,
+        "type": "barRank",
+        "from": 29.167,
+        "to": 35.467,
+        "voice": "The relief lifted other chip makers too: Arm rose 12.8%, even more than Nvidia.",
+        "caption": "Relief spread across chips."
+      },
+      {
+        "i": 7,
+        "type": "compareBars",
+        "from": 35.467,
+        "to": 42.067,
+        "voice": "But Nvidia is still 42% below October's record, and several investigations remain open.",
+        "caption": "But it's still 42% off its peak."
+      },
+      {
+        "i": 8,
+        "type": "calendarCta",
+        "from": 42.067,
+        "to": 47.833,
+        "voice": "Nvidia's next test: senators want its top lawyer to testify by January 29.",
+        "caption": "Next: Nvidia's turn to testify."
+      },
+      {
+        "i": 9,
+        "type": "endCard",
+        "from": 47.833,
+        "to": 53.833,
+        "voice": "Save this one. All five numbers, free every Saturday.",
+        "caption": ""
+      }
+    ],
+    "narrator": "af_heart",
+    "drawingStyle": "pencil",
+    "account": "@5beforemonday",
+    "palette": "editorial",
+    "openingLayout": null,
+    "firstFrameFix": true,
+    "blocks": {
+      "lead": true,
+      "leadNumbers": [
+        "$300b",
+        "300"
+      ],
+      "loops": [
+        8
+      ],
+      "loop1": false,
+      "loop2": true,
+      "saveCard": true
+    },
+    "ab": null,
+    "trial": null
+  }
+}
