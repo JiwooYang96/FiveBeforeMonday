@@ -1,0 +1,142 @@
+{
+  "video": "reels/2026-12-18.mp4",
+  "caption": "Tesla stock rose 3.5% on Friday to $389.31, its second straight gain, after California's DMV confirmed it is reviewing Tesla's application to test cars with nobody behind the wheel.\nIt's the only driverless testing application under review, and approval would make Tesla the seventh company allowed to test that way in the state. The catch: a testing permit doesn't allow fares. Paid robotaxi rides need a DMV deployment permit and a separate state utilities commission approval. Waymo took 57 months from its first driverless testing permit to charging fares in San Francisco. The DMV gave no decision date; Seaport also raised its price target to $483.\n\nGet this week's five, free every Saturday → link in bio.\n\n#tesla #teslastock #tslastock #robotaxi #stockmarket\n\nSources: Sacramento Bee via Yahoo News (Dec 17), EVXL (Dec 17), Investing.com (Dec 18), MarketBeat (Dec 18), Kalkine (Dec 18), Motley Fool (Dec 18). Not investment advice.",
+  "posted": null,
+  "meta": {
+    "plan": "plans/daily/2026-12-18.json",
+    "id": "2026-12-18",
+    "kind": "daily",
+    "title": "Tesla +7%: driverless permit",
+    "structure": "myth vs fact (a driverless permit sounds like robotaxis; it only allows testing)",
+    "hookFamily": "number + open question (+7% on a permit still pending, no date)",
+    "hookFamilyMain": "number",
+    "music": "lift",
+    "opening": "open.illustration",
+    "hookVoice": "Tesla gained 7% on a permit still pending.",
+    "hookCaption": "Tesla +7%: driverless permit.",
+    "hookScore": 59.6,
+    "scriptScore": 100,
+    "scenes": [
+      "open.illustration",
+      "stampList",
+      "compareBars",
+      "causeChain",
+      "counter",
+      "illustration",
+      "versus",
+      "timeline",
+      "calendarCta",
+      "endCard"
+    ],
+    "illustrations": 2,
+    "portrait": false,
+    "endCard": "save",
+    "seconds": 49.9,
+    "timing": "narrated",
+    "timeline": [
+      {
+        "i": 0,
+        "type": "open.illustration",
+        "from": 0,
+        "to": 3.3,
+        "voice": "Tesla gained 7% on a permit still pending.",
+        "caption": "Tesla +7%: driverless permit."
+      },
+      {
+        "i": 1,
+        "type": "stampList",
+        "from": 3.3,
+        "to": 5.7,
+        "voice": "California set no date.",
+        "caption": "No decision date yet."
+      },
+      {
+        "i": 2,
+        "type": "compareBars",
+        "from": 5.7,
+        "to": 11.9,
+        "voice": "Shares rose 3.5% on Friday, a second straight gain and nearly double the Nasdaq's.",
+        "caption": "Nearly double the Nasdaq."
+      },
+      {
+        "i": 3,
+        "type": "causeChain",
+        "from": 11.9,
+        "to": 18.5,
+        "voice": "They rose because California's DMV confirmed it's reviewing Tesla's bid to test driverless cars.",
+        "caption": "Why it rose: the DMV review."
+      },
+      {
+        "i": 4,
+        "type": "counter",
+        "from": 18.5,
+        "to": 23.133,
+        "voice": "If approved, Tesla would be the seventh company testing there with nobody aboard.",
+        "caption": "It would be number seven."
+      },
+      {
+        "i": 5,
+        "type": "illustration",
+        "from": 23.133,
+        "to": 27.7,
+        "voice": "That would let Tesla take the safety driver out of its California test cars.",
+        "caption": "The safety driver goes."
+      },
+      {
+        "i": 6,
+        "type": "versus",
+        "from": 27.7,
+        "to": 33.1,
+        "voice": "But testing isn't a robotaxi business: charging fares needs two more state approvals.",
+        "caption": "Fares need two more OKs."
+      },
+      {
+        "i": 7,
+        "type": "timeline",
+        "from": 33.1,
+        "to": 37.8,
+        "voice": "Waymo needed 57 months to go from that same permit to paid rides.",
+        "caption": "Waymo's wait: 57 months."
+      },
+      {
+        "i": 8,
+        "type": "calendarCta",
+        "from": 37.8,
+        "to": 43.9,
+        "voice": "Next, Tesla reports quarterly deliveries in early January; the permit decision has no date.",
+        "caption": "Next: the delivery count."
+      },
+      {
+        "i": 9,
+        "type": "endCard",
+        "from": 43.9,
+        "to": 49.9,
+        "voice": "Save this one. All five numbers, free every Saturday.",
+        "caption": ""
+      }
+    ],
+    "narrator": "af_heart",
+    "drawingStyle": "hatch",
+    "account": "@fivebeforemonday",
+    "palette": "broadsheet",
+    "openingLayout": "flip",
+    "firstFrameFix": true,
+    "blocks": {
+      "lead": true,
+      "leadNumbers": [
+        "1.5%",
+        "1.9%",
+        "3.5%",
+        "500"
+      ],
+      "loops": [
+        7
+      ],
+      "loop1": false,
+      "loop2": true,
+      "saveCard": true
+    },
+    "ab": null,
+    "trial": null
+  }
+}
