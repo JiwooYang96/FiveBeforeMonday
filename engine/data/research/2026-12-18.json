@@ -1,0 +1,567 @@
+{
+  "week_end": "2026-12-18",
+  "made_by": "claude-code",
+  "items": [
+    {
+      "tag": "STORY",
+      "date": null,
+      "text": "Nvidia shares jumped 11.75% on Thursday, Dec. 17, closing at $137.77, on the day Commerce Secretary Howard Lutnick testified before the Senate Banking Committee about Nvidia chip sales to China.",
+      "sources": [
+        {
+          "url": "https://finance.yahoo.com/technology/ai/articles/nvidia-shares-jump-nearly-12-113444483.html",
+          "title": "Nvidia shares jump nearly 12% as Lutnick says CEO Jensen Huang shouldn't face charges",
+          "published": "Dec 18, 2026",
+          "quote": "Nvidia shares jumped 11.75% on Thursday"
+        },
+        {
+          "url": "https://finance.yahoo.com/technology/ai/articles/nvidia-shares-jump-nearly-12-113444483.html",
+          "title": "Nvidia shares jump nearly 12% as Lutnick says CEO Jensen Huang shouldn't face charges",
+          "published": "Dec 18, 2026",
+          "quote": "Nvidia shares closed at $137.77 on Thursday"
+        },
+        {
+          "url": "https://aroundprague.cz/en/news/us/why-is-nvidia-stock-up-today-shares-jump-10-11-to-135-75-as-china-chip-hopes",
+          "title": "Why Is Nvidia Stock Up Today? Shares Jump 10.11% to $135.75 as China Chip Hopes and Cheap Valuation Fuel Rebound",
+          "published": "Dec 17, 2026",
+          "quote": "At the close on December 17, Nvidia shares were up 11.75% at $137.77"
+        }
+      ]
+    },
+    {
+      "tag": "CAUSE",
+      "date": null,
+      "text": "At the hearing, Lutnick said it was unlikely that Nvidia's chips flowed directly to China from the company.",
+      "sources": [
+        {
+          "url": "https://www.techtimes.com/articles/332740/20261218/nvidia-stock-jumps-12-lutnick-hearing-day-blanche-knows-no-imminent-alice-huang-charges.htm",
+          "title": "Nvidia Stock Jumps 12% on Lutnick Hearing Day; Blanche Knows of No Imminent Alice Huang Charges",
+          "published": "Dec 18, 2026",
+          "quote": "Lutnick said it was unlikely that Nvidia's chips flowed directly to China from the company."
+        }
+      ]
+    },
+    {
+      "tag": "NUMBER",
+      "date": null,
+      "text": "The Nasdaq 100 rose 4.4% on Thursday, adding more than $1.5 trillion in market value, and the S&P 500 rose 3.2%.",
+      "sources": [
+        {
+          "url": "https://www.techtimes.com/articles/332740/20261218/nvidia-stock-jumps-12-lutnick-hearing-day-blanche-knows-no-imminent-alice-huang-charges.htm",
+          "title": "Nvidia Stock Jumps 12% on Lutnick Hearing Day; Blanche Knows of No Imminent Alice Huang Charges",
+          "published": "Dec 18, 2026",
+          "quote": "The Nasdaq 100 rose 4.4%, adding more than $1.5 trillion in market value, and the S&P 500 rose 3.2%."
+        }
+      ]
+    },
+    {
+      "tag": "CAUSE",
+      "date": null,
+      "text": "Nvidia was also lifted by reports that Anthropic is in talks with Wall Street lenders to raise $17 billion to buy Nvidia chips.",
+      "sources": [
+        {
+          "url": "https://www.fool.com/coverage/stock-market-today/2026/12/17/stock-market-today-dec-17-nvidia-jumps-on-renewed-ai-chip-demand-ahead-of-micron-earnings/",
+          "title": "Stock Market Today, Dec. 17: Nvidia Jumps on Renewed AI-Chip Demand Ahead of Micron Earnings",
+          "published": "Dec 17, 2026",
+          "quote": "reports that Anthropic is in talks with Wall Street lenders to raise $17 billion to purchase Nvidia chips."
+        },
+        {
+          "url": "https://www.tipranks.com/news/why-nvidia-stock-is-surging-today-december-17-2026",
+          "title": "Why Nvidia Stock Is Surging Today",
+          "published": "Dec 17, 2026",
+          "quote": "to raise roughly $17 billion in debt to purchase Nvidia chips."
+        }
+      ]
+    },
+    {
+      "tag": "CONTEXT",
+      "date": null,
+      "text": "According to TipRanks, the Anthropic deal would be the first under Nvidia's $500 billion AI infrastructure financing initiative announced earlier this year.",
+      "sources": [
+        {
+          "url": "https://www.tipranks.com/news/why-nvidia-stock-is-surging-today-december-17-2026",
+          "title": "Why Nvidia Stock Is Surging Today",
+          "published": "Dec 17, 2026",
+          "quote": "The deal would be the first under Nvidia’s $500 billion AI infrastructure financing initiative announced earlier this year."
+        }
+      ]
+    },
+    {
+      "tag": "CAUSE",
+      "date": null,
+      "text": "Hopes of looser US chip export restrictions to China also lifted sentiment, after reports that President Trump may be willing to cooperate with China on wider access to AI chips.",
+      "sources": [
+        {
+          "url": "https://www.tipranks.com/news/why-nvidia-stock-is-surging-today-december-17-2026",
+          "title": "Why Nvidia Stock Is Surging Today",
+          "published": "Dec 17, 2026",
+          "quote": "while hopes of looser U.S. chip export restrictions to China have also lifted investor sentiment."
+        },
+        {
+          "url": "https://aroundprague.cz/en/news/us/why-is-nvidia-stock-up-today-shares-jump-10-11-to-135-75-as-china-chip-hopes",
+          "title": "Why Is Nvidia Stock Up Today? Shares Jump 10.11% to $135.75 as China Chip Hopes and Cheap Valuation Fuel Rebound",
+          "published": "Dec 17, 2026",
+          "quote": "President Trump may be willing to cooperate with China on wider access to AI chips."
+        }
+      ]
+    },
+    {
+      "tag": "NUMBER",
+      "date": null,
+      "text": "Nvidia trading volume on Thursday reached 377.7 million shares, about 74% above its three-month average of 217.4 million shares.",
+      "sources": [
+        {
+          "url": "https://www.fool.com/coverage/stock-market-today/2026/12/17/stock-market-today-dec-17-nvidia-jumps-on-renewed-ai-chip-demand-ahead-of-micron-earnings/",
+          "title": "Stock Market Today, Dec. 17: Nvidia Jumps on Renewed AI-Chip Demand Ahead of Micron Earnings",
+          "published": "Dec 17, 2026",
+          "quote": "Trading volume reached 377.7 million shares, coming in about 74% above its three-month average of 217.4 million shares."
+        }
+      ]
+    },
+    {
+      "tag": "CONTEXT",
+      "date": null,
+      "text": "Other chip stocks rallied with Nvidia on Thursday: AMD rose 11.6% and Broadcom 7.9%.",
+      "sources": [
+        {
+          "url": "https://finance.yahoo.com/technology/ai/articles/nvidia-shares-jump-nearly-12-113444483.html",
+          "title": "Nvidia shares jump nearly 12% as Lutnick says CEO Jensen Huang shouldn't face charges",
+          "published": "Dec 18, 2026",
+          "quote": "whose shares rose 11.6% and 7.9% respectively on Thursday."
+        }
+      ]
+    },
+    {
+      "tag": "CONTEXT",
+      "date": null,
+      "text": "Two days earlier, on Tuesday, Dec. 15, Nvidia fell 3.56% to close at $119.22, its lowest close since May 2025.",
+      "sources": [
+        {
+          "url": "https://www.nacionale.com/en/articles/why-is-the-stock-market-down-today-december-15-dow-ppi-nvidia-new-low",
+          "title": "Why is the stock market down today? Hot wholesale inflation and Nvidia's new 2026 low drag the Dow",
+          "published": "Dec 15, 2026",
+          "quote": "Nvidia fell 3.56% to close at $119.22, its lowest close since May 2025,"
+        }
+      ]
+    },
+    {
+      "tag": "NUMBER",
+      "date": null,
+      "text": "As of Dec. 15, Nvidia had lost about $2.9 trillion in market value since its early-October peak, a fall of roughly 50%.",
+      "sources": [
+        {
+          "url": "https://www.nacionale.com/en/articles/why-is-the-stock-market-down-today-december-15-dow-ppi-nvidia-new-low",
+          "title": "Why is the stock market down today? Hot wholesale inflation and Nvidia's new 2026 low drag the Dow",
+          "published": "Dec 15, 2026",
+          "quote": "The chipmaker has lost about $2.9 trillion in market value since its early-October peak, a fall of roughly 50%."
+        }
+      ]
+    },
+    {
+      "tag": "CONTEXT",
+      "date": null,
+      "text": "Even after Thursday's jump, Nvidia remains more than 40% below its Oct. 6 all-time high.",
+      "sources": [
+        {
+          "url": "https://www.techtimes.com/articles/332740/20261218/nvidia-stock-jumps-12-lutnick-hearing-day-blanche-knows-no-imminent-alice-huang-charges.htm",
+          "title": "Nvidia Stock Jumps 12% on Lutnick Hearing Day; Blanche Knows of No Imminent Alice Huang Charges",
+          "published": "Dec 18, 2026",
+          "quote": "Nvidia remains more than 40% below its Oct. 6 all-time high."
+        }
+      ]
+    },
+    {
+      "tag": "CAUSE",
+      "date": null,
+      "text": "Tuesday's sell-off came as November producer prices were up 5.7% over 12 months, and CME FedWatch put the odds of a rate hike of at least 25 basis points at the January Fed meeting at 82.7%.",
+      "sources": [
+        {
+          "url": "https://www.nacionale.com/en/articles/why-is-the-stock-market-down-today-december-15-dow-ppi-nvidia-new-low",
+          "title": "Why is the stock market down today? Hot wholesale inflation and Nvidia's new 2026 low drag the Dow",
+          "published": "Dec 15, 2026",
+          "quote": "The overall index was up 5.7% over 12 months."
+        },
+        {
+          "url": "https://www.nacionale.com/en/articles/why-is-the-stock-market-down-today-december-15-dow-ppi-nvidia-new-low",
+          "title": "Why is the stock market down today? Hot wholesale inflation and Nvidia's new 2026 low drag the Dow",
+          "published": "Dec 15, 2026",
+          "quote": "CME FedWatch put the odds of a hike of at least 25 basis points at the January meeting at 82.7%,"
+        }
+      ]
+    },
+    {
+      "tag": "NUMBER",
+      "date": null,
+      "text": "On Dec. 15 the Dow fell 786.04 points, or 1.62%, to 47,713.51, and the S&P 500 dropped 1.3% to 6,893.46.",
+      "sources": [
+        {
+          "url": "https://www.nacionale.com/en/articles/why-is-the-stock-market-down-today-december-15-dow-ppi-nvidia-new-low",
+          "title": "Why is the stock market down today? Hot wholesale inflation and Nvidia's new 2026 low drag the Dow",
+          "published": "Dec 15, 2026",
+          "quote": "The Dow Jones Industrial Average fell 786.04 points, or 1.62%, to close at 47,713.51 on Tuesday, December 15,"
+        },
+        {
+          "url": "https://www.nacionale.com/en/articles/why-is-the-stock-market-down-today-december-15-dow-ppi-nvidia-new-low",
+          "title": "Why is the stock market down today? Hot wholesale inflation and Nvidia's new 2026 low drag the Dow",
+          "published": "Dec 15, 2026",
+          "quote": "The S&P 500 dropped 1.3% to 6,893.46"
+        }
+      ]
+    },
+    {
+      "tag": "BEAR",
+      "date": null,
+      "text": "Nvidia's Dec. 9 quarterly filing listed probes by the SEC and the Justice and Commerce departments.",
+      "sources": [
+        {
+          "url": "https://www.gurufocus.com/news/9257240/nvda-nvidia-stock-hits-fresh-52week-low-as-ai-fears-deepen",
+          "title": "NVDA: Nvidia Stock Hits Fresh 52-Week Low as AI Fears Deepen",
+          "published": "Dec 15, 2026",
+          "quote": "It also listed probes by the SEC and the Justice and Commerce departments."
+        }
+      ]
+    },
+    {
+      "tag": "CONTEXT",
+      "date": null,
+      "text": "Lutnick faced more than three hours of questions from the Senate Banking Committee; Yahoo Finance reported that about 127,000 of Nvidia's H200 chips were sold to Chinese companies.",
+      "sources": [
+        {
+          "url": "https://finance.yahoo.com/technology/ai/articles/nvidia-shares-jump-nearly-12-113444483.html",
+          "title": "Nvidia shares jump nearly 12% as Lutnick says CEO Jensen Huang shouldn't face charges",
+          "published": "Dec 18, 2026",
+          "quote": "faced more than three hours of questions from the Senate Banking Committee"
+        },
+        {
+          "url": "https://finance.yahoo.com/technology/ai/articles/nvidia-shares-jump-nearly-12-113444483.html",
+          "title": "Nvidia shares jump nearly 12% as Lutnick says CEO Jensen Huang shouldn't face charges",
+          "published": "Dec 18, 2026",
+          "quote": "about 127,000 of Nvidia's H200 chips were sold to Chinese companies"
+        }
+      ]
+    },
+    {
+      "tag": "BEAR",
+      "date": null,
+      "text": "Lutnick told senators he expects Alice Huang, who left Megaspeed in August 2025 and has no relation to Jensen Huang, and Kang Wei to be indicted very soon, but Attorney General Todd Blanche said he knew of no imminent charges: Lutnick \"could very well be completely right, but that's not information I have.\"",
+      "sources": [
+        {
+          "url": "https://www.techtimes.com/articles/332740/20261218/nvidia-stock-jumps-12-lutnick-hearing-day-blanche-knows-no-imminent-alice-huang-charges.htm",
+          "title": "Nvidia Stock Jumps 12% on Lutnick Hearing Day; Blanche Knows of No Imminent Alice Huang Charges",
+          "published": "Dec 18, 2026",
+          "quote": "could very well be completely right, but that's not information I have."
+        },
+        {
+          "url": "https://www.techtimes.com/articles/332740/20261218/nvidia-stock-jumps-12-lutnick-hearing-day-blanche-knows-no-imminent-alice-huang-charges.htm",
+          "title": "Nvidia Stock Jumps 12% on Lutnick Hearing Day; Blanche Knows of No Imminent Alice Huang Charges",
+          "published": "Dec 18, 2026",
+          "quote": "no relation to Jensen Huang"
+        }
+      ]
+    },
+    {
+      "tag": "BULL",
+      "date": null,
+      "text": "Around Prague noted Nvidia's forward price-to-earnings ratio is 7.3, compared with 31.5 in October 2025.",
+      "sources": [
+        {
+          "url": "https://aroundprague.cz/en/news/us/why-is-nvidia-stock-up-today-shares-jump-10-11-to-135-75-as-china-chip-hopes",
+          "title": "Why Is Nvidia Stock Up Today? Shares Jump 10.11% to $135.75 as China Chip Hopes and Cheap Valuation Fuel Rebound",
+          "published": "Dec 17, 2026",
+          "quote": "Nvidia's forward price-to-earnings ratio is 7.3, compared with 31.5 in October of 2025."
+        }
+      ]
+    },
+    {
+      "tag": "BULL",
+      "date": null,
+      "text": "Per TipRanks data, Nvidia has a Strong Buy consensus with an average price target of $220.05, based on 35 Buys, nine Holds and one Sell over the past three months.",
+      "sources": [
+        {
+          "url": "https://www.tipranks.com/news/why-nvidia-stock-is-surging-today-december-17-2026",
+          "title": "Why Nvidia Stock Is Surging Today",
+          "published": "Dec 17, 2026",
+          "quote": "Nvidia has a Strong Buy consensus rating with an average price target of $220.05."
+        },
+        {
+          "url": "https://www.tipranks.com/news/why-nvidia-stock-is-surging-today-december-17-2026",
+          "title": "Why Nvidia Stock Is Surging Today",
+          "published": "Dec 17, 2026",
+          "quote": "This is based on 35 Buys, nine Holds, and one Sell assigned in the past three months."
+        }
+      ]
+    },
+    {
+      "tag": "NUMBER",
+      "date": null,
+      "text": "Nvidia added to the gain on Friday, rising 2.5% to $141.22.",
+      "sources": [
+        {
+          "url": "https://thecompanychronicle.com/story/stocks-close-nasdaq-up-1-9-percent-sp500-3-3-percent-week-micron-falls-6-2-percent-december-18-2026",
+          "title": "Stocks close higher a third day: Nasdaq up 1.9%, S&P 500 gains 3.3% on the week",
+          "published": "Dec 18, 2026",
+          "quote": "Nvidia gained 2.5% to $141.22."
+        }
+      ]
+    },
+    {
+      "tag": "NUMBER",
+      "date": null,
+      "text": "The S&P 500 finished Friday at 7,301.33, up 5.9% in three sessions, and the Nasdaq Composite rose 1.92% to 24,888.18.",
+      "sources": [
+        {
+          "url": "https://thecompanychronicle.com/story/stocks-close-nasdaq-up-1-9-percent-sp500-3-3-percent-week-micron-falls-6-2-percent-december-18-2026",
+          "title": "Stocks close higher a third day: Nasdaq up 1.9%, S&P 500 gains 3.3% on the week",
+          "published": "Dec 18, 2026",
+          "quote": "The S&P 500 finished Friday at 7,301.33, up 5.9% in three sessions"
+        },
+        {
+          "url": "https://thecompanychronicle.com/story/stocks-close-nasdaq-up-1-9-percent-sp500-3-3-percent-week-micron-falls-6-2-percent-december-18-2026",
+          "title": "Stocks close higher a third day: Nasdaq up 1.9%, S&P 500 gains 3.3% on the week",
+          "published": "Dec 18, 2026",
+          "quote": "The Nasdaq Composite rose 1.92% to 24,888.18."
+        }
+      ]
+    },
+    {
+      "tag": "CAUSE",
+      "date": null,
+      "text": "After Thursday's close, Micron reported fiscal first-quarter adjusted EPS of $39.93 on revenue of $63.61 billion, up more than 360% year over year, beating estimates of $38.44 and $62.16 billion.",
+      "sources": [
+        {
+          "url": "https://finance.yahoo.com/markets/stocks/article/micron-stock-falls-despite-handily-topping-estimates-amid-high-expectations-212103405.html",
+          "title": "Micron stock falls despite handily topping estimates amid high expectations",
+          "published": "Dec 17, 2026",
+          "quote": "Micron said it earned an adjusted $39.93 per share in its fiscal first quarter."
+        },
+        {
+          "url": "https://finance.yahoo.com/markets/stocks/article/micron-stock-falls-despite-handily-topping-estimates-amid-high-expectations-212103405.html",
+          "title": "Micron stock falls despite handily topping estimates amid high expectations",
+          "published": "Dec 17, 2026",
+          "quote": "Those profits came on revenue of $63.61 billion, soaring more than 360% year over year."
+        },
+        {
+          "url": "https://finance.yahoo.com/markets/stocks/article/micron-stock-falls-despite-handily-topping-estimates-amid-high-expectations-212103405.html",
+          "title": "Micron stock falls despite handily topping estimates amid high expectations",
+          "published": "Dec 17, 2026",
+          "quote": "Analysts had expected adjusted earnings per share of $38.44 on revenue of $62.16 billion."
+        }
+      ]
+    },
+    {
+      "tag": "NUMBER",
+      "date": null,
+      "text": "Micron guided second-quarter revenue to $66.5 billion to $69.5 billion and adjusted EPS to $42.50 to $44.50.",
+      "sources": [
+        {
+          "url": "https://finance.yahoo.com/markets/stocks/article/micron-stock-falls-despite-handily-topping-estimates-amid-high-expectations-212103405.html",
+          "title": "Micron stock falls despite handily topping estimates amid high expectations",
+          "published": "Dec 17, 2026",
+          "quote": "Micron said it expects revenue to come in between $66.5 billion and $69.5 billion"
+        },
+        {
+          "url": "https://finance.yahoo.com/markets/stocks/article/micron-stock-falls-despite-handily-topping-estimates-amid-high-expectations-212103405.html",
+          "title": "Micron stock falls despite handily topping estimates amid high expectations",
+          "published": "Dec 17, 2026",
+          "quote": "Adjusted earnings per share are forecast to be $42.50 to $44.50"
+        }
+      ]
+    },
+    {
+      "tag": "NUMBER",
+      "date": null,
+      "text": "Micron closed Friday at $806.37, down 6.2% from Thursday's $859.81.",
+      "sources": [
+        {
+          "url": "https://thecompanychronicle.com/story/stocks-close-nasdaq-up-1-9-percent-sp500-3-3-percent-week-micron-falls-6-2-percent-december-18-2026",
+          "title": "Stocks close higher a third day: Nasdaq up 1.9%, S&P 500 gains 3.3% on the week",
+          "published": "Dec 18, 2026",
+          "quote": "Micron closed at $806.37, down 6.2% from Thursday's $859.81."
+        },
+        {
+          "url": "https://unusualwhales.com/news/stock-market-close-third-day-rally-carnival-micron-nike-2026-12-18",
+          "title": "Stocks extend rally to a third day as SPY gains 1.1%; Micron and Nike slide",
+          "published": "Dec 18, 2026",
+          "quote": "Micron Technology dropped 6.2% to $806.37"
+        }
+      ]
+    },
+    {
+      "tag": "BEAR",
+      "date": null,
+      "text": "Bernstein said Micron's results showed \"softness from export controls and consumer segment.\"",
+      "sources": [
+        {
+          "url": "https://finance.yahoo.com/markets/stocks/article/micron-stock-slumps-as-wall-street-says-some-guidance-was-underwhelming-171536827.html",
+          "title": "Micron stock slumps as Wall Street says some guidance was 'underwhelming'",
+          "published": "Dec 18, 2026",
+          "quote": "softness from export controls and consumer segment"
+        }
+      ]
+    },
+    {
+      "tag": "CONTEXT",
+      "date": null,
+      "text": "Microsoft was up 2.0% Friday afternoon as it steps up its defenses against AI-assisted hacking.",
+      "sources": [
+        {
+          "url": "https://unusualwhales.com/news/stock-market-close-third-day-rally-carnival-micron-nike-2026-12-18",
+          "title": "Stocks extend rally to a third day as SPY gains 1.1%; Micron and Nike slide",
+          "published": "Dec 18, 2026",
+          "quote": "Microsoft was up 2.0% in the afternoon as it steps up its defenses against AI-assisted hacking."
+        }
+      ]
+    },
+    {
+      "tag": "CONTEXT",
+      "date": null,
+      "text": "Broadcom closed Friday at $391.05, up 0.51%, after Elon Musk disputed reports of a potential chip partnership with SpaceX.",
+      "sources": [
+        {
+          "url": "https://finance.yahoo.com/markets/stocks/articles/stock-market-today-dec-18-222329808.html",
+          "title": "Stock Market Today, Dec. 18: Broadcom Stock Shrugs Off Elon Musk's SpaceX Denial and Micron's Earnings Sell-Off",
+          "published": "Dec 18, 2026",
+          "quote": "closing at $391.05, up 0.51%"
+        },
+        {
+          "url": "https://finance.yahoo.com/markets/stocks/articles/stock-market-today-dec-18-222329808.html",
+          "title": "Stock Market Today, Dec. 18: Broadcom Stock Shrugs Off Elon Musk's SpaceX Denial and Micron's Earnings Sell-Off",
+          "published": "Dec 18, 2026",
+          "quote": "Elon Musk disputed reports of a potential chip partnership with Space Exploration Technologies."
+        }
+      ]
+    },
+    {
+      "tag": "CONTEXT",
+      "date": null,
+      "text": "EU member states voted on Tuesday, Dec. 15, to back Tesla's assisted driving system with none voting against; Tesla closed about 1% higher, near $366, after rising as much as 4.5%, and the European Commission plans a formal decision in January.",
+      "sources": [
+        {
+          "url": "https://investinglive.com/stocks/tesla-wins-eu-vote-on-assisted-driving-after-three-concessions-final-nod-due-in-january/",
+          "title": "Tesla wins EU vote on assisted driving after three concessions, final nod due in January",
+          "published": "Dec 15, 2026",
+          "quote": "EU member states voted on Tuesday to back Tesla's assisted driving system, with none voting against"
+        },
+        {
+          "url": "https://investinglive.com/stocks/tesla-wins-eu-vote-on-assisted-driving-after-three-concessions-final-nod-due-in-january/",
+          "title": "Tesla wins EU vote on assisted driving after three concessions, final nod due in January",
+          "published": "Dec 15, 2026",
+          "quote": "Tesla shares closed about 1% higher, near $366, after rising as much as 4.5%."
+        },
+        {
+          "url": "https://investinglive.com/stocks/tesla-wins-eu-vote-on-assisted-driving-after-three-concessions-final-nod-due-in-january/",
+          "title": "Tesla wins EU vote on assisted driving after three concessions, final nod due in January",
+          "published": "Dec 15, 2026",
+          "quote": "The European Commission plans to adopt a formal decision in January."
+        }
+      ]
+    },
+    {
+      "tag": "CONTEXT",
+      "date": null,
+      "text": "Oracle rose nearly 10% on Dec. 15 after its fiscal second-quarter earnings and revenue beat Wall Street expectations.",
+      "sources": [
+        {
+          "url": "https://www.nacionale.com/en/articles/why-is-the-stock-market-down-today-december-15-dow-ppi-nvidia-new-low",
+          "title": "Why is the stock market down today? Hot wholesale inflation and Nvidia's new 2026 low drag the Dow",
+          "published": "Dec 15, 2026",
+          "quote": "Oracle rose nearly 10% after its fiscal second-quarter earnings and revenue beat Wall Street expectations,"
+        }
+      ]
+    },
+    {
+      "tag": "EVENT",
+      "date": "2026-12-22",
+      "text": "Conference Board consumer confidence for December is released Tuesday at 10:00 ET.",
+      "sources": [
+        {
+          "url": "https://features.financialjuice.com/2026/12/18/week-ahead-economic-indicators-21st-25th-december-us/",
+          "title": "Week Ahead: Economic Indicators 21st - 25th December (US)",
+          "published": "Dec 18, 2026",
+          "quote": "US CB Consumer Confidence for December"
+        }
+      ]
+    },
+    {
+      "tag": "EVENT",
+      "date": "2026-12-23",
+      "text": "November PCE price index and consumer spending, the Fed's preferred inflation gauge, are released Wednesday at 08:30 ET.",
+      "sources": [
+        {
+          "url": "https://features.financialjuice.com/2026/12/18/week-ahead-economic-indicators-21st-25th-december-us/",
+          "title": "Week Ahead: Economic Indicators 21st - 25th December (US)",
+          "published": "Dec 18, 2026",
+          "quote": "US PCE Price Index & Consumer Spending for November"
+        }
+      ]
+    },
+    {
+      "tag": "EVENT",
+      "date": "2026-12-23",
+      "text": "The final reading of third-quarter US GDP is released Wednesday at 08:30 ET.",
+      "sources": [
+        {
+          "url": "https://features.financialjuice.com/2026/12/18/week-ahead-economic-indicators-21st-25th-december-us/",
+          "title": "Week Ahead: Economic Indicators 21st - 25th December (US)",
+          "published": "Dec 18, 2026",
+          "quote": "US GDP QoQ Q3 Final"
+        }
+      ]
+    },
+    {
+      "tag": "EVENT",
+      "date": "2026-12-24",
+      "text": "US stock markets close early on Christmas Eve.",
+      "sources": [
+        {
+          "url": "https://features.financialjuice.com/2026/12/18/week-ahead-economic-indicators-21st-25th-december-us/",
+          "title": "Week Ahead: Economic Indicators 21st - 25th December (US)",
+          "published": "Dec 18, 2026",
+          "quote": "Early Market Close: Christmas Eve"
+        }
+      ]
+    },
+    {
+      "tag": "EVENT",
+      "date": "2026-12-25",
+      "text": "US stock markets are closed for Christmas Day.",
+      "sources": [
+        {
+          "url": "https://features.financialjuice.com/2026/12/18/week-ahead-economic-indicators-21st-25th-december-us/",
+          "title": "Week Ahead: Economic Indicators 21st - 25th December (US)",
+          "published": "Dec 18, 2026",
+          "quote": "Market Holiday: Christmas Day"
+        }
+      ]
+    }
+  ],
+  "reels": [
+    {
+      "topic": "Nvidia's Lutnick-hearing rally",
+      "hook": "Nvidia jumped 11.75% while Lutnick testified on China chips.",
+      "figure": "11.75%",
+      "why": "Lutnick said it was unlikely Nvidia's chips went directly to China, easing a probe overhang on the biggest AI stock.",
+      "item": 0
+    },
+    {
+      "topic": "$1.5 trillion in one day",
+      "hook": "The Nasdaq 100 added $1.5 trillion in one session.",
+      "figure": "$1.5 trillion",
+      "why": "Nvidia's jump pulled the whole Nasdaq 100 up 4.4% in a single day.",
+      "item": 2
+    },
+    {
+      "topic": "Anthropic's $17B chip loan",
+      "hook": "Anthropic wants $17 billion of loans to buy Nvidia chips.",
+      "figure": "$17 billion",
+      "why": "It would be the first deal under Nvidia's $500 billion AI financing initiative.",
+      "item": 3
+    },
+    {
+      "topic": "Micron beat and fell",
+      "hook": "Micron's revenue soared 360%. The stock fell 6.2%.",
+      "figure": "$63.61 billion",
+      "why": "Guidance that barely topped estimates was enough to sink a stock priced for perfection.",
+      "item": 20
+    }
+  ]
+}
