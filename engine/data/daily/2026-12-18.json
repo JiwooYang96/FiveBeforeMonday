@@ -1,0 +1,27 @@
+{
+  "date": "2026-12-18",
+  "lead": "Tesla rose 3.53% to $389.31, its second straight gain (about 7% over two days), after California's DMV confirmed it is reviewing Tesla's application for a permit to test cars with nobody behind the wheel.",
+  "ticker": "TSLA",
+  "move": "+3.53%",
+  "why": [
+    "California's DMV confirmed it is reviewing Tesla's driverless testing permit application, filed in November; it is the only such application under review and the DMV gave no timeline (Sacramento Bee via Yahoo News, EVXL).",
+    "Approval would make Tesla the seventh company allowed to test in California with nobody aboard, and would let it remove the safety driver from its test cars (Sacramento Bee, EVXL).",
+    "Seaport raised its price target to $483 from $475 and kept a Buy rating (Investing.com, MarketBeat); the broader market also rose, S&P 500 +1.46%, Nasdaq +1.92% (Motley Fool).",
+    "The other side: a testing permit doesn't allow fares; paid robotaxi rides need a DMV deployment permit plus a separate CPUC driverless approval, and Waymo took 57 months from its first driverless testing permit (Oct 2018) to paid San Francisco rides (Aug 2023) (EVXL).",
+    "Next: Q4 deliveries report expected in the first days of January 2027 (no date set; CM Elite); no DMV decision date.",
+    "Closing price is from JKN and Investing.com's +3.53% move; the two-day ~7% is our math from Kalkine's Thursday close ($376.03, +3.43%).",
+    "Other movers: Apple +2.75% to $337.76, still digesting its $8.5B Micron memory deal (Motley Fool); Palantir +4.7% and CrowdStrike +6.2% with no confirmed cause (Investing.com); chip stocks cooled after Thursday's rally and Micron fell after earnings (Around Prague)."
+  ],
+  "sources": [
+    {"url": "https://www.yahoo.com/news/us/articles/tesla-one-step-closer-driverless-231437009.html", "title": "Tesla one step closer to driverless vehicles in California, applies for testing permit", "published": "Dec 17, 2026"},
+    {"url": "https://evxl.co/2026/12/17/tesla-california-driverless-testing-permit-dmv-waymo-timeline/", "title": "Tesla Seeks California Driverless Permit, but Fares Need Two More", "published": "Dec 17, 2026"},
+    {"url": "https://kalkine.com/news/consumer/why-did-tesla-nasdaqtsla-add-343-to-usd-37603-on-a-driverless-permit-that-is-only-an-application", "title": "Why Did Tesla Add 3.43% to USD 376.03 on a Driverless Permit That Is Only an Application?", "published": "Dec 18, 2026"},
+    {"url": "https://www.investing.com/news/stock-market-news/why-is-tesla-stock-rallying-today-93CH-5095247", "title": "Why is Tesla stock rallying today?", "published": "Dec 18, 2026"},
+    {"url": "https://www.investing.com/news/stock-market-news/tesla-and-crowdstrike-among-market-cap-stock-movers-on-friday-93CH-5095483", "title": "Tesla and Crowdstrike among market cap stock movers on Friday", "published": "Dec 18, 2026"},
+    {"url": "https://www.marketbeat.com/instant-alerts/price-tesla-nasdaq-tsla-shares-up-46-following-analyst-upgrade-2026-12-18/", "title": "Tesla Shares Up 4.6% Following Analyst Upgrade", "published": "Dec 18, 2026"},
+    {"url": "https://news.jkn.co.kr/editions/english/post/1177213", "title": "Tesla Shares Rise 3.53% Amid Broad Market Activity in New York", "published": "Dec 18, 2026"},
+    {"url": "https://www.fool.com/coverage/stock-market-today/2026/12/18/stock-market-today-dec-18-apple-rises-on-micron-memory-chip-supply-agreement/", "title": "Stock Market Today, Dec. 18: Apple Rises on Micron Memory Chip Supply Agreement", "published": "Dec 18, 2026"},
+    {"url": "https://www.cmelitegroup.com/knowledge-hub/tesla-deliveries/", "title": "Tesla Deliveries Report: Release Dates, Quarterly Numbers and What Q4 2026 Needs", "published": "Dec 15, 2026"}
+  ],
+  "reel": "plans/daily/2026-12-18.json"
+}
