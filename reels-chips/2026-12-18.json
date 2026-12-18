@@ -1,0 +1,133 @@
+{
+  "video": "reels-chips/2026-12-18.mp4",
+  "caption": "Micron stock fell 6.2% Friday to $806.37, the day after a record quarter: revenue rose 366% from a year earlier to $63.6 billion, above estimates.\nThe catch was the outlook. Micron guided next quarter's sales to about $68 billion, roughly 7% growth after 17% last quarter, with its 87% gross margin held flat. Bloomberg Intelligence questioned whether margins that high can last (past memory peaks were in the low 60s) and flagged new capacity from rivals in China and Korea. Shares were down more than 11% at the low, and had climbed 15.7% in the two days before the report. Next: HBM prices reset January 1.\n\nGet this week's five, free every Saturday → link in bio.\n\n#micron #mu #semiconductors #memorychips #hbm\n\nSources: The Motley Fool (Dec 18), Benzinga (Dec 18), TradingKey (Dec 18), Reuters via Investing.com (Dec 18). Not investment advice.",
+  "posted": null,
+  "meta": {
+    "plan": "plans/chips/2026-12-18.json",
+    "id": "chips-2026-12-18",
+    "kind": "daily",
+    "title": "Micron −6.2%: the record-quarter drop",
+    "structure": "versus (record results vs the falling stock: growth slowing, margin flat, rivals' capacity, the run it kept, January 1)",
+    "hookFamily": "belief break (record quarter, the stock still fell)",
+    "hookFamilyMain": "belief",
+    "music": "tense",
+    "opening": "open.illustration",
+    "hookVoice": "Micron lost 6% after a record quarter.",
+    "hookCaption": "Record quarter. Stock −6.2%.",
+    "hookScore": 59.6,
+    "scriptScore": 100,
+    "scenes": [
+      "open.illustration",
+      "versus",
+      "priceSlam",
+      "compareBars",
+      "causeChain",
+      "illustration",
+      "compareBars",
+      "calendarCta",
+      "endCard"
+    ],
+    "illustrations": 2,
+    "portrait": false,
+    "endCard": "save",
+    "seconds": 50.3,
+    "timing": "narrated",
+    "timeline": [
+      {
+        "i": 0,
+        "type": "open.illustration",
+        "from": 0,
+        "to": 3.4,
+        "voice": "Micron lost 6% after a record quarter.",
+        "caption": "Record quarter. Stock −6.2%."
+      },
+      {
+        "i": 1,
+        "type": "versus",
+        "from": 3.4,
+        "to": 6.533,
+        "voice": "Sales quadrupled, but investors still sold.",
+        "caption": "Sales up 366%, stock down."
+      },
+      {
+        "i": 2,
+        "type": "priceSlam",
+        "from": 6.533,
+        "to": 12.5,
+        "voice": "At the worst point Friday, the drop was more than 11%, before shares recovered some.",
+        "caption": "Down 11% at the worst point."
+      },
+      {
+        "i": 3,
+        "type": "compareBars",
+        "from": 12.5,
+        "to": 18.933,
+        "voice": "It fell because Micron expects sales growth to slow to about 7%, from 17%.",
+        "caption": "Why: growth is slowing."
+      },
+      {
+        "i": 4,
+        "type": "causeChain",
+        "from": 18.933,
+        "to": 25.533,
+        "voice": "Its margin stays at 87% of sales, versus low-60s peaks in past memory booms.",
+        "caption": "Margins hit a ceiling?"
+      },
+      {
+        "i": 5,
+        "type": "illustration",
+        "from": 25.533,
+        "to": 32.033,
+        "voice": "Bloomberg Intelligence also warns that Chinese and Korean rivals are adding memory capacity.",
+        "caption": "Rivals are building more."
+      },
+      {
+        "i": 6,
+        "type": "compareBars",
+        "from": 32.033,
+        "to": 37.933,
+        "voice": "Still, shares had jumped 15.7% in two days before the report, and kept part.",
+        "caption": "Still above Wednesday's close."
+      },
+      {
+        "i": 7,
+        "type": "calendarCta",
+        "from": 37.933,
+        "to": 44.3,
+        "voice": "Micron's next test after its record quarter: new AI memory chip prices on January 1.",
+        "caption": "Next: new AI memory prices."
+      },
+      {
+        "i": 8,
+        "type": "endCard",
+        "from": 44.3,
+        "to": 50.3,
+        "voice": "Save this one. All five numbers, free every Saturday.",
+        "caption": ""
+      }
+    ],
+    "narrator": "af_bella",
+    "drawingStyle": "pencil",
+    "account": "@5beforemonday",
+    "palette": "midnight",
+    "openingLayout": "flip",
+    "firstFrameFix": true,
+    "blocks": {
+      "lead": true,
+      "leadNumbers": [
+        "$764.38",
+        "$806.37",
+        "$859.81",
+        "11%"
+      ],
+      "loops": [
+        7
+      ],
+      "loop1": false,
+      "loop2": true,
+      "saveCard": true
+    },
+    "ab": null,
+    "trial": null
+  }
+}
