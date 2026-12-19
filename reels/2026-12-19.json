@@ -1,0 +1,139 @@
+{
+  "video": "reels/2026-12-19.mp4",
+  "caption": "Anthropic closed above a $2 trillion market value for the first time on Friday, Yahoo Finance and CNBC report: up 12.8% on the day to $155.07 and 27% on the week (Benzinga), passing Meta, Broadcom and TSMC.\nThe why: it joins the Nasdaq-100 before Monday's open, so funds that track the index had to buy by Friday's close; a reported $17 billion debt raise for Nvidia chips also eased worries about AI spending (Benzinga). Four weeks ago it traded below its $83 IPO price. The catch: quarter-on-quarter sales growth slowed to about 47% from over 100% (Motley Fool), and JPMorgan flags lock-up expiries ahead.\n\nThis week's five just landed, free -> link in bio.\n\n#anthropic #nasdaq100 #ai #stockmarket #techstocks\n\nSources: Yahoo Finance (Dec 18 close), Benzinga week on Wall Street (Dec 18), The Next Web (Nov 24), Motley Fool via Yahoo Finance (Dec 2026). Not investment advice.",
+  "posted": null,
+  "meta": {
+    "plan": "plans/daily/2026-12-19.json",
+    "id": "2026-12-19",
+    "kind": "daily",
+    "title": "Anthropic's $2 trillion week",
+    "structure": "special edition: what-happens-next (the week, why funds bought, the November slump, the catch, Monday's entry)",
+    "hookFamily": "number + viewer stake (true and specific: nasdaq-100 funds own it monday)",
+    "hookFamilyMain": "number",
+    "music": "lift",
+    "opening": "open.illustration",
+    "hookVoice": "Anthropic broke $2 trillion.",
+    "hookCaption": "$2T for the first time.",
+    "hookScore": 60.8,
+    "scriptScore": 100,
+    "scenes": [
+      "open.illustration",
+      "illustration",
+      "counter",
+      "causeChain",
+      "counter",
+      "illustration",
+      "timeline",
+      "compareBars",
+      "calendarCta",
+      "endCard"
+    ],
+    "illustrations": 3,
+    "portrait": false,
+    "endCard": "save",
+    "seconds": 53.2,
+    "timing": "narrated",
+    "timeline": [
+      {
+        "i": 0,
+        "type": "open.illustration",
+        "from": 0,
+        "to": 2.5,
+        "voice": "Anthropic broke $2 trillion.",
+        "caption": "$2T for the first time."
+      },
+      {
+        "i": 1,
+        "type": "illustration",
+        "from": 2.5,
+        "to": 5.4,
+        "voice": "Your Nasdaq-100 fund owns it Monday.",
+        "caption": "Nasdaq-100 funds own it Monday."
+      },
+      {
+        "i": 2,
+        "type": "counter",
+        "from": 5.4,
+        "to": 11.533,
+        "voice": "Shares rose 27% this week, passing Meta to become the seventh-largest listed company.",
+        "caption": "Up 27% in one week."
+      },
+      {
+        "i": 3,
+        "type": "causeChain",
+        "from": 11.533,
+        "to": 17.033,
+        "voice": "Why: it's joining the Nasdaq-100, so funds tracking that index had to buy first.",
+        "caption": "The why: index buying."
+      },
+      {
+        "i": 4,
+        "type": "counter",
+        "from": 17.033,
+        "to": 23.633,
+        "voice": "Reported talks to borrow $17 billion for Nvidia chips also eased fears over AI spending.",
+        "caption": "$17B for AI chips."
+      },
+      {
+        "i": 5,
+        "type": "illustration",
+        "from": 23.633,
+        "to": 28.667,
+        "voice": "Just four weeks ago, shares had sunk below the $83 IPO price.",
+        "caption": "A month ago: below $83."
+      },
+      {
+        "i": 6,
+        "type": "timeline",
+        "from": 28.667,
+        "to": 34.767,
+        "voice": "From that November 25 low, the stock is up 109%, Yahoo Finance notes.",
+        "caption": "Since the low: +109%."
+      },
+      {
+        "i": 7,
+        "type": "compareBars",
+        "from": 34.767,
+        "to": 41.367,
+        "voice": "Still, sales grew about 47% last quarter, down from over 100% the quarters before.",
+        "caption": "But growth is slowing."
+      },
+      {
+        "i": 8,
+        "type": "calendarCta",
+        "from": 41.367,
+        "to": 47.2,
+        "voice": "On Monday, now above $2 trillion, it joins the Nasdaq-100 before the open.",
+        "caption": "Nasdaq-100 entry: Monday."
+      },
+      {
+        "i": 9,
+        "type": "endCard",
+        "from": 47.2,
+        "to": 53.2,
+        "voice": "Save this one. All five numbers, free every Saturday.",
+        "caption": ""
+      }
+    ],
+    "narrator": "af_heart",
+    "drawingStyle": "riso",
+    "account": "@fivebeforemonday",
+    "palette": "broadsheet",
+    "openingLayout": "flip",
+    "firstFrameFix": true,
+    "blocks": {
+      "lead": true,
+      "leadNumbers": [
+        "27%"
+      ],
+      "loops": [
+        8
+      ],
+      "loop1": false,
+      "loop2": true,
+      "saveCard": true
+    },
+    "ab": null,
+    "trial": null
+  }
+}
