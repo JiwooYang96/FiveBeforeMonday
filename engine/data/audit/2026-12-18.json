@@ -1,6 +1,6 @@
 {
   "snapshot": {
-    "as_of": "2026-12-18",
+    "as_of": "2026-12-19",
     "week_start": "2026-12-14",
     "week_end": "2026-12-18",
     "stocks": {
@@ -678,7 +678,7 @@
           "cited_text": "It also listed probes by the SEC and the Justice and Commerce departments.",
           "outlet": "gurufocus.com",
           "page_age": "Dec 15, 2026",
-          "verified": null
+          "verified": true
         }
       ]
     },
@@ -974,7 +974,7 @@
           "cited_text": "US CB Consumer Confidence for December",
           "outlet": "features.financialjuice.com",
           "page_age": "Dec 18, 2026",
-          "verified": null
+          "verified": true
         }
       ]
     },
@@ -990,7 +990,7 @@
           "cited_text": "US PCE Price Index & Consumer Spending for November",
           "outlet": "features.financialjuice.com",
           "page_age": "Dec 18, 2026",
-          "verified": null
+          "verified": true
         }
       ]
     },
@@ -1006,7 +1006,7 @@
           "cited_text": "US GDP QoQ Q3 Final",
           "outlet": "features.financialjuice.com",
           "page_age": "Dec 18, 2026",
-          "verified": null
+          "verified": true
         }
       ]
     },
@@ -1022,7 +1022,7 @@
           "cited_text": "Early Market Close: Christmas Eve",
           "outlet": "features.financialjuice.com",
           "page_age": "Dec 18, 2026",
-          "verified": null
+          "verified": true
         }
       ]
     },
@@ -1038,7 +1038,7 @@
           "cited_text": "Market Holiday: Christmas Day",
           "outlet": "features.financialjuice.com",
           "page_age": "Dec 18, 2026",
-          "verified": null
+          "verified": true
         }
       ]
     }
@@ -1047,11 +1047,11 @@
     "issue": "2026-12-18",
     "status": "failed",
     "problems": [
-      "RuntimeError: Claude API error 401: {\"type\":\"error\",\"error\":{\"type\":\"authentication_error\",\"message\":\"invalid x-api-key\"},\"request_id\":\"req_011CiA1PFYHzQm36KCPzNaWx\"}"
+      "RuntimeError: Claude API error 401: {\"type\":\"error\",\"error\":{\"type\":\"authentication_error\",\"message\":\"invalid x-api-key\"},\"request_id\":\"req_011CiAptCo8YBtTBgmfTB2ND\"}"
     ],
     "steps": [
       "market data: 8 stocks, 3 indices",
-      "research (Claude Code): 32 statements kept, 23 quotes confirmed on the page, 3 dropped",
+      "research (Claude Code): 32 statements kept, 29 quotes confirmed on the page, 3 dropped",
       "API use: 0 in / 0 out tokens, 0 cached, 0 searches, about $0.00"
     ],
     "usage": {
