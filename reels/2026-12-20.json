@@ -1,0 +1,139 @@
+{
+  "video": "reels/2026-12-20.mp4",
+  "caption": "Elon Musk says that in the darkest days of the Model 3, he reached out to Tim Cook about Apple buying Tesla for a tenth of its value, about $60 billion by outlets' math in December 2020. He says Cook refused to take the meeting. Cook later said he had never spoken to Musk.\nApple went on to spend more than $10 billion on its own car, The New York Times reported, then scrapped the project in February 2024 after about ten years. Tesla was worth about $1.5 trillion at Friday's close.\n\nSunday special. Get this week's five, free every Saturday -> link in bio.\n\n#tesla #apple #elonmusk #investing #businesshistory\n\nSources: TechCrunch and CNBC (Dec 22, 2020) on Musk's tweet and the $600B+ value; South China Morning Post on the ~$60B figure and the 2017 cash burn; 9to5Mac (Apr 5, 2021) on Cook's \"never spoken to Elon\"; MacRumors citing The New York Times (Feb 28, 2024) on the $10B+ spend and the 2014 start; NPR (Feb 27, 2024) on the cancellation; Stocktwits and FourWeekMBA (Dec 18, 2026) for Tesla's price and share count. The $60B and $1.5T are our math from those pages; Apple never confirmed the approach. Not investment advice.",
+  "posted": null,
+  "meta": {
+    "plan": "plans/daily/2026-12-20.json",
+    "id": "2026-12-20",
+    "kind": "daily",
+    "title": "Sunday special: Musk says Apple wouldn't meet to buy Tesla for about $60B; Apple's own car cost $10B+ and was scrapped",
+    "structure": "special edition: timeline (the snub, the price, Cook's answer, Apple's own car, the 2024 shutdown, Tesla now)",
+    "hookFamily": "missed bet (snubbed at $60b, its own car failed)",
+    "hookFamilyMain": "missed",
+    "music": "neutral",
+    "opening": "open.illustration",
+    "hookVoice": "Apple snubbed a $60 billion Tesla, Musk says.",
+    "hookCaption": "$60B Tesla? No meeting.",
+    "hookScore": 62.6,
+    "scriptScore": 100,
+    "scenes": [
+      "open.illustration",
+      "illustration",
+      "counter",
+      "headline",
+      "causeChain",
+      "illustration",
+      "counter",
+      "timeline",
+      "compareBars",
+      "endCard"
+    ],
+    "illustrations": 3,
+    "portrait": false,
+    "endCard": "save",
+    "seconds": 46.9,
+    "timing": "narrated",
+    "timeline": [
+      {
+        "i": 0,
+        "type": "open.illustration",
+        "from": 0,
+        "to": 3.8,
+        "voice": "Apple snubbed a $60 billion Tesla, Musk says.",
+        "caption": "$60B Tesla? No meeting."
+      },
+      {
+        "i": 1,
+        "type": "illustration",
+        "from": 3.8,
+        "to": 6.2,
+        "voice": "Its own car failed.",
+        "caption": "Its own car? Scrapped."
+      },
+      {
+        "i": 2,
+        "type": "counter",
+        "from": 6.2,
+        "to": 12.233,
+        "voice": "Tesla is now worth about $1.5 trillion, twenty-five times that price.",
+        "caption": "Tesla now: $1.5T."
+      },
+      {
+        "i": 3,
+        "type": "headline",
+        "from": 12.233,
+        "to": 15.867,
+        "voice": "Musk says he reached out as the Model 3 burned through cash.",
+        "caption": "Tesla was burning cash."
+      },
+      {
+        "i": 4,
+        "type": "causeChain",
+        "from": 15.867,
+        "to": 21.6,
+        "voice": "He named the price in 2020: a tenth of Tesla's $600 billion value.",
+        "caption": "A tenth of $600B."
+      },
+      {
+        "i": 5,
+        "type": "illustration",
+        "from": 21.6,
+        "to": 24.7,
+        "voice": "Tim Cook later said he had never spoken to Musk.",
+        "caption": "Cook: never spoke."
+      },
+      {
+        "i": 6,
+        "type": "counter",
+        "from": 24.7,
+        "to": 29.367,
+        "voice": "Apple spent over $10 billion on its own car, the Times reported.",
+        "caption": "Apple's car: $10B+."
+      },
+      {
+        "i": 7,
+        "type": "timeline",
+        "from": 29.367,
+        "to": 34.3,
+        "voice": "But in February 2024, after ten years, Apple scrapped the car.",
+        "caption": "Ten years, then scrapped."
+      },
+      {
+        "i": 8,
+        "type": "compareBars",
+        "from": 34.3,
+        "to": 40.9,
+        "voice": "That $60 billion Tesla Apple wouldn't meet on is now worth over $1.5 trillion.",
+        "caption": "$60B then. $1.5T now."
+      },
+      {
+        "i": 9,
+        "type": "endCard",
+        "from": 40.9,
+        "to": 46.9,
+        "voice": "Save this one. All five numbers, free every Saturday.",
+        "caption": ""
+      }
+    ],
+    "narrator": "af_bella",
+    "drawingStyle": "riso",
+    "account": "@fivebeforemonday",
+    "palette": "broadsheet",
+    "openingLayout": "flip",
+    "firstFrameFix": true,
+    "blocks": {
+      "lead": true,
+      "leadNumbers": [
+        "$1.5t"
+      ],
+      "loops": [
+        8
+      ],
+      "loop1": false,
+      "loop2": true,
+      "saveCard": true
+    },
+    "ab": null,
+    "trial": null
+  }
+}
