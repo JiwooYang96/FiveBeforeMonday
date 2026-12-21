@@ -1,0 +1,25 @@
+{
+  "date": "2026-12-21",
+  "lead": "Anthropic fell as much as 11.9% on its first day in the Nasdaq-100, then recovered to close down 4.2% at $148.50, as the index-fund buying had already been done before Friday's close.",
+  "ticker": "ANT",
+  "move": "-4.2%",
+  "why": [
+    "Index funds bought before inclusion: shares jumped 12.8% to a record $155.07 on Friday (Benzinga); JPMorgan expected about $12.8B of passive demand (Reuters via The Spokesman-Review, Yahoo Finance), and Interactive Brokers' Steve Sosnick said giving back most of that gain was \"not at all unreasonable\" (Reuters).",
+    "Nvidia publicly criticized Anthropic's weekend decision to restrict outside research access to some future Claude models; Elon Musk sided with Nvidia (Benzinga).",
+    "Reports (Financial Times) said a $45B Nscale data center being built for Anthropic in West Virginia partly collapsed before work was paused (Yahoo Finance, Benzinga).",
+    "Some coverage also cited Google's lower-cost Gemini Helium model and doubts about 2027 AI infrastructure spending (NY Post via Yahoo Finance).",
+    "The low was $136.66 (-11.9%) in the morning; buyers returned in the afternoon (Chip Dispatch). Closing price is single-source (Chip Dispatch); mlq.ai and FourWeekMBA headlines agree on about -4%.",
+    "Next: up to 303 million more shares become eligible for sale on Jan 5, 2027, then up to 353 million on Jan 19 and Feb 2 (Money365, Chip Dispatch).",
+    "Other movers: Alphabet about +2.8% midday on Gemini Helium; Amazon about +1.4% on a power deal with Vistra's nuclear plant (Motley Fool midday); S&P 500 +0.66%, Nasdaq +0.52% (Chip Dispatch)."
+  ],
+  "sources": [
+    {"url": "https://www.benzinga.com/markets/equities/26/12/64348805/anthropic-stock-worst-day-since-ipo-nasdaq-100", "title": "Anthropic Stock Has Worst Day Since IPO On First Day In Nasdaq 100", "published": "Dec 21, 2026"},
+    {"url": "https://www.spokesman.com/stories/2026/dec/21/anthropic-slumps-on-first-day-in-nasdaq-100-as-ind/", "title": "Anthropic slumps on first day in Nasdaq 100 as index-driven support put to test", "published": "Dec 21, 2026"},
+    {"url": "https://finance.yahoo.com/markets/stocks/articles/anthropic-shares-plunge-11-stock-200010086.html", "title": "Anthropic shares plunge 11% after stock joins Nasdaq 100 index", "published": "Dec 21, 2026"},
+    {"url": "https://finance.yahoo.com/technology/article/anthropic-stock-sinks-10-on-its-first-day-in-the-nasdaq-100-155354200.html", "title": "Anthropic stock sinks on its first day in the Nasdaq-100", "published": "Dec 21, 2026"},
+    {"url": "https://chipdispatch.com/articles/anthropic-slips-4-2-in-nasdaq-100-debut-as-chip-equipment-names-fall", "title": "Anthropic Slips 4.2% in Nasdaq-100 Debut as Chip Stocks Fall", "published": "Dec 21, 2026"},
+    {"url": "https://www.money365.market/articles/anthropic-after-lock-up-first-unlock-day", "title": "Anthropic Stock After Lock-Up: First Unlock Day and January 5", "published": "Dec 16, 2026"},
+    {"url": "https://www.fool.com/coverage/stock-market-today/2026/12/21/stock-market-midday-dec-21-markets-edge-higher-google-s-gemini-helium-lifts-alphabet/", "title": "Stock Market Midday, Dec. 21: Markets Edge Higher, Google's Gemini Helium Lifts Alphabet", "published": "Dec 21, 2026"}
+  ],
+  "reel": "plans/daily/2026-12-21.json"
+}
