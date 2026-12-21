@@ -1,0 +1,132 @@
+{
+  "video": "reels/2026-12-21.mp4",
+  "caption": "Anthropic stock fell as much as 11.9% on Monday, its first day in the Nasdaq-100, before closing down 4.2% at $148.50 (Chip Dispatch).\nWhy: the index buying had already happened. Funds that track the Nasdaq-100 bought before Monday, sending shares up 12.8% to a record $155.07 on Friday (Benzinga), and Interactive Brokers' Steve Sosnick said giving back most of that gain was \"not at all unreasonable\" (Reuters via The Spokesman-Review). Nvidia also publicly criticized Anthropic's plan to restrict outside research access to some future Claude models, and reports said a $45 billion data center being built for it in West Virginia had partly collapsed (Benzinga, Yahoo Finance). Next: up to 303 million more shares become eligible for sale on January 5.\n\nGet this week's five, free every Saturday → link in bio.\n\n#anthropic #anthropicstock #nasdaq100 #aistocks #stockmarket\n\nSources: Benzinga (Dec 21), The Spokesman-Review / Reuters (Dec 21), Yahoo Finance (Dec 21), Chip Dispatch (Dec 21), Money365 (Dec 16). Not investment advice.",
+  "posted": null,
+  "meta": {
+    "plan": "plans/daily/2026-12-21.json",
+    "id": "2026-12-21",
+    "kind": "daily",
+    "title": "Anthropic's Nasdaq-100 debut",
+    "structure": "single number (the 12% debut-day drop: why the index buying was already spent, what else weighed, the comeback, the January 5 unlock)",
+    "hookFamily": "contradiction (joined the index funds must own, still sank 12%; the buying was already done)",
+    "hookFamilyMain": "contradiction",
+    "music": "tense",
+    "opening": "open.spotlight",
+    "hookVoice": "Anthropic sank 12% on its first index day.",
+    "hookCaption": "−12% on its Nasdaq-100 debut.",
+    "hookScore": 59.6,
+    "scriptScore": 100,
+    "scenes": [
+      "open.spotlight",
+      "illustration",
+      "counter",
+      "causeChain",
+      "headline",
+      "illustration",
+      "priceSlam",
+      "calendarCta",
+      "endCard"
+    ],
+    "illustrations": 2,
+    "portrait": false,
+    "endCard": "save",
+    "seconds": 47.233,
+    "timing": "narrated",
+    "timeline": [
+      {
+        "i": 0,
+        "type": "open.spotlight",
+        "from": 0,
+        "to": 3.333,
+        "voice": "Anthropic sank 12% on its first index day.",
+        "caption": "−12% on its Nasdaq-100 debut."
+      },
+      {
+        "i": 1,
+        "type": "illustration",
+        "from": 3.333,
+        "to": 5.733,
+        "voice": "Funds already bought it Friday.",
+        "caption": "The funds bought Friday."
+      },
+      {
+        "i": 2,
+        "type": "counter",
+        "from": 5.733,
+        "to": 12.167,
+        "voice": "On Friday it jumped 13% to a record $155, as those funds bought ahead.",
+        "caption": "Friday: +13%, a record $155."
+      },
+      {
+        "i": 3,
+        "type": "causeChain",
+        "from": 12.167,
+        "to": 18.467,
+        "voice": "Why: Friday's jump was index buying, Interactive Brokers said, and investors cashed in Monday.",
+        "caption": "The why: buying already done."
+      },
+      {
+        "i": 4,
+        "type": "headline",
+        "from": 18.467,
+        "to": 24.2,
+        "voice": "Nvidia publicly criticized its plan to restrict research use of future Claude models.",
+        "caption": "Nvidia criticized its research limits."
+      },
+      {
+        "i": 5,
+        "type": "illustration",
+        "from": 24.2,
+        "to": 29.733,
+        "voice": "Reports said part of a $45 billion data center being built for it collapsed.",
+        "caption": "A $45B data center partly collapsed."
+      },
+      {
+        "i": 6,
+        "type": "priceSlam",
+        "from": 29.733,
+        "to": 35.067,
+        "voice": "Still, buyers came back, and it closed down 4.2% from Friday's record.",
+        "caption": "Still, it closed down just 4.2%."
+      },
+      {
+        "i": 7,
+        "type": "calendarCta",
+        "from": 35.067,
+        "to": 41.233,
+        "voice": "Next, Anthropic faces up to 303 million more sellable shares on January 5.",
+        "caption": "Next test: January 5."
+      },
+      {
+        "i": 8,
+        "type": "endCard",
+        "from": 41.233,
+        "to": 47.233,
+        "voice": "Save this one. All five numbers, free every Saturday.",
+        "caption": ""
+      }
+    ],
+    "narrator": "af_heart",
+    "drawingStyle": "riso",
+    "account": "@fivebeforemonday",
+    "palette": "broadsheet",
+    "openingLayout": null,
+    "firstFrameFix": true,
+    "blocks": {
+      "lead": true,
+      "leadNumbers": [
+        "$155",
+        "$155.07",
+        "13%"
+      ],
+      "loops": [
+        7
+      ],
+      "loop1": false,
+      "loop2": true,
+      "saveCard": true
+    },
+    "ab": null,
+    "trial": null
+  }
+}
