@@ -1,0 +1,155 @@
+{
+  "video": "reels-chips/2026-12-21.mp4",
+  "caption": "Applied Materials stock fell 3.4% Monday, with KLA and Lam Research down about 3%, as Congress moved a China chip export bill that could require a US licence even to service chipmaking tools already in China.\nThe House passed the Export Controls Modernization Act 331-0 after the close, a day after the Senate. It also pushes allies like the Netherlands to curb tool sales to China. China was 27% of Applied's fiscal 2026 sales. Nvidia, named by Sen. Schumer, rose 0.3%. Next: Trump's signature, then 90 days to name the targeted tools and factories.\n\nGet this week's five, free every Saturday → link in bio.\n\n#semiconductors #amat #klac #lrcx #exportcontrols\n\nSources: Yahoo Finance (Dec 21), ABC News (Dec 21), The Inference (Dec 21), Kalkine (Dec 21), investingLive (Dec 21). Not investment advice.",
+  "posted": null,
+  "meta": {
+    "plan": "plans/chips/2026-12-21.json",
+    "id": "chips-2026-12-21",
+    "kind": "daily",
+    "title": "Chip toolmakers vs the China bill",
+    "structure": "build-up (what the bill does, who pays, the catch)",
+    "hookFamily": "number + named mechanism (toolmakers lost 3% on a china repair licence)",
+    "hookFamilyMain": "number",
+    "music": "tense",
+    "opening": "open.illustration",
+    "hookVoice": "Chip toolmakers lost 3% on a China bill.",
+    "hookCaption": "China bill: toolmakers −3.4%",
+    "hookScore": 62.6,
+    "scriptScore": 100,
+    "scenes": [
+      "open.illustration",
+      "stampList",
+      "scoreboard",
+      "chapters",
+      "causeChain",
+      "chapters",
+      "barRank",
+      "chapters",
+      "versus",
+      "calendarCta",
+      "endCard"
+    ],
+    "illustrations": 1,
+    "portrait": false,
+    "endCard": "save",
+    "seconds": 49.667,
+    "timing": "narrated",
+    "timeline": [
+      {
+        "i": 0,
+        "type": "open.illustration",
+        "from": 0,
+        "to": 3.133,
+        "voice": "Chip toolmakers lost 3% on a China bill.",
+        "caption": "China bill: toolmakers −3.4%"
+      },
+      {
+        "i": 1,
+        "type": "stampList",
+        "from": 3.133,
+        "to": 5.533,
+        "voice": "No one voted against it.",
+        "caption": "Congress: 331 to 0."
+      },
+      {
+        "i": 2,
+        "type": "scoreboard",
+        "from": 5.533,
+        "to": 11.933,
+        "voice": "Applied Materials closed down 3.4%, recovering from a 5% drop earlier in the day.",
+        "caption": "Down 5% earlier in the day."
+      },
+      {
+        "i": 3,
+        "type": "chapters",
+        "from": 11.933,
+        "to": 15.2,
+        "voice": "Three parts: what the bill does, who pays, and the catch.",
+        "caption": "Three parts to this drop."
+      },
+      {
+        "i": 4,
+        "type": "causeChain",
+        "from": 15.2,
+        "to": 20.4,
+        "voice": "They fell because even repairing tools already in China could need a US licence.",
+        "caption": "Even repairs need a licence."
+      },
+      {
+        "i": 5,
+        "type": "chapters",
+        "from": 20.4,
+        "to": 23.4,
+        "voice": "Second, who pays.",
+        "caption": "Next: who pays."
+      },
+      {
+        "i": 6,
+        "type": "barRank",
+        "from": 23.4,
+        "to": 28.3,
+        "voice": "China bought 27% of Applied's sales last year, more than any other region.",
+        "caption": "China is a top customer."
+      },
+      {
+        "i": 7,
+        "type": "chapters",
+        "from": 28.3,
+        "to": 31.3,
+        "voice": "Last, the catch.",
+        "caption": "Last: the catch."
+      },
+      {
+        "i": 8,
+        "type": "versus",
+        "from": 31.3,
+        "to": 37.9,
+        "voice": "Yet Nvidia, named by Schumer, rose 0.3%, versus Applied's 3.4% loss.",
+        "caption": "Nvidia was named. It barely moved."
+      },
+      {
+        "i": 9,
+        "type": "calendarCta",
+        "from": 37.9,
+        "to": 43.667,
+        "voice": "Next, Trump's signature; then 90 days to name targeted tools and factories in China.",
+        "caption": "Next: Trump's signature."
+      },
+      {
+        "i": 10,
+        "type": "endCard",
+        "from": 43.667,
+        "to": 49.667,
+        "voice": "Save this one. All five numbers, free every Saturday.",
+        "caption": ""
+      }
+    ],
+    "narrator": "af_heart",
+    "drawingStyle": "riso",
+    "account": "@5beforemonday",
+    "palette": "gold",
+    "openingLayout": "flip",
+    "firstFrameFix": true,
+    "blocks": {
+      "lead": true,
+      "leadNumbers": [
+        "22121.9%",
+        "22123.1%",
+        "22123.2%",
+        "22123.4%",
+        "5%"
+      ],
+      "loops": [
+        4,
+        6,
+        8,
+        9
+      ],
+      "loop1": true,
+      "loop2": true,
+      "saveCard": true
+    },
+    "ab": null,
+    "trial": null
+  }
+}
