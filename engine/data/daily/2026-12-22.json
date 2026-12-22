@@ -1,0 +1,20 @@
+{
+  "date": "2026-12-22",
+  "lead": "Meta rose about 1.3% to roughly $732 on a day the Nasdaq fell, even as Reuters reported India's competition watchdog will examine claims that WhatsApp blocked rival AI agents while Meta launched its own, Muse.",
+  "ticker": "META",
+  "move": "+1.3%",
+  "why": [
+    "No single cause for the rise: shares have rallied about 30% since Nov 20 on analyst support and excitement over Meta's Muse AI agent (Benzinga), while chip stocks sold off on the export-control bill.",
+    "India's CCI will examine a Dec 19 complaint that WhatsApp blocked rival general-purpose AI agents from Dec 14, with Muse launched in India about two days later; India is WhatsApp's biggest market with 500M+ users (Reuters).",
+    "India is the third regulator after the EU's interim measures in June and the UK CMA's Dec 14 order to keep WhatsApp open to rival agents, with fines up to 5% of worldwide turnover.",
+    "Money at stake is small for now: WhatsApp paid messaging made $1.1B last quarter, under 2% of Meta's $64.6B revenue (Motley Fool). KeyBanc cut its target to $880 from $905 on rising Muse costs."
+  ],
+  "sources": [
+    {"url": "https://www.investing.com/news/stock-market-news/exclusivewhatsapp-hit-with-india-antitrust-scrutiny-over-its-blocking-of-rival-ai-agents-5099690", "title": "Exclusive-WhatsApp hit with India antitrust scrutiny over its blocking of rival AI agents (Reuters)", "published": "Dec 22, 2026"},
+    {"url": "https://www.marketbeat.com/instant-alerts/price-meta-platforms-nasdaq-meta-shares-climb-13-heres-why-2026-12-22/", "title": "Meta Platforms Shares Climb 1.3% - Here's Why (MarketBeat)", "published": "Dec 22, 2026"},
+    {"url": "https://www.benzinga.com/trading-ideas/movers/26/12/64387832/meta-stock-rises-despite-price-target-cut-on-muse-ai-costs", "title": "Meta Stock Rises Despite Price Target Cut on Muse AI Costs (Benzinga)", "published": "Dec 22, 2026"},
+    {"url": "https://www.fool.com/investing/2026/12/22/meta-stock-has-jumped-11-in-7-trading-days-as-regulators-target-its-big-ai-bet-should-you-buy-now-or-wait/", "title": "Meta Stock Has Jumped 11% in 7 Trading Days as Regulators Target Its Big AI Bet (Motley Fool)", "published": "Dec 22, 2026"},
+    {"url": "https://www.ghacks.net/2026/12/16/whatsapp-rival-ai-agents-cma-meta-order/", "title": "Meta Must Let Rival AI Agents Back on WhatsApp in the UK, CMA Orders (gHacks)", "published": "Dec 16, 2026"}
+  ],
+  "reel": "plans/daily/2026-12-22.json in reels_generator"
+}
