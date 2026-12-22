@@ -1,0 +1,131 @@
+{
+  "video": "reels-chips/2026-12-22.mp4",
+  "caption": "Cadence stock fell 13.9% Tuesday to $277.71, its worst day since December 2008, as the China chip export bill headed to President Trump. Synopsys fell 10.7%.\nThe bill never names chip-design software, but one clause bars any US-controlled item from listed Chinese chip factories, and US rules count software as an item. China is 16% of Cadence's sales; toolmakers with 27-35% fell about half as much. In 2025 a similar software ban was lifted after five weeks.\n\nGet this week's five, free every Saturday → link in bio.\n\n#semiconductors #cdns #snps #chipdesign #exportcontrols\n\nSources: AI Stock Wire (Dec 22), TECHi (Dec 22), Kalkine (Dec 22), Unusual Whales (Dec 22). Not investment advice.",
+  "posted": null,
+  "meta": {
+    "plan": "plans/chips/2026-12-22.json",
+    "id": "chips-2026-12-22",
+    "kind": "daily",
+    "title": "Cadence and the China bill",
+    "structure": "myth vs fact (the bill sounds like a software ban; it never names software)",
+    "hookFamily": "contradiction (lost 14% on a bill that never names its software)",
+    "hookFamilyMain": "contradiction",
+    "music": "tense",
+    "opening": "open.logo",
+    "hookVoice": "Cadence lost 14% on a China bill.",
+    "hookCaption": "China bill: Cadence −13.9%",
+    "hookScore": 62.6,
+    "scriptScore": 100,
+    "scenes": [
+      "open.logo",
+      "stampList",
+      "priceSlam",
+      "illustration",
+      "causeChain",
+      "timeline",
+      "versus",
+      "calendarCta",
+      "endCard"
+    ],
+    "illustrations": 1,
+    "portrait": false,
+    "endCard": "save",
+    "seconds": 43.6,
+    "timing": "narrated",
+    "timeline": [
+      {
+        "i": 0,
+        "type": "open.logo",
+        "from": 0,
+        "to": 2.967,
+        "voice": "Cadence lost 14% on a China bill.",
+        "caption": "China bill: Cadence −13.9%"
+      },
+      {
+        "i": 1,
+        "type": "stampList",
+        "from": 2.967,
+        "to": 5.367,
+        "voice": "The bill never names it.",
+        "caption": "Its software: not named."
+      },
+      {
+        "i": 2,
+        "type": "priceSlam",
+        "from": 5.367,
+        "to": 9.133,
+        "voice": "It was Cadence's worst day since December 2008.",
+        "caption": "Worst day since 2008."
+      },
+      {
+        "i": 3,
+        "type": "illustration",
+        "from": 9.133,
+        "to": 14.4,
+        "voice": "Cadence sells the software engineers use to design chips, not the chips themselves.",
+        "caption": "It sells chip blueprints."
+      },
+      {
+        "i": 4,
+        "type": "causeChain",
+        "from": 14.4,
+        "to": 21,
+        "voice": "It fell because one clause bars any US-controlled item, software included, from listed Chinese factories.",
+        "caption": "One clause: \"any item\"."
+      },
+      {
+        "i": 5,
+        "type": "timeline",
+        "from": 21,
+        "to": 26.767,
+        "voice": "A 2025 China ban cut Cadence nearly 11% in a day, then was lifted.",
+        "caption": "This happened in 2025."
+      },
+      {
+        "i": 6,
+        "type": "versus",
+        "from": 26.767,
+        "to": 31.8,
+        "voice": "Still, toolmakers selling twice as much to China fell only about 6%.",
+        "caption": "Toolmakers fell less."
+      },
+      {
+        "i": 7,
+        "type": "calendarCta",
+        "from": 31.8,
+        "to": 37.6,
+        "voice": "Next, Trump's signature; within 150 days of it, Commerce writes the rules for Cadence.",
+        "caption": "Next: Trump's signature."
+      },
+      {
+        "i": 8,
+        "type": "endCard",
+        "from": 37.6,
+        "to": 43.6,
+        "voice": "Save this one. All five numbers, free every Saturday.",
+        "caption": ""
+      }
+    ],
+    "narrator": "af_heart",
+    "drawingStyle": "hatch",
+    "account": "@5beforemonday",
+    "palette": "editorial",
+    "openingLayout": null,
+    "firstFrameFix": true,
+    "blocks": {
+      "lead": true,
+      "leadNumbers": [
+        "$277.71",
+        "$322.41"
+      ],
+      "loops": [
+        7
+      ],
+      "loop1": false,
+      "loop2": true,
+      "saveCard": true
+    },
+    "ab": null,
+    "trial": null
+  }
+}
