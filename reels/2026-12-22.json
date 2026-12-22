@@ -1,0 +1,131 @@
+{
+  "video": "reels/2026-12-22.mp4",
+  "caption": "Meta stock rose 1.3% on Tuesday to about $732 (MarketBeat), on a day the Nasdaq fell, even as India's competition watchdog said it will examine claims that Meta blocked rival AI agents on WhatsApp (Reuters).\nA complaint says WhatsApp shut out rival AI assistants on Dec 14, and Meta launched its own agent, Muse, in India two days later. India is WhatsApp's biggest market, with 500M+ users. Britain ordered rivals back on Dec 14, with fines of up to 5% of global sales for ignoring it; the EU acted in June. WhatsApp's paid business is still under 2% of Meta's sales, and shares are up about 30% since Nov 20 (Benzinga). Next: Meta's Q4 report in late January.\n\nGet this week's five, free every Saturday → link in bio.\n\n#meta #metastock #whatsapp #antitrust #aistocks\n\nSources: Reuters via Investing.com (Dec 22), MarketBeat (Dec 22), Benzinga (Dec 22), The Motley Fool (Dec 22), gHacks (Dec 16). Not investment advice.",
+  "posted": null,
+  "meta": {
+    "plan": "plans/daily/2026-12-22.json",
+    "id": "2026-12-22",
+    "kind": "daily",
+    "title": "Meta and the WhatsApp AI probes",
+    "structure": "escalation -> rehook -> open loop (the block, India's stake, the complaint, EU then UK then India, the UK fine, the small revenue at stake, the rally, late January)",
+    "hookFamily": "number + named mechanism (rose 1.3% as a third regulator stepped in)",
+    "hookFamilyMain": "number",
+    "music": "lift",
+    "opening": "open.illustration",
+    "hookVoice": "Meta still rose 1.3%, but India now probes.",
+    "hookCaption": "+1.3%, despite a 3rd probe.",
+    "hookScore": 66.19999999999999,
+    "scriptScore": 100,
+    "scenes": [
+      "open.illustration",
+      "counter",
+      "causeChain",
+      "timeline",
+      "counter",
+      "compareBars",
+      "priceSlam",
+      "calendarCta",
+      "endCard"
+    ],
+    "illustrations": 1,
+    "portrait": false,
+    "endCard": "save",
+    "seconds": 47.933,
+    "timing": "narrated",
+    "timeline": [
+      {
+        "i": 0,
+        "type": "open.illustration",
+        "from": 0,
+        "to": 3.8,
+        "voice": "Meta still rose 1.3%, but India now probes.",
+        "caption": "+1.3%, despite a 3rd probe."
+      },
+      {
+        "i": 1,
+        "type": "counter",
+        "from": 3.8,
+        "to": 9.333,
+        "voice": "The probe is in India, WhatsApp's biggest market, with over 500 million users.",
+        "caption": "India: 500M+ users, its biggest market."
+      },
+      {
+        "i": 2,
+        "type": "causeChain",
+        "from": 9.333,
+        "to": 14.433,
+        "voice": "Why, per Reuters: WhatsApp blocked rival AI agents, then Meta launched its own.",
+        "caption": "Rivals blocked, Meta's own launched."
+      },
+      {
+        "i": 3,
+        "type": "timeline",
+        "from": 14.433,
+        "to": 19,
+        "voice": "Europe acted in June and Britain on December 14; India is third.",
+        "caption": "India is the third regulator."
+      },
+      {
+        "i": 4,
+        "type": "counter",
+        "from": 19,
+        "to": 24.567,
+        "voice": "Britain ordered WhatsApp reopened to rivals, with fines up to 5% of global sales.",
+        "caption": "UK fines: up to 5% of global sales."
+      },
+      {
+        "i": 5,
+        "type": "compareBars",
+        "from": 24.567,
+        "to": 30.933,
+        "voice": "WhatsApp's paid business made $1.1 billion last quarter, under 2% of Meta's sales.",
+        "caption": "WhatsApp's paid side: under 2% of sales."
+      },
+      {
+        "i": 6,
+        "type": "priceSlam",
+        "from": 30.933,
+        "to": 36.5,
+        "voice": "Still, investors kept buying: the stock is up about 30% since November 20.",
+        "caption": "Still: +30% since November 20."
+      },
+      {
+        "i": 7,
+        "type": "calendarCta",
+        "from": 36.5,
+        "to": 41.933,
+        "voice": "Next: Meta's fourth-quarter report in late January, with the WhatsApp probes still open.",
+        "caption": "Next test: late January."
+      },
+      {
+        "i": 8,
+        "type": "endCard",
+        "from": 41.933,
+        "to": 47.933,
+        "voice": "Save this one. All five numbers, free every Saturday.",
+        "caption": ""
+      }
+    ],
+    "narrator": "af_heart",
+    "drawingStyle": "riso",
+    "account": "@fivebeforemonday",
+    "palette": "broadsheet",
+    "openingLayout": "flip",
+    "firstFrameFix": true,
+    "blocks": {
+      "lead": true,
+      "leadNumbers": [
+        "500",
+        "500m"
+      ],
+      "loops": [
+        7
+      ],
+      "loop1": false,
+      "loop2": true,
+      "saveCard": true
+    },
+    "ab": null,
+    "trial": null
+  }
+}
