@@ -1,0 +1,132 @@
+{
+  "video": "reels/2026-12-23.mp4",
+  "caption": "Anthropic stock jumped 10.9% on Wednesday to $152.91 (Motley Fool), nearly erasing a two-day slide after it joined the Nasdaq-100.\nInvezz reports Citi and Jefferies reaffirmed Buy ratings (Jefferies calls it its top pick), and analyst Dan Ives noted that Monday's new Claude models came without price cuts. The rebound came on light volume, about 35% below normal, and it still closed 1.4% under Friday's record $155.07. Next: up to 303 million more insider shares can be sold from January 5.\n\nThe full why, with charts, lands Sunday for members → link in bio.\n\n#anthropic #anthropicstock #nasdaq100 #aistocks\n\nSources: The Motley Fool (Dec 23), Invezz (Dec 23), FourWeekMBA (Dec 18), CEOWORLD (Dec 16). Not investment advice.",
+  "posted": null,
+  "meta": {
+    "plan": "plans/daily/2026-12-23.json",
+    "id": "2026-12-23",
+    "kind": "daily",
+    "title": "Anthropic's 11% rebound",
+    "structure": "versus (the two-day slide vs the one-day rebound: the drop, why buyers came back, the light volume, the record it missed, January 5)",
+    "hookFamily": "number + cause (jumped 11% as analysts still backed it; two losing days nearly undone)",
+    "hookFamilyMain": "number",
+    "music": "lift",
+    "opening": "open.illustration",
+    "hookVoice": "Anthropic jumped 11% as analysts still backed it.",
+    "hookCaption": "+10.9% as analysts held.",
+    "hookScore": 59.6,
+    "scriptScore": 100,
+    "scenes": [
+      "open.illustration",
+      "versus",
+      "counter",
+      "causeChain",
+      "headline",
+      "compareBars",
+      "priceSlam",
+      "calendarCta",
+      "endCard"
+    ],
+    "illustrations": 1,
+    "portrait": false,
+    "endCard": "save",
+    "seconds": 43.567,
+    "timing": "narrated",
+    "timeline": [
+      {
+        "i": 0,
+        "type": "open.illustration",
+        "from": 0,
+        "to": 3.767,
+        "voice": "Anthropic jumped 11% as analysts still backed it.",
+        "caption": "+10.9% as analysts held."
+      },
+      {
+        "i": 1,
+        "type": "versus",
+        "from": 3.767,
+        "to": 6.2,
+        "voice": "Two losing days, nearly undone.",
+        "caption": "Two down days, nearly undone."
+      },
+      {
+        "i": 2,
+        "type": "counter",
+        "from": 6.2,
+        "to": 12.067,
+        "voice": "On Tuesday it fell 7.2%, a second loss since joining the Nasdaq-100.",
+        "caption": "Tuesday: −7.2%, a 2nd loss."
+      },
+      {
+        "i": 3,
+        "type": "causeChain",
+        "from": 12.067,
+        "to": 16.933,
+        "voice": "It rose after Citi and Jefferies reaffirmed Buy ratings, Invezz reports.",
+        "caption": "Citi, Jefferies: still a Buy."
+      },
+      {
+        "i": 4,
+        "type": "headline",
+        "from": 16.933,
+        "to": 21.733,
+        "voice": "Monday's new Claude models came without price cuts, analyst Dan Ives noted.",
+        "caption": "New models, no price cut."
+      },
+      {
+        "i": 5,
+        "type": "compareBars",
+        "from": 21.733,
+        "to": 27.133,
+        "voice": "The rebound came on light trading, 35% below its three-month average volume.",
+        "caption": "Volume: 35% below normal."
+      },
+      {
+        "i": 6,
+        "type": "priceSlam",
+        "from": 27.133,
+        "to": 31.467,
+        "voice": "Still, it closed 1.4% short of Friday's record close.",
+        "caption": "Still 1.4% under the record."
+      },
+      {
+        "i": 7,
+        "type": "calendarCta",
+        "from": 31.467,
+        "to": 37.567,
+        "voice": "Next for Anthropic: January 5, when up to 303 million insider shares unlock.",
+        "caption": "Next test: January 5."
+      },
+      {
+        "i": 8,
+        "type": "endCard",
+        "from": 37.567,
+        "to": 43.567,
+        "voice": "Save this one. All five numbers, free every Saturday.",
+        "caption": ""
+      }
+    ],
+    "narrator": "af_heart",
+    "drawingStyle": "hatch",
+    "account": "@fivebeforemonday",
+    "palette": "broadsheet",
+    "openingLayout": "stack",
+    "firstFrameFix": true,
+    "blocks": {
+      "lead": true,
+      "leadNumbers": [
+        "100",
+        "2212",
+        "7.2%"
+      ],
+      "loops": [
+        7
+      ],
+      "loop1": false,
+      "loop2": true,
+      "saveCard": true
+    },
+    "ab": null,
+    "trial": null
+  }
+}
