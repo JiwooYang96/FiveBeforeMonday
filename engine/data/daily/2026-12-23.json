@@ -1,0 +1,19 @@
+{
+  "date": "2026-12-23",
+  "lead": "Anthropic jumped 10.9% to $152.91, nearly erasing a two-day slide after joining the Nasdaq-100, as Citi and Jefferies reaffirmed Buy ratings and its new Claude models launched without price cuts; it closed 1.4% under Friday's record $155.07.",
+  "ticker": "ANT",
+  "move": "+10.9%",
+  "why": [
+    "Analyst support: Citi reiterated Buy on Wednesday, Jefferies reaffirmed Buy and named it its top pick on Tuesday, StoneX kept Buy (Invezz).",
+    "Claude Opus 5.6 and Sonnet 5.6 launched Monday with API prices unchanged; Dan Ives noted it 'continues to ship product without cutting price' (Motley Fool, Invezz).",
+    "A rebound after a two-session sell-off on its first Nasdaq-100 days (-4.24% Monday, -7.17% Tuesday), helped by a broader market rally and Trump's pushback on the chip export bill (Invezz, Motley Fool).",
+    "Caveat: volume was about 35% below its three-month average; up to 303 million insider shares unlock on Jan 5, 2027 (Motley Fool, CEOWORLD)."
+  ],
+  "sources": [
+    {"url": "https://www.fool.com/coverage/stock-market-today/2026/12/23/stock-market-today-dec-23-anthropic-rises-on-bullish-sentiment-from-wall-street-analysts/", "title": "Stock Market Today, Dec. 23: Anthropic Rises on Bullish Sentiment from Wall Street Analysts", "published": "Dec 23, 2026"},
+    {"url": "https://invezz.com/news/2026/12/23/why-anthropic-shares-are-rallying-over-9-on-wednesday/", "title": "Why Anthropic shares are rallying over 9% on Wednesday?", "published": "Dec 23, 2026"},
+    {"url": "https://fourweekmba.com/ai-anthropic-closes-at-record-155-07-before-nasdaq-100-debut/", "title": "Anthropic Closes at Record $155.07 Before Nasdaq-100 Debut", "published": "Dec 18, 2026"},
+    {"url": "https://ceoworld.biz/2026/12/16/can-anthropics-market-absorb-1-7-billion-shares-after-its-first-earnings-report/", "title": "Can Anthropic's market absorb 1.7 billion shares after its first earnings report?", "published": "Dec 16, 2026"}
+  ],
+  "reel": "plans/daily/2026-12-23.json"
+}
