@@ -1,0 +1,142 @@
+{
+  "video": "reels-chips/2026-12-23.mp4",
+  "caption": "Nvidia stock rose 4.4% Wednesday to $140.81, winning back nearly all of Tuesday's 4.6% drop, after President Trump told The Wall Street Journal the China chip export bill would likely cause a large-scale trade war.\nCongress passed the Export Controls Modernization Act with no votes against (House 331-0). Nvidia's $130B quarter forecast already excludes China data-center sales. The chip fund SMH rose only 1.8%. Trump has about until January 1 to sign or veto.\n\nGet this week's five, free every Saturday → link in bio.\n\n#semiconductors #nvda #nvidia #exportcontrols #chipstocks\n\nSources: Yahoo Finance (Dec 23), The Wall Street Journal via Yahoo Finance (Dec 23), Stock Titan (Dec 23), GuruFocus (Dec 23), Admirals (Dec 23), Quartz (Dec 23). Not investment advice.",
+  "posted": null,
+  "meta": {
+    "plan": "plans/chips/2026-12-23.json",
+    "id": "chips-2026-12-23",
+    "kind": "daily",
+    "title": "Nvidia and Trump's chip-bill doubts",
+    "structure": "what-happens-next (the bounce, the doubt, what the bill does, what Nvidia already assumes, the truce, the catch, the deadline)",
+    "hookFamily": "contradiction (congress passed it with no votes against; the president doubts it)",
+    "hookFamilyMain": "contradiction",
+    "music": "lift",
+    "opening": "open.illustration",
+    "hookVoice": "Nvidia jumped 4% as Trump doubted chip curbs.",
+    "hookCaption": "Trump balks: Nvidia +4.4%",
+    "hookScore": 50.6,
+    "scriptScore": 100,
+    "scenes": [
+      "open.illustration",
+      "stampList",
+      "versus",
+      "headline",
+      "causeChain",
+      "counter",
+      "illustration",
+      "scoreboard",
+      "calendarCta",
+      "endCard"
+    ],
+    "illustrations": 2,
+    "portrait": false,
+    "endCard": "save",
+    "seconds": 50.467,
+    "timing": "narrated",
+    "timeline": [
+      {
+        "i": 0,
+        "type": "open.illustration",
+        "from": 0,
+        "to": 3.7,
+        "voice": "Nvidia jumped 4% as Trump doubted chip curbs.",
+        "caption": "Trump balks: Nvidia +4.4%"
+      },
+      {
+        "i": 1,
+        "type": "stampList",
+        "from": 3.7,
+        "to": 6.1,
+        "voice": "Congress never voted no.",
+        "caption": "Congress: zero no votes."
+      },
+      {
+        "i": 2,
+        "type": "versus",
+        "from": 6.1,
+        "to": 11.233,
+        "voice": "That won back nearly all of Tuesday's 4.6% drop, when the bill reached him.",
+        "caption": "Tuesday's drop, nearly undone."
+      },
+      {
+        "i": 3,
+        "type": "headline",
+        "from": 11.233,
+        "to": 16.033,
+        "voice": "It rose because Trump texted the Journal the bill would likely cause a trade war.",
+        "caption": "Why: \"a large-scale trade war\""
+      },
+      {
+        "i": 4,
+        "type": "causeChain",
+        "from": 16.033,
+        "to": 19.4,
+        "voice": "It would make allies curb chipmaking-tool sales to China.",
+        "caption": "Three bills in one."
+      },
+      {
+        "i": 5,
+        "type": "counter",
+        "from": 19.4,
+        "to": 26,
+        "voice": "Nvidia's forecast of 130 billion dollars this quarter already leaves out China data centers.",
+        "caption": "Forecast counts no China."
+      },
+      {
+        "i": 6,
+        "type": "illustration",
+        "from": 26,
+        "to": 31.267,
+        "voice": "Ten minutes before the close, the U.S. and China extended their trade truce six months.",
+        "caption": "Trade truce: six more months"
+      },
+      {
+        "i": 7,
+        "type": "scoreboard",
+        "from": 31.267,
+        "to": 37.867,
+        "voice": "Still, the wider chip fund rose just 1.8%, after falling 4.7% Tuesday.",
+        "caption": "Chip fund: under half that"
+      },
+      {
+        "i": 8,
+        "type": "calendarCta",
+        "from": 37.867,
+        "to": 44.467,
+        "voice": "Nvidia's 4% rebound from Tuesday now waits on Trump's sign-or-veto deadline, around January 1.",
+        "caption": "Next: sign or veto."
+      },
+      {
+        "i": 9,
+        "type": "endCard",
+        "from": 44.467,
+        "to": 50.467,
+        "voice": "Save this one. All five numbers, free every Saturday.",
+        "caption": ""
+      }
+    ],
+    "narrator": "af_heart",
+    "drawingStyle": "hatch",
+    "account": "@5beforemonday",
+    "palette": "midnight",
+    "openingLayout": "stack",
+    "firstFrameFix": true,
+    "blocks": {
+      "lead": true,
+      "leadNumbers": [
+        "$140.81",
+        "22124.60%",
+        "4.36%",
+        "4.6%"
+      ],
+      "loops": [
+        8
+      ],
+      "loop1": false,
+      "loop2": true,
+      "saveCard": true
+    },
+    "ab": null,
+    "trial": null
+  }
+}
