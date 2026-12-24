@@ -1,0 +1,143 @@
+{
+  "video": "reels/2026-12-24.mp4",
+  "caption": "Anthropic stock closed at a record $157.05 on Christmas Eve, up 2.7% (The Motley Fool, Kalkine), winning back the 11% it lost in the two days after it joined the Nasdaq-100 on December 21.\nThe Motley Fool credits new Claude Opus 5.6 and Sonnet 5.6 models that improved without higher usage prices, and big customers rose to 11,900 from about 950 a year earlier. The catch: at about $2 trillion, buyers pay roughly 25 times its $81 billion sales pace (our math), and it posted a $567 million operating loss last quarter. Next: up to 303 million more shares can be sold from January 5.\n\nGet this week's five, free every Saturday → link in bio.\n\n#anthropic #anthropicstock #nasdaq100 #aistocks\n\nSources: The Motley Fool (Dec 24), Kalkine Media (Dec 24), BigGo Finance (Dec 24). Not investment advice.",
+  "posted": null,
+  "meta": {
+    "plan": "plans/daily/2026-12-24.json",
+    "id": "2026-12-24",
+    "kind": "daily",
+    "title": "Anthropic's round trip to a record",
+    "structure": "timeline (Friday's record, the two-day slide after the index entry, the comeback, the new record, what investors now pay, the loss, January 5)",
+    "hookFamily": "stake (nasdaq-100 funds own it: lost 11%, then a record)",
+    "hookFamilyMain": "stake",
+    "music": "lift",
+    "opening": "open.illustration",
+    "hookVoice": "Your fund's Anthropic lost 11%, then beat records.",
+    "hookCaption": "−11%, then a record.",
+    "hookScore": 100,
+    "scriptScore": 100,
+    "scenes": [
+      "open.illustration",
+      "stampList",
+      "counter",
+      "causeChain",
+      "timeline",
+      "compareBars",
+      "versus",
+      "counter",
+      "calendarCta",
+      "endCard"
+    ],
+    "illustrations": 1,
+    "portrait": false,
+    "endCard": "save",
+    "seconds": 51.933,
+    "timing": "narrated",
+    "timeline": [
+      {
+        "i": 0,
+        "type": "open.illustration",
+        "from": 0,
+        "to": 3.833,
+        "voice": "Your fund's Anthropic lost 11%, then beat records.",
+        "caption": "−11%, then a record."
+      },
+      {
+        "i": 1,
+        "type": "stampList",
+        "from": 3.833,
+        "to": 6.233,
+        "voice": "Nasdaq-100 funds own it.",
+        "caption": "In the index since Monday."
+      },
+      {
+        "i": 2,
+        "type": "counter",
+        "from": 6.233,
+        "to": 12.833,
+        "voice": "On Christmas Eve it closed at a record $157.05, above last Friday's peak.",
+        "caption": "A record close, up 2.7%."
+      },
+      {
+        "i": 3,
+        "type": "causeChain",
+        "from": 12.833,
+        "to": 17.9,
+        "voice": "It rose after new Claude models got better without higher prices, the Fool says.",
+        "caption": "Better models, same prices."
+      },
+      {
+        "i": 4,
+        "type": "timeline",
+        "from": 17.9,
+        "to": 22.3,
+        "voice": "That undid an 11% slide from its first two days in the index.",
+        "caption": "The slide, fully undone."
+      },
+      {
+        "i": 5,
+        "type": "compareBars",
+        "from": 22.3,
+        "to": 28.4,
+        "voice": "Its biggest customers rose to 11,900, from 950 a year ago.",
+        "caption": "Big customers: 12x in a year."
+      },
+      {
+        "i": 6,
+        "type": "versus",
+        "from": 28.4,
+        "to": 33.933,
+        "voice": "Still, at $2 trillion, buyers pay about 25 times its yearly sales pace.",
+        "caption": "Paying 25x its sales pace."
+      },
+      {
+        "i": 7,
+        "type": "counter",
+        "from": 33.933,
+        "to": 40,
+        "voice": "It also posted a loss of $567 million running the business last quarter.",
+        "caption": "Still losing money."
+      },
+      {
+        "i": 8,
+        "type": "calendarCta",
+        "from": 40,
+        "to": 45.933,
+        "voice": "Anthropic's next test: January 5, when up to 303 million shares unlock.",
+        "caption": "The record's test: January 5."
+      },
+      {
+        "i": 9,
+        "type": "endCard",
+        "from": 45.933,
+        "to": 51.933,
+        "voice": "Save this one. All five numbers, free every Saturday.",
+        "caption": ""
+      }
+    ],
+    "narrator": "af_bella",
+    "drawingStyle": "riso",
+    "account": "@fivebeforemonday",
+    "palette": "broadsheet",
+    "openingLayout": "stack",
+    "firstFrameFix": true,
+    "blocks": {
+      "lead": true,
+      "leadNumbers": [
+        "$155.07",
+        "$157.05",
+        "150",
+        "157.05",
+        "2.7%"
+      ],
+      "loops": [
+        7
+      ],
+      "loop1": false,
+      "loop2": true,
+      "saveCard": true
+    },
+    "ab": null,
+    "trial": null
+  }
+}
