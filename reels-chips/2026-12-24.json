@@ -1,0 +1,151 @@
+{
+  "video": "reels-chips/2026-12-24.mp4",
+  "caption": "Nvidia stock rose only 0.72% to $141.83 on Christmas Eve after The New York Times reported SpaceX may buy about $250 billion of Nvidia chips in 2027, about a third of Nvidia's expected sales and enough to make SpaceX its biggest customer.\nThe catch: the figure rests on one unnamed source, neither company confirmed it, and SpaceX's filings show $25.6 billion committed for 2027. Chip stocks fell 0.9% after Trump told NBC he will sign the China export bill. Markets reopen Monday, December 28.\n\nGet this week's five, free every Saturday → link in bio.\n\n#semiconductors #nvda #nvidia #spacex #chipstocks\n\nSources: The Motley Fool (Dec 24), The New York Times via Latin Times (Dec 23), The Company Chronicle (Dec 23), AI Stock Wire (Dec 23), FinanceFeeds (Dec 24), Yahoo Finance citing NBC News (Dec 24), Seoul Economic Daily (Dec 24). Not investment advice.",
+  "posted": null,
+  "meta": {
+    "plan": "plans/chips/2026-12-24.json",
+    "id": "chips-2026-12-24",
+    "kind": "daily",
+    "title": "SpaceX's $250B Nvidia report",
+    "structure": "single number ($250B: what it is, how big for Nvidia, why the stock rose, what SpaceX already runs, what is signed, the unconfirmed source, the chip bill, Monday)",
+    "hookFamily": "belief break (a $250 billion order; nvidia rose only 0.7%)",
+    "hookFamilyMain": "belief",
+    "music": "lift",
+    "opening": "open.cashRain",
+    "hookVoice": "SpaceX may spend $250 billion on Nvidia.",
+    "hookCaption": "$250B of Nvidia chips?",
+    "hookScore": 62.6,
+    "scriptScore": 100,
+    "scenes": [
+      "open.cashRain",
+      "counter",
+      "donut",
+      "causeChain",
+      "counter",
+      "compareBars",
+      "stampList",
+      "versus",
+      "illustration",
+      "calendarCta",
+      "endCard"
+    ],
+    "illustrations": 1,
+    "portrait": false,
+    "endCard": "save",
+    "seconds": 55.433,
+    "timing": "narrated",
+    "timeline": [
+      {
+        "i": 0,
+        "type": "open.cashRain",
+        "from": 0,
+        "to": 3.8,
+        "voice": "SpaceX may spend $250 billion on Nvidia.",
+        "caption": "$250B of Nvidia chips?"
+      },
+      {
+        "i": 1,
+        "type": "counter",
+        "from": 3.8,
+        "to": 7.133,
+        "voice": "Yet Nvidia rose only 0.7%.",
+        "caption": "Nvidia rose only 0.7%"
+      },
+      {
+        "i": 2,
+        "type": "donut",
+        "from": 7.133,
+        "to": 12.233,
+        "voice": "The New York Times says that's a third of Nvidia's expected 2027 sales.",
+        "caption": "A third of Nvidia's sales"
+      },
+      {
+        "i": 3,
+        "type": "causeChain",
+        "from": 12.233,
+        "to": 16.933,
+        "voice": "It rose because the report makes SpaceX Nvidia's biggest customer next year.",
+        "caption": "Why it rose: a top buyer"
+      },
+      {
+        "i": 4,
+        "type": "counter",
+        "from": 16.933,
+        "to": 22.967,
+        "voice": "SpaceX's AI unit already runs about 2 million Nvidia processors, the Times reports.",
+        "caption": "Already running 2 million"
+      },
+      {
+        "i": 5,
+        "type": "compareBars",
+        "from": 22.967,
+        "to": 29.2,
+        "voice": "But SpaceX has committed only $25.6 billion for 2027, about a tenth.",
+        "caption": "Signed so far: a tenth"
+      },
+      {
+        "i": 6,
+        "type": "stampList",
+        "from": 29.2,
+        "to": 33.667,
+        "voice": "The figure rests on one unnamed source, and neither company has confirmed it.",
+        "caption": "One source, no confirmation"
+      },
+      {
+        "i": 7,
+        "type": "versus",
+        "from": 33.667,
+        "to": 39.233,
+        "voice": "Chip stocks fell 0.9% from Wednesday after Trump said he'll sign the export bill.",
+        "caption": "Chips fell as Trump will sign"
+      },
+      {
+        "i": 8,
+        "type": "illustration",
+        "from": 39.233,
+        "to": 43.233,
+        "voice": "He told NBC the bill can cause problems, but he'll sign it.",
+        "caption": "The bill: \"lots of problems\""
+      },
+      {
+        "i": 9,
+        "type": "calendarCta",
+        "from": 43.233,
+        "to": 49.433,
+        "voice": "Markets reopen Monday, December 28, with the $250 billion still unconfirmed.",
+        "caption": "Next: Monday's first test"
+      },
+      {
+        "i": 10,
+        "type": "endCard",
+        "from": 49.433,
+        "to": 55.433,
+        "voice": "Save this one. All five numbers, free every Saturday.",
+        "caption": ""
+      }
+    ],
+    "narrator": "bf_emma",
+    "drawingStyle": "riso",
+    "account": "@5beforemonday",
+    "palette": "broadsheet",
+    "openingLayout": null,
+    "firstFrameFix": true,
+    "blocks": {
+      "lead": true,
+      "leadNumbers": [
+        "$450b",
+        "$700b",
+        "250",
+        "450"
+      ],
+      "loops": [
+        6
+      ],
+      "loop1": false,
+      "loop2": true,
+      "saveCard": true
+    },
+    "ab": null,
+    "trial": null
+  }
+}
