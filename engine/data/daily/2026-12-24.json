@@ -1,0 +1,19 @@
+{
+  "date": "2026-12-24",
+  "lead": "Anthropic rose 2.7% to a record close of $157.05 in the Christmas Eve half day, back above $2 trillion and fully undoing the 11% slide of its first two Nasdaq-100 days, as investors credited new Claude models that improved without higher prices.",
+  "ticker": "ANT",
+  "move": "+2.7%",
+  "why": [
+    "New Claude Opus 5.6 and Sonnet 5.6 models offer improved capabilities without higher usage prices, The Motley Fool says; Opus 5.6 scored 3 points above the previous leader on Artificial Analysis's index (BigGo Finance).",
+    "A continued rebound after the index-entry sell-off (-4.2% Monday, -7.2% Tuesday, +10.9% Wednesday), with analyst Buy ratings from Jefferies, Citi, BofA and StoneX (BigGo Finance, Kiplinger).",
+    "Growth: more than 11,900 customers spent at least $100,000 a year as of September, up from roughly 950 a year earlier; annualized revenue run rate about $81 billion in October (Motley Fool).",
+    "Caveats: a $567 million Q3 operating loss, about 25 times its sales pace at $2.04 trillion (our math), volume ~54% below average in the holiday session, and up to 303 million shares eligible for sale on Jan 5, 2027 (Motley Fool, Kalkine)."
+  ],
+  "sources": [
+    {"url": "https://www.fool.com/coverage/stock-market-today/2026/12/24/stock-market-today-dec-24-anthropic-stock-hits-record-high-putting-its-usd2-trillion-valuation-in-focus/", "title": "Stock Market Today, Dec. 24: Anthropic Stock Hits Record High, Putting Its $2 Trillion Valuation in Focus", "published": "Dec 24, 2026"},
+    {"url": "https://kalkine.com/news/general-news/ai-stocks-rise-on-christmas-eve-anthropic-nasdaqant-and-nvidia-nasdaqnvda-close-higher", "title": "AI Stocks Rise on Christmas Eve: Anthropic (NASDAQ:ANT) and Nvidia (NASDAQ:NVDA) Close Higher", "published": "Dec 24, 2026"},
+    {"url": "https://finance.biggo.com/news/198736fa-e6bc-4701-b3c4-bf5c118359d8", "title": "Anthropic Pushes AI Stock to Record $2 Trillion Market Value as Wall Street Sees More Upside", "published": "Dec 24, 2026"},
+    {"url": "https://www.kiplinger.com/investing/stocks/s-and-p-500-takes-off-on-a-christmas-eve-flight-stock-market-today", "title": "S&P 500 Takes Off on a Christmas Eve Flight: Stock Market Today", "published": "Dec 24, 2026"}
+  ],
+  "reel": "plans/daily/2026-12-24.json"
+}
