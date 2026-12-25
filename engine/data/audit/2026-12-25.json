@@ -1,0 +1,1066 @@
+{
+  "snapshot": {
+    "as_of": "2026-12-25",
+    "week_start": "2026-12-21",
+    "week_end": "2026-12-25",
+    "stocks": {
+      "NVDA": {
+        "name": "Nvidia",
+        "close": 141.83,
+        "close_date": "2026-12-24",
+        "prev_week_close": 141.22,
+        "week_pct": 0.43,
+        "day_pct": 0.72,
+        "month_pct": -8.72,
+        "high_52w": 239.24,
+        "high_52w_date": "2026-10-06",
+        "from_high_pct": -40.72,
+        "week_closes": [
+          [
+            "2026-12-21",
+            141.44
+          ],
+          [
+            "2026-12-22",
+            134.93
+          ],
+          [
+            "2026-12-23",
+            140.81
+          ],
+          [
+            "2026-12-24",
+            141.83
+          ]
+        ],
+        "shares": 24000000000,
+        "shares_date": "2026-12-07",
+        "market_cap": 3403920000000
+      },
+      "AAPL": {
+        "name": "Apple",
+        "close": 345.67,
+        "close_date": "2026-12-24",
+        "prev_week_close": 337.76,
+        "week_pct": 2.34,
+        "day_pct": 0.95,
+        "month_pct": -2.37,
+        "high_52w": 358.54,
+        "high_52w_date": "2026-11-27",
+        "from_high_pct": -3.59,
+        "week_closes": [
+          [
+            "2026-12-21",
+            342.01
+          ],
+          [
+            "2026-12-22",
+            341.54
+          ],
+          [
+            "2026-12-23",
+            342.43
+          ],
+          [
+            "2026-12-24",
+            345.67
+          ]
+        ],
+        "shares": 14532182000,
+        "shares_date": "2026-10-23",
+        "market_cap": 5023339351940
+      },
+      "MSFT": {
+        "name": "Microsoft",
+        "close": 466.63,
+        "close_date": "2026-12-24",
+        "prev_week_close": 452.15,
+        "week_pct": 3.2,
+        "day_pct": 1.4,
+        "month_pct": -5.95,
+        "high_52w": 555.8,
+        "high_52w_date": "2026-11-04",
+        "from_high_pct": -16.04,
+        "week_closes": [
+          [
+            "2026-12-21",
+            458.76
+          ],
+          [
+            "2026-12-22",
+            458.91
+          ],
+          [
+            "2026-12-23",
+            460.21
+          ],
+          [
+            "2026-12-24",
+            466.63
+          ]
+        ],
+        "shares": 7426194552,
+        "shares_date": "2026-10-22",
+        "market_cap": 3465285163800
+      },
+      "GOOGL": {
+        "name": "Alphabet",
+        "close": 292.91,
+        "close_date": "2026-12-24",
+        "prev_week_close": 282.49,
+        "week_pct": 3.69,
+        "day_pct": 1.21,
+        "month_pct": 4.97,
+        "high_52w": 402.62,
+        "high_52w_date": "2026-05-13",
+        "from_high_pct": -27.25,
+        "week_closes": [
+          [
+            "2026-12-21",
+            290.16
+          ],
+          [
+            "2026-12-22",
+            289.92
+          ],
+          [
+            "2026-12-23",
+            289.42
+          ],
+          [
+            "2026-12-24",
+            292.91
+          ]
+        ]
+      },
+      "AMZN": {
+        "name": "Amazon",
+        "close": 274.21,
+        "close_date": "2026-12-24",
+        "prev_week_close": 264.38,
+        "week_pct": 3.72,
+        "day_pct": 0.35,
+        "month_pct": 8.69,
+        "high_52w": 284.02,
+        "high_52w_date": "2026-08-03",
+        "from_high_pct": -3.45,
+        "week_closes": [
+          [
+            "2026-12-21",
+            269.62
+          ],
+          [
+            "2026-12-22",
+            272.83
+          ],
+          [
+            "2026-12-23",
+            273.24
+          ],
+          [
+            "2026-12-24",
+            274.21
+          ]
+        ],
+        "shares": 10813138306,
+        "shares_date": "2026-10-21",
+        "market_cap": 2965070654888
+      },
+      "META": {
+        "name": "Meta",
+        "close": 736.89,
+        "close_date": "2026-12-24",
+        "prev_week_close": 712.46,
+        "week_pct": 3.43,
+        "day_pct": 0.91,
+        "month_pct": 24.93,
+        "high_52w": 777.59,
+        "high_52w_date": "2026-09-24",
+        "from_high_pct": -5.23,
+        "week_closes": [
+          [
+            "2026-12-21",
+            722.49
+          ],
+          [
+            "2026-12-22",
+            732.04
+          ],
+          [
+            "2026-12-23",
+            730.22
+          ],
+          [
+            "2026-12-24",
+            736.89
+          ]
+        ]
+      },
+      "AVGO": {
+        "name": "Broadcom",
+        "close": 398.38,
+        "close_date": "2026-12-24",
+        "prev_week_close": 391.05,
+        "week_pct": 1.87,
+        "day_pct": -0.32,
+        "month_pct": 32.32,
+        "high_52w": 481.57,
+        "high_52w_date": "2026-06-02",
+        "from_high_pct": -17.27,
+        "week_closes": [
+          [
+            "2026-12-21",
+            399.79
+          ],
+          [
+            "2026-12-22",
+            388.94
+          ],
+          [
+            "2026-12-23",
+            399.65
+          ],
+          [
+            "2026-12-24",
+            398.38
+          ]
+        ],
+        "shares": 4783976303,
+        "shares_date": "2026-11-27",
+        "market_cap": 1905840479589
+      },
+      "TSLA": {
+        "name": "Tesla",
+        "close": 393.52,
+        "close_date": "2026-12-24",
+        "prev_week_close": 393.33,
+        "week_pct": 0.05,
+        "day_pct": -0.13,
+        "month_pct": 2.3,
+        "high_52w": 475.19,
+        "high_52w_date": "2025-12-26",
+        "from_high_pct": -17.19,
+        "week_closes": [
+          [
+            "2026-12-21",
+            391.54
+          ],
+          [
+            "2026-12-22",
+            392.16
+          ],
+          [
+            "2026-12-23",
+            394.02
+          ],
+          [
+            "2026-12-24",
+            393.52
+          ]
+        ],
+        "shares": 3952757946,
+        "shares_date": "2026-10-15",
+        "market_cap": 1555489306910
+      }
+    },
+    "indices": {
+      "^NDX": {
+        "name": "Nasdaq-100",
+        "close": 28003.51,
+        "close_date": "2026-12-24",
+        "prev_week_close": 27826.76,
+        "week_pct": 0.64,
+        "day_pct": 0.5,
+        "month_pct": 6.83,
+        "high_52w": 31224.47,
+        "high_52w_date": "2026-10-06",
+        "from_high_pct": -10.32,
+        "week_closes": [
+          [
+            "2026-12-21",
+            27897.92
+          ],
+          [
+            "2026-12-22",
+            27528.26
+          ],
+          [
+            "2026-12-23",
+            27865.04
+          ],
+          [
+            "2026-12-24",
+            28003.51
+          ]
+        ]
+      },
+      "^GSPC": {
+        "name": "S&P 500",
+        "close": 7430.93,
+        "close_date": "2026-12-24",
+        "prev_week_close": 7301.33,
+        "week_pct": 1.78,
+        "day_pct": 0.71,
+        "month_pct": 3.19,
+        "high_52w": 7818.93,
+        "high_52w_date": "2026-10-06",
+        "from_high_pct": -4.96,
+        "week_closes": [
+          [
+            "2026-12-21",
+            7349.16
+          ],
+          [
+            "2026-12-22",
+            7318.07
+          ],
+          [
+            "2026-12-23",
+            7378.44
+          ],
+          [
+            "2026-12-24",
+            7430.93
+          ]
+        ]
+      },
+      "^SOX": {
+        "name": "Chip index (SOX)",
+        "close": 9743.25,
+        "close_date": "2026-12-24",
+        "prev_week_close": 10194.41,
+        "week_pct": -4.43,
+        "day_pct": -0.9,
+        "month_pct": 10.31,
+        "high_52w": 14634.72,
+        "high_52w_date": "2026-06-22",
+        "from_high_pct": -33.42,
+        "week_closes": [
+          [
+            "2026-12-21",
+            10125.62
+          ],
+          [
+            "2026-12-22",
+            9662.64
+          ],
+          [
+            "2026-12-23",
+            9831.27
+          ],
+          [
+            "2026-12-24",
+            9743.25
+          ]
+        ]
+      }
+    },
+    "sources": [
+      "Yahoo Finance",
+      "SEC EDGAR (shares outstanding)"
+    ]
+  },
+  "research_dropped": [],
+  "evidence": [
+    {
+      "id": "E1",
+      "tag": "STORY",
+      "date": null,
+      "text": "Nvidia fell 4.6% on Tuesday, Dec. 22, to close at $134.93 after the House passed the Export Controls Modernization Act 331-0 on Monday, sending sweeping China chip export curbs to President Trump.",
+      "sources": [
+        {
+          "url": "https://www.ibtimes.com.au/nvidia-shares-chip-export-bill-governance-concerns-1881672",
+          "title": "Nvidia Stock Edges Higher After 4.6% Plunge as Chip Export Bill, S&P Credit Watch and Governance Fears Linger",
+          "cited_text": "Nvidia fell 4.60% on Tuesday to close at $134.93.",
+          "outlet": "ibtimes.com.au",
+          "page_age": "Dec 23, 2026",
+          "verified": true
+        },
+        {
+          "url": "https://www.ibtimes.co.uk/trump-warns-china-chip-export-bill-trade-war-1840623",
+          "title": "Trump Warns of 'Trade War, and Worse' in 2am Text After NVIDIA Falls 4.6% and House Backs Chip Curbs 331-0",
+          "cited_text": "It passed the House 331-0 on Monday, 21 December, after winning unanimous approval in the Senate over the weekend",
+          "outlet": "ibtimes.co.uk",
+          "page_age": "Dec 23, 2026",
+          "verified": true
+        }
+      ]
+    },
+    {
+      "id": "E2",
+      "tag": "CAUSE",
+      "date": null,
+      "text": "The selloff hit the whole chip group on Tuesday: AMD dropped 5.8%, Broadcom lost 2.7% and a broader chip index fell 4.6%, ending a four-session rally.",
+      "sources": [
+        {
+          "url": "https://www.ibtimes.co.uk/trump-warns-china-chip-export-bill-trade-war-1840623",
+          "title": "Trump Warns of 'Trade War, and Worse' in 2am Text After NVIDIA Falls 4.6% and House Backs Chip Curbs 331-0",
+          "cited_text": "On Tuesday, NVIDIA fell 4.6%, Advanced Micro Devices dropped 5.8% and Broadcom lost 2.7%.",
+          "outlet": "ibtimes.co.uk",
+          "page_age": "Dec 23, 2026",
+          "verified": true
+        },
+        {
+          "url": "https://www.ibtimes.co.uk/trump-warns-china-chip-export-bill-trade-war-1840623",
+          "title": "Trump Warns of 'Trade War, and Worse' in 2am Text After NVIDIA Falls 4.6% and House Backs Chip Curbs 331-0",
+          "cited_text": "A broader index of chip stocks fell 4.6%, ending a four-session rally.",
+          "outlet": "ibtimes.co.uk",
+          "page_age": "Dec 23, 2026",
+          "verified": true
+        }
+      ]
+    },
+    {
+      "id": "E3",
+      "tag": "CAUSE",
+      "date": null,
+      "text": "The bill caps sales of any given AI chip to China at 50% of sales to US companies, which The Motley Fool says effectively shuts out the China-only chips that lifted Nvidia's China sales 42% this year.",
+      "sources": [
+        {
+          "url": "https://www.fool.com/investing/2026/12/22/why-nvidia-stock-dropped-on-tuesday/",
+          "title": "Why Nvidia Stock Dropped on Tuesday",
+          "cited_text": "The ECMA, however, includes a provision limiting sales of any given AI chip to China to no more than 50% of sales to U.S.",
+          "outlet": "fool.com",
+          "page_age": "Dec 22, 2026",
+          "verified": true
+        },
+        {
+          "url": "https://www.fool.com/investing/2026/12/22/why-nvidia-stock-dropped-on-tuesday/",
+          "title": "Why Nvidia Stock Dropped on Tuesday",
+          "cited_text": "Year to date in 2026, you see, sales from Nvidia into China are up 42%",
+          "outlet": "fool.com",
+          "page_age": "Dec 22, 2026",
+          "verified": true
+        }
+      ]
+    },
+    {
+      "id": "E4",
+      "tag": "NUMBER",
+      "date": null,
+      "text": "Customers in China and Hong Kong brought Nvidia $11.05B in revenue in the quarter that ended in October, 9.5% of its total.",
+      "sources": [
+        {
+          "url": "https://stockanalysis.com/news/chip-stocks-fall-house-export-bill/",
+          "title": "Nvidia falls 4.7% premarket and AMD drops 4.8% as House sends chip export curbs to Trump",
+          "cited_text": "Customers based in China and Hong Kong brought Nvidia $11.05B in revenue in the quarter that ended in October, or 9.5% of its total.",
+          "outlet": "stockanalysis.com",
+          "page_age": "Dec 22, 2026",
+          "verified": true
+        }
+      ]
+    },
+    {
+      "id": "E5",
+      "tag": "CONTEXT",
+      "date": null,
+      "text": "The bill creates two tiers: \"restricted\" chips such as Nvidia's Blackwell, which can't be licensed to companies in China, and \"covered\" chips such as the older H200, which can be licensed with 15 days' notice to Congress.",
+      "sources": [
+        {
+          "url": "https://abcnews.com/Politics/trump-hell-sign-chip-export-control-bill-congress/story?id=139175009",
+          "title": "Trump says he'll sign chip export control bill that Congress passed unanimously",
+          "cited_text": "\"restricted,\" which would include Nvidia's advanced Blackwell chips, and \"covered,\" which includes the older Nvidia H200 chips.",
+          "outlet": "abcnews.com",
+          "page_age": "Dec 24, 2026",
+          "verified": true
+        },
+        {
+          "url": "https://abcnews.com/Politics/trump-hell-sign-chip-export-control-bill-congress/story?id=139175009",
+          "title": "Trump says he'll sign chip export control bill that Congress passed unanimously",
+          "cited_text": "could issue licenses for covered chips with 15 days' notice to Congress",
+          "outlet": "abcnews.com",
+          "page_age": "Dec 24, 2026",
+          "verified": true
+        }
+      ]
+    },
+    {
+      "id": "E6",
+      "tag": "CAUSE",
+      "date": null,
+      "text": "The same day, S&P Global Ratings cut Nvidia's credit rating from AA to AA-, citing new disclosures about how the company is managed.",
+      "sources": [
+        {
+          "url": "https://stockanalysis.com/news/nvidia-credit-rating-cut-sp-aa-minus/",
+          "title": "S&P cuts Nvidia from AA to AA- over weak controls and export probes, warns another downgrade may follow",
+          "cited_text": "S&P Global Ratings cut Nvidia's credit rating from AA to AA- on Tuesday, saying new disclosures by Nvidia ( NVDA ) back up its concerns about how the chipmaker is managed.",
+          "outlet": "stockanalysis.com",
+          "page_age": "Dec 22, 2026",
+          "verified": true
+        }
+      ]
+    },
+    {
+      "id": "E7",
+      "tag": "BEAR",
+      "date": null,
+      "text": "S&P said Nvidia's reported material weaknesses in financial controls \"call into question the effectiveness of its control environment\", and federal and state authorities are investigating its export compliance.",
+      "sources": [
+        {
+          "url": "https://stockanalysis.com/news/nvidia-credit-rating-cut-sp-aa-minus/",
+          "title": "S&P cuts Nvidia from AA to AA- over weak controls and export probes, warns another downgrade may follow",
+          "cited_text": "\"call into question the effectiveness of its control environment.\"",
+          "outlet": "stockanalysis.com",
+          "page_age": "Dec 22, 2026",
+          "verified": true
+        },
+        {
+          "url": "https://stockanalysis.com/news/nvidia-credit-rating-cut-sp-aa-minus/",
+          "title": "S&P cuts Nvidia from AA to AA- over weak controls and export probes, warns another downgrade may follow",
+          "cited_text": "federal and state authorities are investigating its export compliance and management's conduct.",
+          "outlet": "stockanalysis.com",
+          "page_age": "Dec 22, 2026",
+          "verified": true
+        }
+      ]
+    },
+    {
+      "id": "E8",
+      "tag": "CAUSE",
+      "date": null,
+      "text": "In an early-Wednesday text to The Wall Street Journal, Trump wrote \"The chip market is crashing!\" and said the bill would \"likely cause a large-scale trade war, and worse,\" saying the US should only shield Blackwell and future elite chips.",
+      "sources": [
+        {
+          "url": "https://www.ajot.com/news/trump-says-well-see-when-asked-if-he-will-sign-ai-chips-export-control-bill",
+          "title": "Trump says 'we'll see' when asked if he will sign AI chips export control bill (Reuters)",
+          "cited_text": "\"The chip market is crashing!\" he wrote, adding that the legislation would \"likely cause a large-scale trade war, and worse.\"",
+          "outlet": "ajot.com",
+          "page_age": "Dec 23, 2026",
+          "verified": null
+        },
+        {
+          "url": "https://www.ajot.com/news/trump-says-well-see-when-asked-if-he-will-sign-ai-chips-export-control-bill",
+          "title": "Trump says 'we'll see' when asked if he will sign AI chips export control bill (Reuters)",
+          "cited_text": "Trump said the US should only be shielding Nvidia's Blackwell and future elite chips, while selling other chips to China.",
+          "outlet": "ajot.com",
+          "page_age": "Dec 23, 2026",
+          "verified": null
+        }
+      ]
+    },
+    {
+      "id": "E9",
+      "tag": "NUMBER",
+      "date": null,
+      "text": "Nvidia rebounded 3.6% to $139.83 on Wednesday afternoon, with Investing.com citing Trump's hesitation over the bill as the main catalyst.",
+      "sources": [
+        {
+          "url": "https://primexbt.com/news/nvidia-stock-rallies-3-6-as-trump-voices-reservations-on-chip-export-bill/",
+          "title": "Nvidia stock rallies 3.6% as Trump voices reservations on chip export bill",
+          "cited_text": "Nvidia shares climbed to $139.83 on Wednesday afternoon , a 3.6% gain",
+          "outlet": "primexbt.com",
+          "page_age": "Dec 23, 2026",
+          "verified": true
+        },
+        {
+          "url": "https://primexbt.com/news/nvidia-stock-rallies-3-6-as-trump-voices-reservations-on-chip-export-bill/",
+          "title": "Nvidia stock rallies 3.6% as Trump voices reservations on chip export bill",
+          "cited_text": "the primary catalyst was Trump's hesitation over the Export Controls Modernization Act of 2026",
+          "outlet": "primexbt.com",
+          "page_age": "Dec 23, 2026",
+          "verified": true
+        }
+      ]
+    },
+    {
+      "id": "E10",
+      "tag": "CAUSE",
+      "date": null,
+      "text": "On Christmas Eve Trump reversed course and told NBC News \"I think it's a bill that can cause lots of problems but I'm going to sign it\"; Nvidia was down about 0.7% after hours.",
+      "sources": [
+        {
+          "url": "https://finance.yahoo.com/markets/article/trump-says-he-will-sign-sweeping-ai-chips-export-bill-report-183342997.html",
+          "title": "Trump says he'll sign sweeping AI chips export bill: Report",
+          "cited_text": "\"I think it's a bill that can cause lots of problems but I'm going to sign it,\" Trump said to NBC News in a phone interview .",
+          "outlet": "finance.yahoo.com",
+          "page_age": "Dec 24, 2026",
+          "verified": true
+        },
+        {
+          "url": "https://finance.yahoo.com/markets/article/trump-says-he-will-sign-sweeping-ai-chips-export-bill-report-183342997.html",
+          "title": "Trump says he'll sign sweeping AI chips export bill: Report",
+          "cited_text": "Nvidia ( NVDA ) was down around 0.7% in post-market trading.",
+          "outlet": "finance.yahoo.com",
+          "page_age": "Dec 24, 2026",
+          "verified": true
+        }
+      ]
+    },
+    {
+      "id": "E11",
+      "tag": "NUMBER",
+      "date": null,
+      "text": "Nvidia closed the Christmas Eve half-day up 0.72% at $141.83.",
+      "sources": [
+        {
+          "url": "https://kalkine.com/news/general-news/ai-stocks-rise-on-christmas-eve-anthropic-nasdaqant-and-nvidia-nasdaqnvda-close-higher",
+          "title": "AI Stocks Rise on Christmas Eve: Anthropic (NASDAQ:ANT) and Nvidia (NASDAQ:NVDA) Close Higher",
+          "cited_text": "Nvidia (NASDAQ:NVDA) closed up 0.72% at $141.83",
+          "outlet": "kalkine.com",
+          "page_age": "Dec 24, 2026",
+          "verified": true
+        }
+      ]
+    },
+    {
+      "id": "E12",
+      "tag": "CONTEXT",
+      "date": null,
+      "text": "The US and China agreed on Dec. 23 to extend their trade truce for six months, to July 10, 2027; the Asia Society's Wendy Cutler warned tensions could still escalate \"as Congress asserts itself on China-related issues.\"",
+      "sources": [
+        {
+          "url": "https://www.bnnbloomberg.ca/business/international/2026/12/23/trump-administration-says-the-us-and-china-have-agreed-to-extend-their-trade-truce-for-6-months/",
+          "title": "Trump administration says the US and China have agreed to extend their trade truce for 6 months (AP)",
+          "cited_text": "The truce, which will last until July 10, 2027",
+          "outlet": "bnnbloomberg.ca",
+          "page_age": "Dec 23, 2026",
+          "verified": true
+        },
+        {
+          "url": "https://www.bnnbloomberg.ca/business/international/2026/12/23/trump-administration-says-the-us-and-china-have-agreed-to-extend-their-trade-truce-for-6-months/",
+          "title": "Trump administration says the US and China have agreed to extend their trade truce for 6 months (AP)",
+          "cited_text": "particularly as Congress asserts itself on China-related issues on a bipartisan basis",
+          "outlet": "bnnbloomberg.ca",
+          "page_age": "Dec 23, 2026",
+          "verified": true
+        }
+      ]
+    },
+    {
+      "id": "E13",
+      "tag": "BULL",
+      "date": null,
+      "text": "UBS reiterated its Buy rating on Nvidia, arguing estimate cuts have largely run their course; Tigress Financial kept Strong Buy but cut its target to $360 from $425.",
+      "sources": [
+        {
+          "url": "https://primexbt.com/news/nvidia-stock-rallies-3-6-as-trump-voices-reservations-on-chip-export-bill/",
+          "title": "Nvidia stock rallies 3.6% as Trump voices reservations on chip export bill",
+          "cited_text": "UBS reiterated its Buy rating , arguing that estimate cuts have largely run their course",
+          "outlet": "primexbt.com",
+          "page_age": "Dec 23, 2026",
+          "verified": true
+        },
+        {
+          "url": "https://primexbt.com/news/nvidia-stock-rallies-3-6-as-trump-voices-reservations-on-chip-export-bill/",
+          "title": "Nvidia stock rallies 3.6% as Trump voices reservations on chip export bill",
+          "cited_text": "Tigress Financial kept its Strong Buy rating but trimmed its price target to $360 from $425",
+          "outlet": "primexbt.com",
+          "page_age": "Dec 23, 2026",
+          "verified": true
+        }
+      ]
+    },
+    {
+      "id": "E14",
+      "tag": "BULL",
+      "date": null,
+      "text": "Reports this week said SpaceX plans about $250 billion of Nvidia chip purchases next year.",
+      "sources": [
+        {
+          "url": "https://primexbt.com/news/nvidia-stock-rallies-3-6-as-trump-voices-reservations-on-chip-export-bill/",
+          "title": "Nvidia stock rallies 3.6% as Trump voices reservations on chip export bill",
+          "cited_text": "Reports also emerged that SpaceX is planning approximately $250 billion in Nvidia chip purchases next year",
+          "outlet": "primexbt.com",
+          "page_age": "Dec 23, 2026",
+          "verified": true
+        }
+      ]
+    },
+    {
+      "id": "E15",
+      "tag": "BULL",
+      "date": null,
+      "text": "According to 65 analysts polled by S&P Global, Nvidia has a consensus Buy rating and an average price target of $231.21.",
+      "sources": [
+        {
+          "url": "https://www.ibtimes.com.au/nvidia-shares-chip-export-bill-governance-concerns-1881672",
+          "title": "Nvidia Stock Edges Higher After 4.6% Plunge as Chip Export Bill, S&P Credit Watch and Governance Fears Linger",
+          "cited_text": "According to 65 analysts polled by S&P Global, Nvidia has a consensus \"Buy\" rating and an average price target of $231.21",
+          "outlet": "ibtimes.com.au",
+          "page_age": "Dec 23, 2026",
+          "verified": true
+        }
+      ]
+    },
+    {
+      "id": "E16",
+      "tag": "BEAR",
+      "date": null,
+      "text": "Nvidia remained 44.4% below its 52-week high of $243.37 and down 27.4% for the year as of Tuesday.",
+      "sources": [
+        {
+          "url": "https://unusualwhales.com/news/nvidia-falls-as-congress-sends-chip-export-controls-to-trump-2026-12-22",
+          "title": "Nvidia falls 4.3% as Congress sends chip export controls to Trump",
+          "cited_text": "remains down 27.4% for the year and 44.4% below its 52-week high of $243.37",
+          "outlet": "unusualwhales.com",
+          "page_age": "Dec 22, 2026",
+          "verified": true
+        }
+      ]
+    },
+    {
+      "id": "E17",
+      "tag": "CONTEXT",
+      "date": null,
+      "text": "Broadcom fell 4% to $383.26 on Tuesday morning, while Morningstar's Dave Sekera called it a top 2027 pick; Broadcom guides Q1 FY2027 revenue of about $38.7 billion, including $26 billion of AI chip revenue.",
+      "sources": [
+        {
+          "url": "https://247wallst.com/investing/2026/12/22/the-next-big-wave-of-ai-chips-says-morningstars-dave-sekera-about-broadcom-the-stock-just-fell-4-as-china-chip-curbs-hit-semiconductors/",
+          "title": "'The Next Big Wave of AI Chips,' Says Morningstar's Dave Sekera About Broadcom. The Stock Just Fell 4% as China Chip Curbs Hit Semiconductors",
+          "cited_text": "Broadcom stock is at $383.26, down 4% in morning trading.",
+          "outlet": "247wallst.com",
+          "page_age": "Dec 22, 2026",
+          "verified": true
+        },
+        {
+          "url": "https://247wallst.com/investing/2026/12/22/the-next-big-wave-of-ai-chips-says-morningstars-dave-sekera-about-broadcom-the-stock-just-fell-4-as-china-chip-curbs-hit-semiconductors/",
+          "title": "'The Next Big Wave of AI Chips,' Says Morningstar's Dave Sekera About Broadcom. The Stock Just Fell 4% as China Chip Curbs Hit Semiconductors",
+          "cited_text": "Broadcom's guidance for Q1 FY2027 revenue of approximately $38.7 billion, including $26 billion in AI semiconductor revenue.",
+          "outlet": "247wallst.com",
+          "page_age": "Dec 22, 2026",
+          "verified": true
+        }
+      ]
+    },
+    {
+      "id": "E18",
+      "tag": "CONTEXT",
+      "date": null,
+      "text": "Anthropic fell nearly 12% intraday on Dec. 21, its first day in the Nasdaq-100, before closing down 4.2% at $148.50.",
+      "sources": [
+        {
+          "url": "https://cryptobriefing.com/anthropic-loses-250-billion-two-days/",
+          "title": "Anthropic sheds nearly $250 billion in worst two-day stretch since IPO",
+          "cited_text": "Shares fell nearly 12% intraday, hitting a low of $136.66, before closing down 4.2% at $148.50.",
+          "outlet": "cryptobriefing.com",
+          "page_age": "Dec 22, 2026",
+          "verified": true
+        }
+      ]
+    },
+    {
+      "id": "E19",
+      "tag": "CONTEXT",
+      "date": null,
+      "text": "Anthropic then jumped 10.92% to $152.91 on Wednesday as Jefferies reaffirmed it as its top pick and Dan Ives raised his target to $200.",
+      "sources": [
+        {
+          "url": "https://www.fool.com/coverage/stock-market-today/2026/12/23/stock-market-today-dec-23-anthropic-rises-on-bullish-sentiment-from-wall-street-analysts/",
+          "title": "Stock Market Today, Dec. 23: Anthropic Rises on Bullish Sentiment from Wall Street Analysts",
+          "cited_text": "closed at $152.91, up 10.92%",
+          "outlet": "fool.com",
+          "page_age": "Dec 23, 2026",
+          "verified": true
+        },
+        {
+          "url": "https://www.fool.com/coverage/stock-market-today/2026/12/23/stock-market-today-dec-23-anthropic-rises-on-bullish-sentiment-from-wall-street-analysts/",
+          "title": "Stock Market Today, Dec. 23: Anthropic Rises on Bullish Sentiment from Wall Street Analysts",
+          "cited_text": "Dan Ives of Yorkville Ives was more bullish, raising his target to $200",
+          "outlet": "fool.com",
+          "page_age": "Dec 23, 2026",
+          "verified": true
+        }
+      ]
+    },
+    {
+      "id": "E20",
+      "tag": "CONTEXT",
+      "date": null,
+      "text": "Anthropic rose 2.71% to a record close of $157.05 on Christmas Eve, about 62% above its November IPO and back above $2 trillion in value.",
+      "sources": [
+        {
+          "url": "https://www.fool.com/coverage/stock-market-today/2026/12/24/stock-market-today-dec-24-anthropic-stock-hits-record-high-putting-its-usd2-trillion-valuation-in-focus/",
+          "title": "Stock Market Today, Dec. 24: Anthropic Stock Hits Record High, Putting Its $2 Trillion Valuation in Focus",
+          "cited_text": "climbing 2.71% to $157.05 as renewed investor interest in artificial intelligence (AI) pushed shares to a record closing high",
+          "outlet": "fool.com",
+          "page_age": "Dec 24, 2026",
+          "verified": true
+        },
+        {
+          "url": "https://www.fool.com/coverage/stock-market-today/2026/12/24/stock-market-today-dec-24-anthropic-stock-hits-record-high-putting-its-usd2-trillion-valuation-in-focus/",
+          "title": "Stock Market Today, Dec. 24: Anthropic Stock Hits Record High, Putting Its $2 Trillion Valuation in Focus",
+          "cited_text": "has gained approximately 62% since going public in November, lifting its market valuation above $2 trillion",
+          "outlet": "fool.com",
+          "page_age": "Dec 24, 2026",
+          "verified": true
+        }
+      ]
+    },
+    {
+      "id": "E21",
+      "tag": "CONTEXT",
+      "date": null,
+      "text": "Alphabet rose 2.72% to $290.16 on Dec. 21, its fourth straight gain, after Google's Gemini Helium tied Anthropic's Claude Opus 5.5 on a benchmark at about 32% of the cost.",
+      "sources": [
+        {
+          "url": "https://247wallst.com/investing/2026/12/22/wall-street-is-piling-into-alphabet-stock-up-10-5-in-4-days-on-gemini-helium/",
+          "title": "Wall Street Is Piling Into Alphabet Stock: Up 10.5% in 4 Days on Gemini Helium",
+          "cited_text": "The stock rose 2.72% that day, its fourth straight gain.",
+          "outlet": "247wallst.com",
+          "page_age": "Dec 22, 2026",
+          "verified": true
+        },
+        {
+          "url": "https://247wallst.com/investing/2026/12/22/wall-street-is-piling-into-alphabet-stock-up-10-5-in-4-days-on-gemini-helium/",
+          "title": "Wall Street Is Piling Into Alphabet Stock: Up 10.5% in 4 Days on Gemini Helium",
+          "cited_text": "Helium cost $3.80 per task on that test, while Opus 5.5 cost $11.99, so Helium cost about 32% as much.",
+          "outlet": "247wallst.com",
+          "page_age": "Dec 22, 2026",
+          "verified": true
+        }
+      ]
+    },
+    {
+      "id": "E22",
+      "tag": "CONTEXT",
+      "date": null,
+      "text": "Microsoft rose nearly 1.5% on Monday and gained 1.40% to $466.63 on Christmas Eve; it is down 5.1% for 2026 and needs about a 5.4% gain to finish the year higher.",
+      "sources": [
+        {
+          "url": "https://www.zawya.com/en/capital-markets/wall-st-closes-higher-for-fourth-straight-day-as-alphabet-meta-climb-3086509",
+          "title": "Wall St closes higher for fourth straight day as Alphabet, Meta climb (Reuters)",
+          "cited_text": "with a nearly 1.5% rise in Microsoft offset by declines in semiconductors",
+          "outlet": "zawya.com",
+          "page_age": "Dec 21, 2026",
+          "verified": true
+        },
+        {
+          "url": "https://www.fool.com/coverage/stock-market-today/2026/12/24/stock-market-today-dec-24-anthropic-stock-hits-record-high-putting-its-usd2-trillion-valuation-in-focus/",
+          "title": "Stock Market Today, Dec. 24: Anthropic Stock Hits Record High, Putting Its $2 Trillion Valuation in Focus",
+          "cited_text": "Microsoft ( MSFT +1.40% ) rose 1.40% to $466.63",
+          "outlet": "fool.com",
+          "page_age": "Dec 24, 2026",
+          "verified": true
+        },
+        {
+          "url": "https://247wallst.com/investing/2026/12/23/microsoft-and-alphabet-have-6-trading-days-to-avoid-their-first-losing-year-since-2022/",
+          "title": "Microsoft and Alphabet Have 6 Trading Days to Avoid Their First Losing Year Since 2022",
+          "cited_text": "It is down 5.1% this year and needs about a 5.4% gain to close higher on Dec.",
+          "outlet": "247wallst.com",
+          "page_age": "Dec 23, 2026",
+          "verified": true
+        }
+      ]
+    },
+    {
+      "id": "E23",
+      "tag": "CONTEXT",
+      "date": null,
+      "text": "Vistra rose 6.5% on Monday after signing a nuclear development agreement with Amazon-backed X-Energy.",
+      "sources": [
+        {
+          "url": "https://www.zawya.com/en/capital-markets/wall-st-closes-higher-for-fourth-straight-day-as-alphabet-meta-climb-3086509",
+          "title": "Wall St closes higher for fourth straight day as Alphabet, Meta climb (Reuters)",
+          "cited_text": "Vistra ended 6.5% higher after the power producer signed a joint development agreement with Amazon-backed X-Energy to advance a proposed nuclear project.",
+          "outlet": "zawya.com",
+          "page_age": "Dec 21, 2026",
+          "verified": true
+        }
+      ]
+    },
+    {
+      "id": "E24",
+      "tag": "CONTEXT",
+      "date": null,
+      "text": "Apple's roughly 26% gain this year tops the Magnificent Seven, but Wall Street cut 23 fiscal 2027 earnings estimates in 30 days, mostly on rising memory chip prices.",
+      "sources": [
+        {
+          "url": "https://journalarta.com/en/2026/12/24/apples-26-gain-tops-magnificent-seven-as-memory-costs-drive-estimate-cuts/",
+          "title": "Apple's 26% Gain Tops Magnificent Seven as Memory Costs Drive Estimate Cuts",
+          "cited_text": "Apple's roughly 26% gain this year tops the Magnificent Seven",
+          "outlet": "journalarta.com",
+          "page_age": "Dec 23, 2026",
+          "verified": true
+        },
+        {
+          "url": "https://journalarta.com/en/2026/12/24/apples-26-gain-tops-magnificent-seven-as-memory-costs-drive-estimate-cuts/",
+          "title": "Apple's 26% Gain Tops Magnificent Seven as Memory Costs Drive Estimate Cuts",
+          "cited_text": "Over the past 30 days, Wall Street cut 23 estimates of Apple's fiscal 2027 earnings and raised eight, mostly because of rising memory chip prices.",
+          "outlet": "journalarta.com",
+          "page_age": "Dec 23, 2026",
+          "verified": true
+        }
+      ]
+    },
+    {
+      "id": "E25",
+      "tag": "CONTEXT",
+      "date": null,
+      "text": "Tesla registered 38,923 cars in Europe in November, up 71%, while BYD registered 42,275; Deutsche Bank forecasts 495,000 fourth-quarter deliveries.",
+      "sources": [
+        {
+          "url": "https://kalkine.com/news/consumer/what-surging-european-sales-reveal-about-tesla-nasdaqtsla-heading-into-delivery-season",
+          "title": "What Surging European Sales Reveal About Tesla Heading Into Delivery Season",
+          "cited_text": "Tesla registered 38,923 cars in Europe in November, up 71%, though BYD registered 42,275.",
+          "outlet": "kalkine.com",
+          "page_age": "Dec 23, 2026",
+          "verified": true
+        },
+        {
+          "url": "https://kalkine.com/news/consumer/what-surging-european-sales-reveal-about-tesla-nasdaqtsla-heading-into-delivery-season",
+          "title": "What Surging European Sales Reveal About Tesla Heading Into Delivery Season",
+          "cited_text": "Deutsche Bank forecasts 495,000 fourth-quarter deliveries",
+          "outlet": "kalkine.com",
+          "page_age": "Dec 23, 2026",
+          "verified": true
+        }
+      ]
+    },
+    {
+      "id": "E26",
+      "tag": "NUMBER",
+      "date": null,
+      "text": "On Christmas Eve the S&P 500 rose 0.7% to 7,430, up 1.8% for the holiday-shortened week, and the Nasdaq Composite rose 1.2% for the week to 25,187.",
+      "sources": [
+        {
+          "url": "https://www.kiplinger.com/investing/stocks/s-and-p-500-takes-off-on-a-christmas-eve-flight-stock-market-today",
+          "title": "S&P 500 Takes Off on a Christmas Eve Flight: Stock Market Today",
+          "cited_text": "The tech-heavy Nasdaq Composite was up 0.6% for the day and 1.2% for the holiday-shortened week to 25,187.",
+          "outlet": "kiplinger.com",
+          "page_age": "Dec 24, 2026",
+          "verified": true
+        },
+        {
+          "url": "https://www.kiplinger.com/investing/stocks/s-and-p-500-takes-off-on-a-christmas-eve-flight-stock-market-today",
+          "title": "S&P 500 Takes Off on a Christmas Eve Flight: Stock Market Today",
+          "cited_text": "And the broad-based S&P 500 rose 0.7% and 1.8%, respectively, to 7,430.",
+          "outlet": "kiplinger.com",
+          "page_age": "Dec 24, 2026",
+          "verified": true
+        }
+      ]
+    },
+    {
+      "id": "E27",
+      "tag": "CONTEXT",
+      "date": null,
+      "text": "Bianco Research's James Bianco noted the S&P 500 has clawed back more than half of its fall from a record 7,846 on Oct. 6 to 6,893 on Dec. 15.",
+      "sources": [
+        {
+          "url": "https://www.kiplinger.com/investing/stocks/s-and-p-500-takes-off-on-a-christmas-eve-flight-stock-market-today",
+          "title": "S&P 500 Takes Off on a Christmas Eve Flight: Stock Market Today",
+          "cited_text": "the S&P 500 has clawed back more than half of what it lost during its decline from an all-time high of 7,846 on October 6 to its near-term low of 6,893 on December 15",
+          "outlet": "kiplinger.com",
+          "page_age": "Dec 24, 2026",
+          "verified": true
+        }
+      ]
+    },
+    {
+      "id": "E28",
+      "tag": "CONTEXT",
+      "date": null,
+      "text": "November core PCE inflation rose to 3.4% year over year, its highest in three years, and markets priced roughly an 85% chance of another quarter-point Fed rate hike in January.",
+      "sources": [
+        {
+          "url": "https://www.kitco.com/news/article/2026-12-24/gold-looks-fed-minutes-jobless-claims-direction-holiday-shortened-week",
+          "title": "Gold looks to Fed minutes, jobless claims for direction in holiday-shortened week",
+          "cited_text": "November core PCE inflation accelerated to 3.4% year-over-year, its highest level in three years, while markets were pricing roughly an 85% chance of another quarter-point rate hike in January.",
+          "outlet": "kitco.com",
+          "page_age": "Dec 24, 2026",
+          "verified": true
+        }
+      ]
+    },
+    {
+      "id": "E29",
+      "tag": "EVENT",
+      "date": "2026-12-30",
+      "text": "The Fed releases minutes of its December 8-9 meeting on Wednesday afternoon; the Fed raised rates to 4.00%-4.25% in December.",
+      "sources": [
+        {
+          "url": "https://www.kitco.com/news/article/2026-12-24/gold-looks-fed-minutes-jobless-claims-direction-holiday-shortened-week",
+          "title": "Gold looks to Fed minutes, jobless claims for direction in holiday-shortened week",
+          "cited_text": "the Wednesday afternoon release of the FOMC minutes from the Federal Reserve's December 8-9 monetary policy meeting",
+          "outlet": "kitco.com",
+          "page_age": "Dec 24, 2026",
+          "verified": true
+        },
+        {
+          "url": "https://www.kitco.com/news/article/2026-12-24/gold-looks-fed-minutes-jobless-claims-direction-holiday-shortened-week",
+          "title": "Gold looks to Fed minutes, jobless claims for direction in holiday-shortened week",
+          "cited_text": "The Fed raised its benchmark interest rate to a range of 4.00% to 4.25% in December",
+          "outlet": "kitco.com",
+          "page_age": "Dec 24, 2026",
+          "verified": true
+        }
+      ]
+    },
+    {
+      "id": "E30",
+      "tag": "EVENT",
+      "date": "2026-12-31",
+      "text": "Weekly jobless claims are released Thursday; initial claims stood at 181,000 in the latest report.",
+      "sources": [
+        {
+          "url": "https://www.kitco.com/news/article/2026-12-24/gold-looks-fed-minutes-jobless-claims-direction-holiday-shortened-week",
+          "title": "Gold looks to Fed minutes, jobless claims for direction in holiday-shortened week",
+          "cited_text": "The week concludes Thursday with the release of weekly jobless claims.",
+          "outlet": "kitco.com",
+          "page_age": "Dec 24, 2026",
+          "verified": true
+        },
+        {
+          "url": "https://www.kitco.com/news/article/2026-12-24/gold-looks-fed-minutes-jobless-claims-direction-holiday-shortened-week",
+          "title": "Gold looks to Fed minutes, jobless claims for direction in holiday-shortened week",
+          "cited_text": "Initial claims stood at 181,000 in the latest report",
+          "outlet": "kitco.com",
+          "page_age": "Dec 24, 2026",
+          "verified": true
+        }
+      ]
+    },
+    {
+      "id": "E31",
+      "tag": "EVENT",
+      "date": "2027-01-01",
+      "text": "US markets are closed Friday for New Year's Day.",
+      "sources": [
+        {
+          "url": "https://www.kitco.com/news/article/2026-12-24/gold-looks-fed-minutes-jobless-claims-direction-holiday-shortened-week",
+          "title": "Gold looks to Fed minutes, jobless claims for direction in holiday-shortened week",
+          "cited_text": "markets will be closed Friday for New Year's Day",
+          "outlet": "kitco.com",
+          "page_age": "Dec 24, 2026",
+          "verified": true
+        }
+      ]
+    },
+    {
+      "id": "E32",
+      "tag": "EVENT",
+      "date": "2027-01-05",
+      "text": "Up to 303 million more Anthropic shares become eligible for sale on Jan. 5, 2027.",
+      "sources": [
+        {
+          "url": "https://kalkine.com/news/general-news/ai-stocks-rise-on-christmas-eve-anthropic-nasdaqant-and-nvidia-nasdaqnvda-close-higher",
+          "title": "AI Stocks Rise on Christmas Eve: Anthropic (NASDAQ:ANT) and Nvidia (NASDAQ:NVDA) Close Higher",
+          "cited_text": "Up to 303 million additional shares become eligible for sale on Jan.",
+          "outlet": "kalkine.com",
+          "page_age": "Dec 24, 2026",
+          "verified": true
+        }
+      ]
+    }
+  ],
+  "status": {
+    "issue": "2026-12-25",
+    "status": "failed",
+    "problems": [
+      "RuntimeError: Claude API error 401: {\"type\":\"error\",\"error\":{\"type\":\"authentication_error\",\"message\":\"invalid x-api-key\"},\"request_id\":\"req_011CiPFd4zMuz9DBAUjTtmNB\"}"
+    ],
+    "steps": [
+      "market data: 8 stocks, 3 indices",
+      "research (Claude Code): 32 statements kept, 51 quotes confirmed on the page, 0 dropped",
+      "API use: 0 in / 0 out tokens, 0 cached, 0 searches, about $0.00"
+    ],
+    "usage": {
+      "input": 0,
+      "output": 0,
+      "cache_read": 0,
+      "cache_write": 0,
+      "searches": 0,
+      "est_cost_usd": 0.0
+    }
+  }
+}
