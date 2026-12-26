@@ -1,6 +1,6 @@
 {
   "snapshot": {
-    "as_of": "2026-12-25",
+    "as_of": "2026-12-26",
     "week_start": "2026-12-21",
     "week_end": "2026-12-25",
     "stocks": {
@@ -526,7 +526,7 @@
           "cited_text": "\"The chip market is crashing!\" he wrote, adding that the legislation would \"likely cause a large-scale trade war, and worse.\"",
           "outlet": "ajot.com",
           "page_age": "Dec 23, 2026",
-          "verified": null
+          "verified": true
         },
         {
           "url": "https://www.ajot.com/news/trump-says-well-see-when-asked-if-he-will-sign-ai-chips-export-control-bill",
@@ -534,7 +534,7 @@
           "cited_text": "Trump said the US should only be shielding Nvidia's Blackwell and future elite chips, while selling other chips to China.",
           "outlet": "ajot.com",
           "page_age": "Dec 23, 2026",
-          "verified": null
+          "verified": true
         }
       ]
     },
@@ -1047,11 +1047,11 @@
     "issue": "2026-12-25",
     "status": "failed",
     "problems": [
-      "RuntimeError: Claude API error 401: {\"type\":\"error\",\"error\":{\"type\":\"authentication_error\",\"message\":\"invalid x-api-key\"},\"request_id\":\"req_011CiPFd4zMuz9DBAUjTtmNB\"}"
+      "RuntimeError: Claude API error 401: {\"type\":\"error\",\"error\":{\"type\":\"authentication_error\",\"message\":\"invalid x-api-key\"},\"request_id\":\"req_011CiQ8vNiNzUZM9wiWtrKhj\"}"
     ],
     "steps": [
       "market data: 8 stocks, 3 indices",
-      "research (Claude Code): 32 statements kept, 51 quotes confirmed on the page, 0 dropped",
+      "research (Claude Code): 32 statements kept, 53 quotes confirmed on the page, 0 dropped",
       "API use: 0 in / 0 out tokens, 0 cached, 0 searches, about $0.00"
     ],
     "usage": {
