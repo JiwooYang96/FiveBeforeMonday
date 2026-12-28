@@ -1,0 +1,132 @@
+{
+  "video": "reels/2026-12-28.mp4",
+  "caption": "Oracle stock fell Monday after a report that OpenAI, its biggest customer, missed its own targets.\nThe Financial Times reported OpenAI missed internal fourth-quarter targets and burned $13.5 billion in cash in a quarter. OpenAI is roughly half of Oracle's $638 billion backlog of signed sales (Benzinga), so Oracle was down 2.5% by the afternoon. Now Oracle needs to close above $137.30 on Thursday to avoid a fifth straight losing quarter, its longest streak since its 1986 IPO.\n\nGet this week's five, free every Saturday → link in bio.\n\n#oracle #oraclestock #openai #aistocks #cloudcomputing\n\nSources: Benzinga (Dec 28), Financial Times via Benzinga and StockAnalysis (Dec 28), Investing.com (Dec 28), GuruFocus (Dec 28). Not investment advice.",
+  "posted": null,
+  "meta": {
+    "plan": "plans/daily/2026-12-28.json",
+    "id": "2026-12-28",
+    "kind": "daily",
+    "title": "Oracle's $300B customer stumbles",
+    "structure": "countdown (the drop, the report, the cash burn, why Oracle feels it, the rebound it dented, the record streak, Thursday's deadline)",
+    "hookFamily": "number + stake (its $300 billion client failed its targets)",
+    "hookFamilyMain": "number",
+    "music": "tense",
+    "opening": "open.illustration",
+    "hookVoice": "Oracle's $300 billion client failed its targets.",
+    "hookCaption": "Its $300B client stumbled.",
+    "hookScore": 66.19999999999999,
+    "scriptScore": 100,
+    "scenes": [
+      "open.illustration",
+      "counter",
+      "headline",
+      "counter",
+      "causeChain",
+      "counter",
+      "stampList",
+      "calendarCta",
+      "endCard"
+    ],
+    "illustrations": 1,
+    "portrait": false,
+    "endCard": "save",
+    "seconds": 51.267,
+    "timing": "narrated",
+    "timeline": [
+      {
+        "i": 0,
+        "type": "open.illustration",
+        "from": 0,
+        "to": 3.8,
+        "voice": "Oracle's $300 billion client failed its targets.",
+        "caption": "Its $300B client stumbled."
+      },
+      {
+        "i": 1,
+        "type": "counter",
+        "from": 3.8,
+        "to": 9.367,
+        "voice": "By Monday afternoon Oracle was down 2.5%, the worst of the biggest stocks.",
+        "caption": "Biggest drop among giants."
+      },
+      {
+        "i": 2,
+        "type": "headline",
+        "from": 9.367,
+        "to": 14.9,
+        "voice": "It fell because the Financial Times reports OpenAI missed its own targets this quarter.",
+        "caption": "OpenAI missed its own goals."
+      },
+      {
+        "i": 3,
+        "type": "counter",
+        "from": 14.9,
+        "to": 21.133,
+        "voice": "OpenAI burned $13.5 billion that quarter, more than Anthropic's lifetime losses.",
+        "caption": "Cash burned in one quarter."
+      },
+      {
+        "i": 4,
+        "type": "causeChain",
+        "from": 21.133,
+        "to": 27.733,
+        "voice": "That hits Oracle: OpenAI is about half of its $638 billion in signed future sales.",
+        "caption": "Half of Oracle's backlog."
+      },
+      {
+        "i": 5,
+        "type": "counter",
+        "from": 27.733,
+        "to": 33.433,
+        "voice": "Still, even after today, Oracle sits 23% above its December 7 close.",
+        "caption": "A rebound, dented."
+      },
+      {
+        "i": 6,
+        "type": "stampList",
+        "from": 33.433,
+        "to": 38.9,
+        "voice": "Oracle now nears five straight losing quarters, its longest streak as a public company.",
+        "caption": "Five losing quarters?"
+      },
+      {
+        "i": 7,
+        "type": "calendarCta",
+        "from": 38.9,
+        "to": 45.267,
+        "voice": "To dodge that record, Oracle must close above $137.30 Thursday.",
+        "caption": "Oracle's deadline: Thursday."
+      },
+      {
+        "i": 8,
+        "type": "endCard",
+        "from": 45.267,
+        "to": 51.267,
+        "voice": "Save this one. All five numbers, free every Saturday.",
+        "caption": ""
+      }
+    ],
+    "narrator": "af_heart",
+    "drawingStyle": "hatch",
+    "account": "@fivebeforemonday",
+    "palette": "broadsheet",
+    "openingLayout": "stack",
+    "firstFrameFix": true,
+    "blocks": {
+      "lead": true,
+      "leadNumbers": [
+        "$200b",
+        "2.5%",
+        "2212"
+      ],
+      "loops": [
+        6
+      ],
+      "loop1": false,
+      "loop2": true,
+      "saveCard": true
+    },
+    "ab": null,
+    "trial": null
+  }
+}
