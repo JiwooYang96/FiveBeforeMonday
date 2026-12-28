@@ -1,0 +1,20 @@
+{
+  "date": "2026-12-28",
+  "lead": "Oracle fell about 2.5% (down 2.46% at $117.09 at 2:06pm ET) after the Financial Times reported that OpenAI, roughly half of Oracle's $638 billion backlog, missed its internal fourth-quarter targets and burned $13.5 billion in cash in a quarter; Oracle now needs to close above $137.30 on Thursday to avoid a record fifth straight losing quarter.",
+  "ticker": "ORCL",
+  "move": "-2.5%",
+  "why": [
+    "The Financial Times reported OpenAI missed its internal Q4 targets and burned $13.5 billion in cash in the latest quarter; revenue growth has cooled since a $50 billion annualized run rate in the summer (FT via Benzinga, StockAnalysis, Yahoo Finance/Stocktwits).",
+    "OpenAI accounts for roughly half of Oracle's $638 billion in remaining performance obligations and has a $300 billion-plus multiyear contract with Oracle (Benzinga, Kalkine); CoreWeave and Nebius also fell.",
+    "Market backdrop: tech slipped on US strikes on Cuba and a new AI chip export law (Nasdaq -0.38%, S&P 500 -0.16%, The Motley Fool).",
+    "Streak: Q4 loss 14.7%; unless Oracle closes above $137.30 by Thursday Dec 31 it logs a fifth straight quarterly drop, the longest since its 1986 IPO (previous record four quarters, ended June 2018); still about 23% above its Dec 7 close (Benzinga)."
+  ],
+  "sources": [
+    {"url": "https://www.benzinga.com/trading-ideas/movers/26/12/64454663/why-is-oracle-stock-falling-monday", "title": "Why Is Oracle Stock Falling Monday?", "published": "Dec 28, 2026"},
+    {"url": "https://www.benzinga.com/markets/equities/26/12/64462636/oracle-stock-fifth-straight-quarterly-drop-longest-losing-streak", "title": "Oracle Stock Eyes Record Fifth Straight Quarterly Drop", "published": "Dec 28, 2026"},
+    {"url": "https://stockanalysis.com/news/openai-burns-13-5b-trails-q4-targets/", "title": "OpenAI burned $13.5B last quarter and trails Q4 revenue targets as investors doubt 2027 IPO", "published": "Dec 28, 2026"},
+    {"url": "https://investing.com/news/stock-market-news/oracle-tesla-among-market-cap-stock-movers-on-monday-93CH-5104998", "title": "Oracle, Tesla among market cap stock movers on Monday", "published": "Dec 28, 2026"},
+    {"url": "https://www.gurufocus.com/news/9273082/oracle-says-it-replaced-contracts-a-chip-rule-removed-from-its-638-billion-backlog", "title": "Oracle Says It Replaced Contracts a Chip Rule Removed From Its $638 Billion Backlog", "published": "Dec 28, 2026"}
+  ],
+  "reel": "plans/daily/2026-12-28.json"
+}
