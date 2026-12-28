@@ -1,0 +1,141 @@
+{
+  "video": "reels-chips/2026-12-28.mp4",
+  "caption": "Chip stocks shrugged off the China export law on Monday. Trump said he won't sign or veto the Export Controls Modernization Act, so it becomes law; Nvidia lost about $75 billion in value at the open, then closed flat, and the Philadelphia chip index rose 0.84%.\nToolmakers led (ASML +4.3%), while Micron still fell 1.8% as Beijing threatened retaliation. The law takes effect January 1.\n\nGet this week's five, free every Saturday → link in bio.\n\n#semiconductors #nvda #chipstocks #exportcontrols #asml\n\nSources: Yahoo Finance (Dec 28), Fortune (Dec 28), The Company Chronicle (Dec 28), Seoul Economic Daily (Dec 29), VLSI Korea (Dec 28). Not investment advice.",
+  "posted": null,
+  "meta": {
+    "plan": "plans/chips/2026-12-28.json",
+    "id": "chips-2026-12-28",
+    "kind": "daily",
+    "title": "The chip law nobody signed",
+    "structure": "versus (the open vs the close: the law, the $75B drop, why, what it bans, the rebound, who led, the memory catch, January 1)",
+    "hookFamily": "versus flip (chips feared the law, then rose the day it was cleared)",
+    "hookFamilyMain": "versus",
+    "music": "lift",
+    "opening": "open.illustration",
+    "hookVoice": "Chips rose 0.8% on a law nobody signed.",
+    "hookCaption": "Chips +0.8% on the China law",
+    "hookScore": 59.6,
+    "scriptScore": 100,
+    "scenes": [
+      "open.illustration",
+      "stampList",
+      "counter",
+      "causeChain",
+      "headline",
+      "versus",
+      "compareBars",
+      "counter",
+      "calendarCta",
+      "endCard"
+    ],
+    "illustrations": 1,
+    "portrait": false,
+    "endCard": "save",
+    "seconds": 49.2,
+    "timing": "narrated",
+    "timeline": [
+      {
+        "i": 0,
+        "type": "open.illustration",
+        "from": 0,
+        "to": 3.667,
+        "voice": "Chips rose 0.8% on a law nobody signed.",
+        "caption": "Chips +0.8% on the China law"
+      },
+      {
+        "i": 1,
+        "type": "stampList",
+        "from": 3.667,
+        "to": 6.067,
+        "voice": "Not even Trump.",
+        "caption": "Trump didn't sign. It's law anyway."
+      },
+      {
+        "i": 2,
+        "type": "counter",
+        "from": 6.067,
+        "to": 11.2,
+        "voice": "At the open, Nvidia lost about seventy-five billion dollars in market value.",
+        "caption": "Nvidia at the open: −$75 billion"
+      },
+      {
+        "i": 3,
+        "type": "causeChain",
+        "from": 11.2,
+        "to": 14.9,
+        "voice": "They fell because Trump said he won't veto it, so it becomes law.",
+        "caption": "Why: no veto, so it's law"
+      },
+      {
+        "i": 4,
+        "type": "headline",
+        "from": 14.9,
+        "to": 20.933,
+        "voice": "Yahoo Finance reports it bars licenses to sell top AI chips, like Blackwell, to China.",
+        "caption": "Top AI chips barred from China"
+      },
+      {
+        "i": 5,
+        "type": "versus",
+        "from": 20.933,
+        "to": 26.867,
+        "voice": "Yet by the close, Nvidia was flat and the chip index rose 0.8% from Thursday.",
+        "caption": "By the close: chips up 0.8%"
+      },
+      {
+        "i": 6,
+        "type": "compareBars",
+        "from": 26.867,
+        "to": 33.467,
+        "voice": "Bargain hunters returned, led by chip-equipment makers: ASML rose 4.3% from Thursday.",
+        "caption": "Toolmakers led: ASML +4.3%"
+      },
+      {
+        "i": 7,
+        "type": "counter",
+        "from": 33.467,
+        "to": 39.767,
+        "voice": "Still, memory maker Micron closed down 1.8%, as Beijing threatened retaliation.",
+        "caption": "Still, Micron fell 1.8%"
+      },
+      {
+        "i": 8,
+        "type": "calendarCta",
+        "from": 39.767,
+        "to": 43.2,
+        "voice": "The law Trump wouldn't sign takes effect January first.",
+        "caption": "The law starts January 1"
+      },
+      {
+        "i": 9,
+        "type": "endCard",
+        "from": 43.2,
+        "to": 49.2,
+        "voice": "Save this one. All five numbers, free every Saturday.",
+        "caption": ""
+      }
+    ],
+    "narrator": "af_heart",
+    "drawingStyle": "pencil",
+    "account": "@5beforemonday",
+    "palette": "midnight",
+    "openingLayout": "flip",
+    "firstFrameFix": true,
+    "blocks": {
+      "lead": true,
+      "leadNumbers": [
+        "$75b",
+        "2212"
+      ],
+      "loops": [
+        6,
+        8
+      ],
+      "loop1": false,
+      "loop2": true,
+      "saveCard": true
+    },
+    "ab": null,
+    "trial": null
+  }
+}
