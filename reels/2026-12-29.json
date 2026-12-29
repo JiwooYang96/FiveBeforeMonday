@@ -1,7 +1,11 @@
 {
   "video": "reels/2026-12-29.mp4",
   "caption": "Alphabet stock fell Tuesday after Google said a hacker stole code from two Gemini AI models.\nAlphabet disclosed in an SEC filing that an attacker used an employee's login to get into a Google cloud testing system on December 24 and 25 and copied code from Gemini 4 Hydrogen and Gemini 4 Carbon. Google says no customer, user or training data was reached, but the filing doesn't say whether model weights were taken. Shares closed down 1.6% at $285.55 while cybersecurity stocks like Okta rose about 5%.\n\nGet this week's five, free every Saturday → link in bio.\n\n#alphabet #googlestock #gemini #cybersecurity #aistocks\n\nSources: FinancialMarkets.com (Dec 29), Benzinga (Dec 29), Yahoo Finance/GuruFocus (Dec 29), Invezz (Dec 29), TheStreet Pro (Dec 29), StockTitan (Dec 29). Not investment advice.",
-  "posted": null,
+  "posted": {
+    "at": "2026-12-29T23:02:31+00:00",
+    "id": "18193384846427374",
+    "url": "https://www.instagram.com/reel/DhjNfLmxx5C/"
+  },
   "meta": {
     "plan": "plans/daily/2026-12-29.json",
     "id": "2026-12-29",
