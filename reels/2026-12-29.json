@@ -1,0 +1,144 @@
+{
+  "video": "reels/2026-12-29.mp4",
+  "caption": "Alphabet stock fell Tuesday after Google said a hacker stole code from two Gemini AI models.\nAlphabet disclosed in an SEC filing that an attacker used an employee's login to get into a Google cloud testing system on December 24 and 25 and copied code from Gemini 4 Hydrogen and Gemini 4 Carbon. Google says no customer, user or training data was reached, but the filing doesn't say whether model weights were taken. Shares closed down 1.6% at $285.55 while cybersecurity stocks like Okta rose about 5%.\n\nGet this week's five, free every Saturday → link in bio.\n\n#alphabet #googlestock #gemini #cybersecurity #aistocks\n\nSources: FinancialMarkets.com (Dec 29), Benzinga (Dec 29), Yahoo Finance/GuruFocus (Dec 29), Invezz (Dec 29), TheStreet Pro (Dec 29), StockTitan (Dec 29). Not investment advice.",
+  "posted": null,
+  "meta": {
+    "plan": "plans/daily/2026-12-29.json",
+    "id": "2026-12-29",
+    "kind": "daily",
+    "title": "Gemini's Christmas break-in",
+    "structure": "what-happens-next (the drop, how the break-in worked, what was copied, why it is new, who gained, what Google says, what the filing leaves out, the Feb 9 hearing)",
+    "hookFamily": "number + named event (lost 1.6% after gemini code was stolen)",
+    "hookFamilyMain": "number",
+    "music": "tense",
+    "opening": "open.logo",
+    "hookVoice": "Gemini code stolen, Alphabet lost 1.6%.",
+    "hookCaption": "Gemini code stolen: −1.6%",
+    "hookScore": 66.19999999999999,
+    "scriptScore": 100,
+    "scenes": [
+      "open.logo",
+      "versus",
+      "causeChain",
+      "illustration",
+      "headline",
+      "counter",
+      "stampList",
+      "illustration",
+      "calendarCta",
+      "endCard"
+    ],
+    "illustrations": 2,
+    "portrait": false,
+    "endCard": "save",
+    "seconds": 49.433,
+    "timing": "narrated",
+    "timeline": [
+      {
+        "i": 0,
+        "type": "open.logo",
+        "from": 0,
+        "to": 3.8,
+        "voice": "Gemini code stolen, Alphabet lost 1.6%.",
+        "caption": "Gemini code stolen: −1.6%"
+      },
+      {
+        "i": 1,
+        "type": "versus",
+        "from": 3.8,
+        "to": 8.4,
+        "voice": "That fall was nearly three times the Nasdaq's 0.6% dip.",
+        "caption": "Nearly 3x the Nasdaq's dip."
+      },
+      {
+        "i": 2,
+        "type": "causeChain",
+        "from": 8.4,
+        "to": 13.733,
+        "voice": "It fell because, Google says, a hacker used an employee's login over Christmas.",
+        "caption": "One employee login."
+      },
+      {
+        "i": 3,
+        "type": "illustration",
+        "from": 13.733,
+        "to": 19,
+        "voice": "The intruder copied code from two Gemini 4 models, called Hydrogen and Carbon.",
+        "caption": "Two Gemini models copied."
+      },
+      {
+        "i": 4,
+        "type": "headline",
+        "from": 19,
+        "to": 23.6,
+        "voice": "A Semgrep security expert calls it the first known AI-lab code theft.",
+        "caption": "A first for AI labs."
+      },
+      {
+        "i": 5,
+        "type": "counter",
+        "from": 23.6,
+        "to": 29.267,
+        "voice": "Cyber stocks rallied on the hack; Okta, a maker of login tools, rose 5%.",
+        "caption": "Cyber stocks rallied."
+      },
+      {
+        "i": 6,
+        "type": "stampList",
+        "from": 29.267,
+        "to": 33.233,
+        "voice": "Google says no customer, user or training data was reached.",
+        "caption": "What Google says is safe."
+      },
+      {
+        "i": 7,
+        "type": "illustration",
+        "from": 33.233,
+        "to": 37.967,
+        "voice": "But the filing never says whether model weights, the trained core, were taken.",
+        "caption": "Were the weights taken?"
+      },
+      {
+        "i": 8,
+        "type": "calendarCta",
+        "from": 37.967,
+        "to": 43.433,
+        "voice": "Alphabet's next test: Pichai is expected at a House AI hearing February 9.",
+        "caption": "Alphabet's next test: Feb 9."
+      },
+      {
+        "i": 9,
+        "type": "endCard",
+        "from": 43.433,
+        "to": 49.433,
+        "voice": "Save this one. All five numbers, free every Saturday.",
+        "caption": ""
+      }
+    ],
+    "narrator": "af_bella",
+    "drawingStyle": "pencil",
+    "account": "@fivebeforemonday",
+    "palette": "broadsheet",
+    "openingLayout": null,
+    "firstFrameFix": true,
+    "blocks": {
+      "lead": true,
+      "leadNumbers": [
+        "$285.55",
+        "0.6%",
+        "100",
+        "22120.6%",
+        "22121.6%",
+        "3x"
+      ],
+      "loops": [
+        8
+      ],
+      "loop1": false,
+      "loop2": true,
+      "saveCard": true
+    },
+    "ab": null,
+    "trial": null
+  }
+}
