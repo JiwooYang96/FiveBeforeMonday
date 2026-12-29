@@ -1,0 +1,132 @@
+{
+  "video": "reels-chips/2026-12-29.mp4",
+  "caption": "Micron stock fell 4.5% on Tuesday, its seventh straight loss and about 17% since its record quarter on Dec 17. The trigger: the Pentagon took CXMT, China's largest memory-chip maker, off its list of Chinese military companies.\nThe catch: that list mainly limited Pentagon purchases, and Micron says over 80% of this fiscal year's chips are already under contract. The bigger question is CXMT's growth into 2027.\n\nGet this week's five, free every Saturday → link in bio.\n\n#micron #mu #semiconductors #memorychips #chipstocks\n\nSources: StockTitan (Dec 29), MarketBeat (Dec 29), Benzinga (Dec 29), The Motley Fool (Dec 29), Invezz (Dec 29), KuCoin (Dec 29). Not investment advice.",
+  "posted": null,
+  "meta": {
+    "plan": "plans/chips/2026-12-29.json",
+    "id": "chips-2026-12-29",
+    "kind": "daily",
+    "title": "Micron's seven-day slide",
+    "structure": "timeline (record sales, the seven-day slide, the rival cleared, why it matters, its growth, the catch, the contracts, September 2027)",
+    "hookFamily": "belief break (record sales, but micron lost 4.5%; the pentagon cleared its chinese rival)",
+    "hookFamilyMain": "belief",
+    "music": "tense",
+    "opening": "open.illustration",
+    "hookVoice": "Record sales, but Micron lost 4.5%.",
+    "hookCaption": "Record sales, Micron −4.5%",
+    "hookScore": 66.19999999999999,
+    "scriptScore": 100,
+    "scenes": [
+      "open.illustration",
+      "stampList",
+      "timeline",
+      "causeChain",
+      "compareBars",
+      "illustration",
+      "grid100",
+      "calendarCta",
+      "endCard"
+    ],
+    "illustrations": 2,
+    "portrait": false,
+    "endCard": "save",
+    "seconds": 47.7,
+    "timing": "narrated",
+    "timeline": [
+      {
+        "i": 0,
+        "type": "open.illustration",
+        "from": 0,
+        "to": 3.633,
+        "voice": "Record sales, but Micron lost 4.5%.",
+        "caption": "Record sales, Micron −4.5%"
+      },
+      {
+        "i": 1,
+        "type": "stampList",
+        "from": 3.633,
+        "to": 6.167,
+        "voice": "The Pentagon cleared its Chinese rival.",
+        "caption": "Its Chinese rival just got cleared"
+      },
+      {
+        "i": 2,
+        "type": "timeline",
+        "from": 6.167,
+        "to": 11.2,
+        "voice": "That made seven losses in a row, about 17% since its record report.",
+        "caption": "Seven losses in a row: −17%"
+      },
+      {
+        "i": 3,
+        "type": "causeChain",
+        "from": 11.2,
+        "to": 17.367,
+        "voice": "It fell because investors see CXMT, China's largest memory maker, as a growing rival.",
+        "caption": "Why: a rival with fewer limits"
+      },
+      {
+        "i": 4,
+        "type": "compareBars",
+        "from": 17.367,
+        "to": 23.7,
+        "voice": "Counterpoint expects CXMT to make about a third more memory wafers in 2027.",
+        "caption": "CXMT output: up about a third"
+      },
+      {
+        "i": 5,
+        "type": "illustration",
+        "from": 23.7,
+        "to": 29.667,
+        "voice": "But the list only limited Pentagon purchases; companies could already buy CXMT chips.",
+        "caption": "The list never stopped buyers"
+      },
+      {
+        "i": 6,
+        "type": "grid100",
+        "from": 29.667,
+        "to": 35.1,
+        "voice": "And Micron says over 80% of this fiscal year's chips are already under contract.",
+        "caption": "80%+ already sold ahead"
+      },
+      {
+        "i": 7,
+        "type": "calendarCta",
+        "from": 35.1,
+        "to": 41.7,
+        "voice": "Micron's real CXMT test comes in September 2027, with only about half sold ahead.",
+        "caption": "The test: September 2027"
+      },
+      {
+        "i": 8,
+        "type": "endCard",
+        "from": 41.7,
+        "to": 47.7,
+        "voice": "Save this one. All five numbers, free every Saturday.",
+        "caption": ""
+      }
+    ],
+    "narrator": "af_heart",
+    "drawingStyle": "hatch",
+    "account": "@5beforemonday",
+    "palette": "broadsheet",
+    "openingLayout": "flip",
+    "firstFrameFix": true,
+    "blocks": {
+      "lead": true,
+      "leadNumbers": [
+        "17%",
+        "221217%",
+        "22124.5%"
+      ],
+      "loops": [
+        6
+      ],
+      "loop1": false,
+      "loop2": true,
+      "saveCard": true
+    },
+    "ab": null,
+    "trial": null
+  }
+}
