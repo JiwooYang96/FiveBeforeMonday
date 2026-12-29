@@ -1,0 +1,23 @@
+{
+  "date": "2026-12-29",
+  "lead": "Alphabet fell 1.6% to $285.55 after disclosing in an 8-K that an attacker used an employee credential to enter a Google cloud testing system on Dec 24-25 and copied code from two Gemini 4 models; cybersecurity stocks rallied, with Okta up about 5%.",
+  "ticker": "GOOGL",
+  "move": "-1.6%",
+  "why": [
+    "Alphabet's 8-K (Item 1.05, material cybersecurity incident) and Google blog: an intruder exploited a vulnerability involving an employee credential to reach a standalone cloud testing environment on Dec 24-25 and copied code from Gemini 4 Hydrogen and Gemini 4 Carbon (Yahoo Finance/GuruFocus, Benzinga, Invezz).",
+    "Google says it found no model tampering, no insider involvement and no access to customer, user or training data; products run normally and law enforcement is involved. The filing does not say whether model weights were taken and gives no cost estimate (FinancialMarkets.com).",
+    "Semgrep's Isaac Evans called it the first publicly known code theft involving a leading AI company (Invezz, single source); Invezz also notes a separate recent Mistral test-environment incident.",
+    "Cybersecurity rallied on the news: Okta +5%, Akamai +4%, Fortinet +2.6% (TheStreet Pro); Alphabet was already slipping before the disclosure and the Nasdaq 100 fell 0.6% (FinancialMarkets.com).",
+    "Next: House Energy and Commerce AI hearing Feb 9, 2027, with Sundar Pichai among expected witnesses (Invezz, FinancialMarkets.com)."
+  ],
+  "sources": [
+    {"url": "https://www.financialmarkets.com/article/google-says-an-intruder-copied-code-from-two-gemini-models-over-christmas-the-fi", "title": "Google Says an Intruder Copied Code From Two Gemini Models Over Christmas. The Filing Is Careful About What Was Not Taken", "published": "Dec 29, 2026"},
+    {"url": "https://www.benzinga.com/markets/equities/26/12/64485821/stock-market-today-alphabet-gemini-hack-cybersecurity-up", "title": "Alphabet Slips on Gemini Hack, Cyber Stocks Rally: Stock Market Today", "published": "Dec 29, 2026"},
+    {"url": "https://finance.yahoo.com/technology/articles/google-says-attacker-copied-code-203230802.html", "title": "Google Says Attacker Copied Code From Two Gemini 4 Models", "published": "Dec 29, 2026"},
+    {"url": "https://invezz.com/en-ae/news/2026/12/29/alphabet-stock-falls-as-google-reveals-theft-of-code-from-two-gemini-ai-models/", "title": "Alphabet stock falls as Google reveals theft of code from two Gemini AI models", "published": "Dec 29, 2026"},
+    {"url": "https://invezz.com/news/2026/12/29/evening-digest-ai-chiefs-to-face-congress-gemini-hack-hits-alphabet-shares", "title": "Evening digest: AI chiefs to face Congress, Gemini hack hits Alphabet shares", "published": "Dec 29, 2026"},
+    {"url": "https://pro.thestreet.com/stock-market-today/2026-12-29", "title": "Stock Market Today: December 29, 2026", "published": "Dec 29, 2026"},
+    {"url": "https://www.stocktitan.net/articles/stock-market-today-live-december-29-2026", "title": "Stock Market Today Live, December 29, 2026: Tech Stocks Drag the Market Lower", "published": "Dec 29, 2026"}
+  ],
+  "reel": "plans/daily/2026-12-29.json"
+}
