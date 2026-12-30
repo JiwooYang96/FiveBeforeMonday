@@ -1,0 +1,24 @@
+{
+  "date": "2026-12-30",
+  "lead": "SpaceX fell about 2.5% after The New York Times reported its engineers spent over a year using Anthropic's Claude to help train Grok, a practice Anthropic bans, raising questions about SpaceX's ties to its biggest customer; Musk called the report 'half-truths and outright lies'.",
+  "ticker": "SPCX",
+  "move": "-2.5%",
+  "why": [
+    "The New York Times reported that SpaceX engineers used Claude for more than a year to help train Grok (distillation, banned by Anthropic's terms), including a project to collect a million Claude coding examples that stopped near 100,000; in November access was cut and projects involving hundreds of workers were shut, Tesla access came back within days, and Anthropic won the right to audit SpaceX's use (NYT via Benzinga, Invezz, Yahoo Finance/Decrypt).",
+    "The relationship matters to the stock: Bloomberg says Anthropic is SpaceX's biggest individual customer, over a third of third-quarter revenue (via Quartz), and Anthropic expects to pay about $3 billion a month for SpaceX computing, up to $120.5 billion through 2029 (Benzinga, The Motley Fool via Yahoo Finance, Proactive via Yahoo Finance).",
+    "Musk disputed the report on X: 'The NY Times trades in half-truths and outright lies', 'they did not cut us off, I cut them off', calling the Anthropic examples 'microscopic' next to Grok's ~130 trillion training tokens, and said Tesla signed a long-term Anthropic usage agreement last week (Motley Fool via Yahoo, Stocktwits, Quartz).",
+    "SPCX hit an intraday low near $148.5-149 (down 3-4%) and closed about 2.5% lower (prior close $154.50, Benzinga) on a day the S&P 500 and Nasdaq-100 fell about 1% as Fed minutes pointed to possible 2027 rate hikes; Anthropic (ANT) rose 1-2%.",
+    "Next: the initial Anthropic lease periods end in January and March 2027, after which either side can cancel on 90 days' notice (The Motley Fool via Yahoo Finance)."
+  ],
+  "sources": [
+    {"url": "https://www.benzinga.com/trading-ideas/movers/26/12/64511982/spacex-stock-falls-on-report-engineers-trained-grok-with-anthropics-ai", "title": "SpaceX Stock Falls on Report Engineers Trained Grok with Anthropic's AI", "published": "Dec 30, 2026"},
+    {"url": "https://invezz.com/news/2026/12/30/spacex-stock-falls-3-as-anthropic-cuts-off-grok-ai-training-access/", "title": "SpaceX stock falls 3% as Anthropic cuts off Grok AI training access", "published": "Dec 30, 2026"},
+    {"url": "https://finance.yahoo.com/markets/stocks/articles/spacex-stock-sinks-musk-engineers-174632420.html", "title": "SpaceX Stock Sinks After Musk's Engineers Get Caught Secretly Using Claude to Train Grok", "published": "Dec 30, 2026"},
+    {"url": "https://finance.yahoo.com/technology/ai/articles/spacex-shares-fall-over-3-181700585.html", "title": "SpaceX shares fall over 3% after Anthropic blocks access to AI models", "published": "Dec 30, 2026"},
+    {"url": "https://finance.yahoo.com/markets/stocks/articles/spacex-falls-2-report-trained-214811615.html", "title": "SpaceX Falls 2% on Report It Trained Grok on Claude: Musk Slams 'Half-Truths and Outright Lies'", "published": "Dec 30, 2026"},
+    {"url": "https://qz.com/musk-spacex-anthropic-grok-training-report-123026", "title": "Musk disputes report SpaceX used Anthropic AI to train Grok", "published": "Dec 30, 2026"},
+    {"url": "https://stocktwits.com/news-articles/markets/equity/elon-musk-clarifies-that-he-cut-off-anthropic-usage-at-space-x-over-tainted-data/cNdzOLtRaXG", "title": "Elon Musk Clarifies That He Cut Off Anthropic Usage At SpaceX Over 'Tainted Data'", "published": "Dec 30, 2026"},
+    {"url": "https://www.stocktitan.net/articles/stock-market-today-live-december-30-2026", "title": "Stock Market Today Live, December 30, 2026: S&P 500 Falls for a Third Day", "published": "Dec 30, 2026"}
+  ],
+  "reel": "plans/daily/2026-12-30.json"
+}
