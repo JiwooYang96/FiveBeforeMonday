@@ -1,0 +1,163 @@
+{
+  "video": "reels-chips/2026-12-30.mp4",
+  "caption": "Nvidia stock fell 2.5% on Wednesday, leading chip stocks lower after Fed minutes showed officials expect more rate hikes in 2027. That leaves Nvidia about 27% below where it started 2026, on pace for its worst year since 2022.\nMeanwhile Broadcom, up 15% this year through Tuesday, is reportedly lending Oracle up to $15.7 billion to buy OpenAI's custom chips, though Oracle had drawn nothing by Nov 30. Next test: the Fed's Jan 27 decision.\n\nGet this week's five, free every Saturday → link in bio.\n\n#nvidia #nvda #semiconductors #chipstocks #broadcom\n\nSources: TheStreet Pro (Dec 30), Bloomberg via SWI swissinfo.ch (Dec 30), MarketBeat (Dec 30), 24/7 Wall St. (Dec 30), Benzinga (Dec 30), Yahoo Finance citing The Information (Dec 30), StockAnalysis (Dec 30), Stock Titan (Dec 30, CME FedWatch). Not investment advice.",
+  "posted": null,
+  "meta": {
+    "plan": "plans/chips/2026-12-30.json",
+    "id": "chips-2026-12-30",
+    "kind": "daily",
+    "title": "Nvidia's rate-hit year",
+    "structure": "build-up (the rates, the rival, the next test)",
+    "hookFamily": "number + escalation (rate fears cost nvidia 2.5%; on pace for its worst year since 2022)",
+    "hookFamilyMain": "number",
+    "music": "tense",
+    "opening": "open.illustration",
+    "hookVoice": "Rate fears cost Nvidia 2.5%.",
+    "hookCaption": "Rate fears: Nvidia −2.5%",
+    "hookScore": 62.6,
+    "scriptScore": 100,
+    "scenes": [
+      "open.illustration",
+      "illustration",
+      "counter",
+      "chapters",
+      "causeChain",
+      "chapters",
+      "versus",
+      "headline",
+      "chapters",
+      "stampList",
+      "calendarCta",
+      "endCard"
+    ],
+    "illustrations": 2,
+    "portrait": false,
+    "endCard": "save",
+    "seconds": 54.133,
+    "timing": "narrated",
+    "timeline": [
+      {
+        "i": 0,
+        "type": "open.illustration",
+        "from": 0,
+        "to": 3.167,
+        "voice": "Rate fears cost Nvidia 2.5%.",
+        "caption": "Rate fears: Nvidia −2.5%"
+      },
+      {
+        "i": 1,
+        "type": "illustration",
+        "from": 3.167,
+        "to": 6.333,
+        "voice": "Its worst year since 2022, so far.",
+        "caption": "Worst year since 2022"
+      },
+      {
+        "i": 2,
+        "type": "counter",
+        "from": 6.333,
+        "to": 11.267,
+        "voice": "Nvidia now sits about 27% below where it started 2026.",
+        "caption": "Down about 27% in 2026"
+      },
+      {
+        "i": 3,
+        "type": "chapters",
+        "from": 11.267,
+        "to": 14.333,
+        "voice": "Three parts: the rates, the rival, and the next test.",
+        "caption": "Three parts to this fall"
+      },
+      {
+        "i": 4,
+        "type": "causeChain",
+        "from": 14.333,
+        "to": 19.4,
+        "voice": "It fell after Fed minutes showed officials expect more rate hikes in 2027.",
+        "caption": "Why: the Fed backs more hikes"
+      },
+      {
+        "i": 5,
+        "type": "chapters",
+        "from": 19.4,
+        "to": 22.4,
+        "voice": "Second, the rival.",
+        "caption": "Second: the rival"
+      },
+      {
+        "i": 6,
+        "type": "versus",
+        "from": 22.4,
+        "to": 28.2,
+        "voice": "Through Tuesday, Broadcom, which designs custom AI chips, was up 15% since January.",
+        "caption": "Broadcom +15% this year"
+      },
+      {
+        "i": 7,
+        "type": "headline",
+        "from": 28.2,
+        "to": 34.167,
+        "voice": "The Information says it will lend Oracle up to $15.7 billion for OpenAI chips.",
+        "caption": "A $15.7B loan for rival chips"
+      },
+      {
+        "i": 8,
+        "type": "chapters",
+        "from": 34.167,
+        "to": 37.167,
+        "voice": "Last, the next test.",
+        "caption": "Last: the next test"
+      },
+      {
+        "i": 9,
+        "type": "stampList",
+        "from": 37.167,
+        "to": 41.767,
+        "voice": "Yet Oracle had borrowed none of that loan by November 30, its filing shows.",
+        "caption": "Borrowed so far: $0"
+      },
+      {
+        "i": 10,
+        "type": "calendarCta",
+        "from": 41.767,
+        "to": 48.133,
+        "voice": "Nvidia's next test is the Fed's January 27 decision, with 85% odds of a hike.",
+        "caption": "Nvidia's test: January 27"
+      },
+      {
+        "i": 11,
+        "type": "endCard",
+        "from": 48.133,
+        "to": 54.133,
+        "voice": "Save this one. All five numbers, free every Saturday.",
+        "caption": ""
+      }
+    ],
+    "narrator": "bf_emma",
+    "drawingStyle": "pencil",
+    "account": "@5beforemonday",
+    "palette": "terminal",
+    "openingLayout": "stack",
+    "firstFrameFix": true,
+    "blocks": {
+      "lead": true,
+      "leadNumbers": [
+        "2212",
+        "22122.5%",
+        "221224.9%",
+        "27%"
+      ],
+      "loops": [
+        4,
+        6,
+        9,
+        10
+      ],
+      "loop1": true,
+      "loop2": true,
+      "saveCard": true
+    },
+    "ab": null,
+    "trial": null
+  }
+}
