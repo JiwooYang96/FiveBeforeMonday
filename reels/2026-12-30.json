@@ -1,0 +1,140 @@
+{
+  "video": "reels/2026-12-30.mp4",
+  "caption": "SpaceX stock fell Wednesday after a report it used Anthropic's Claude to train Grok.\nThe New York Times reported that SpaceX engineers spent over a year feeding Claude's answers into Grok, which Anthropic's rules ban, until access was cut in November. That matters because Bloomberg says Anthropic is SpaceX's biggest customer. Musk calls the report \"half-truths\" and says he cut Anthropic off. Shares closed down about 2.5%.\n\nThe full why, with charts, lands Sunday for members → link in bio.\n\n#spacex #spcx #anthropic #grok #aistocks\n\nSources: The New York Times via Benzinga, Invezz and Yahoo Finance/Decrypt (Dec 30), The Motley Fool via Yahoo Finance (Dec 30), Quartz (Dec 30), Stocktwits (Dec 30). Not investment advice.",
+  "posted": null,
+  "meta": {
+    "plan": "plans/daily/2026-12-30.json",
+    "id": "2026-12-30",
+    "kind": "daily",
+    "title": "SpaceX, Claude and Grok",
+    "structure": "versus (the Times' account vs Musk's, and what the customer is worth)",
+    "hookFamily": "number + cause (lost 2.5% over banned claude training)",
+    "hookFamilyMain": "number",
+    "music": "tense",
+    "opening": "open.illustration",
+    "hookVoice": "SpaceX lost 2.5% over banned Claude training.",
+    "hookCaption": "Grok's Claude lessons: −2.5%",
+    "hookScore": 66.19999999999999,
+    "scriptScore": 100,
+    "scenes": [
+      "open.illustration",
+      "counter",
+      "headline",
+      "causeChain",
+      "stampList",
+      "donut",
+      "counter",
+      "versus",
+      "calendarCta",
+      "endCard"
+    ],
+    "illustrations": 1,
+    "portrait": false,
+    "endCard": "save",
+    "seconds": 55.1,
+    "timing": "narrated",
+    "timeline": [
+      {
+        "i": 0,
+        "type": "open.illustration",
+        "from": 0,
+        "to": 3.767,
+        "voice": "SpaceX lost 2.5% over banned Claude training.",
+        "caption": "Grok's Claude lessons: −2.5%"
+      },
+      {
+        "i": 1,
+        "type": "counter",
+        "from": 3.767,
+        "to": 8.967,
+        "voice": "It fell after the Times reported a project to feed Grok a million Claude answers.",
+        "caption": "A million Claude answers."
+      },
+      {
+        "i": 2,
+        "type": "headline",
+        "from": 8.967,
+        "to": 13.867,
+        "voice": "Claude is rival Anthropic's AI; the Times says this lasted over a year.",
+        "caption": "Over a year of Claude."
+      },
+      {
+        "i": 3,
+        "type": "causeChain",
+        "from": 13.867,
+        "to": 19.467,
+        "voice": "Anthropic bans that practice, called distillation: training a rival on Claude's answers.",
+        "caption": "Why it's banned."
+      },
+      {
+        "i": 4,
+        "type": "stampList",
+        "from": 19.467,
+        "to": 25.267,
+        "voice": "In November, Claude access was cut and projects involving hundreds of workers shut down.",
+        "caption": "Access cut off."
+      },
+      {
+        "i": 5,
+        "type": "donut",
+        "from": 25.267,
+        "to": 31.2,
+        "voice": "Bloomberg says Anthropic is SpaceX's biggest customer, over a third of last quarter's revenue.",
+        "caption": "Its biggest customer."
+      },
+      {
+        "i": 6,
+        "type": "counter",
+        "from": 31.2,
+        "to": 37.333,
+        "voice": "Anthropic expects to pay about three billion dollars a month to rent SpaceX's computers.",
+        "caption": "$3 billion a month."
+      },
+      {
+        "i": 7,
+        "type": "versus",
+        "from": 37.333,
+        "to": 43,
+        "voice": "Still, Musk calls the report half-truths and says he cut Anthropic off, not the reverse.",
+        "caption": "Musk: \"I cut them off.\""
+      },
+      {
+        "i": 8,
+        "type": "calendarCta",
+        "from": 43,
+        "to": 49.1,
+        "voice": "SpaceX's next test: the first Anthropic lease ends in January, then either can exit.",
+        "caption": "SpaceX's next test: January."
+      },
+      {
+        "i": 9,
+        "type": "endCard",
+        "from": 49.1,
+        "to": 55.1,
+        "voice": "Save this one. All five numbers, free every Saturday.",
+        "caption": ""
+      }
+    ],
+    "narrator": "af_bella",
+    "drawingStyle": "riso",
+    "account": "@fivebeforemonday",
+    "palette": "broadsheet",
+    "openingLayout": "stack",
+    "firstFrameFix": true,
+    "blocks": {
+      "lead": true,
+      "leadNumbers": [
+        "100000",
+        "1000000"
+      ],
+      "loops": [
+        8
+      ],
+      "loop1": false,
+      "loop2": true,
+      "saveCard": true
+    },
+    "ab": null,
+    "trial": null
+  }
+}
