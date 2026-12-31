@@ -1,0 +1,133 @@
+{
+  "video": "reels-chips/2026-12-31.mp4",
+  "caption": "Micron stock ended 2026 with nine straight losses, its longest losing streak since 2015, falling 2.6% on Thursday as a new US chip export law takes effect January 1. The slide erased about 21% since its record sales report on Dec 17.\nStill, Micron finished the year up about 138%, ahead of AMD, Intel and Nvidia. Its next chance to snap the streak: Monday, Jan 4.\n\nGet this week's five, free every Saturday → link in bio.\n\n#micron #mu #semiconductors #memorychips #chipstocks\n\nSources: Stock Titan (Dec 31), GuruFocus (Dec 31), Alpha Spread (Dec 31), TLDR Daily News (Dec 31), KuCoin News (Dec 30), FourWeekMBA (Dec 25), The Motley Fool (Dec 31). Year and streak math ours from reported closes. Not investment advice.",
+  "posted": null,
+  "meta": {
+    "plan": "plans/chips/2026-12-31.json",
+    "id": "chips-2026-12-31",
+    "kind": "daily",
+    "title": "Micron's nine-day slide",
+    "structure": "single number (nine: the streak, what it erased, why, what it didn't undo, when it can end)",
+    "hookFamily": "contradiction (2026's chip winner ended it with nine straight losses)",
+    "hookFamilyMain": "contradiction",
+    "music": "tense",
+    "opening": "open.illustration",
+    "hookVoice": "Micron lost nine days straight.",
+    "hookCaption": "Micron: 9 losses in a row",
+    "hookScore": 59.6,
+    "scriptScore": 100,
+    "scenes": [
+      "open.illustration",
+      "headline",
+      "counter",
+      "causeChain",
+      "stampList",
+      "counter",
+      "barRank",
+      "calendarCta",
+      "endCard"
+    ],
+    "illustrations": 1,
+    "portrait": false,
+    "endCard": "save",
+    "seconds": 43.767,
+    "timing": "narrated",
+    "timeline": [
+      {
+        "i": 0,
+        "type": "open.illustration",
+        "from": 0,
+        "to": 2.4,
+        "voice": "Micron lost nine days straight.",
+        "caption": "Micron: 9 losses in a row"
+      },
+      {
+        "i": 1,
+        "type": "headline",
+        "from": 2.4,
+        "to": 5.333,
+        "voice": "Its longest losing streak since 2015.",
+        "caption": "Longest streak since 2015"
+      },
+      {
+        "i": 2,
+        "type": "counter",
+        "from": 5.333,
+        "to": 11.6,
+        "voice": "The nine drops erased about 21% since its record sales report on December 17.",
+        "caption": "About 21% gone since Dec 17"
+      },
+      {
+        "i": 3,
+        "type": "causeChain",
+        "from": 11.6,
+        "to": 16,
+        "voice": "The slide came as a new US chip export law nears its Friday start.",
+        "caption": "Why: an export law starts Friday"
+      },
+      {
+        "i": 4,
+        "type": "stampList",
+        "from": 16,
+        "to": 21.033,
+        "voice": "The law makes chipmakers track their chips and presses allies on China tool sales.",
+        "caption": "What the law requires"
+      },
+      {
+        "i": 5,
+        "type": "counter",
+        "from": 21.033,
+        "to": 26.3,
+        "voice": "That leaves Micron 44% below its record close of June 25.",
+        "caption": "44% below its June record"
+      },
+      {
+        "i": 6,
+        "type": "barRank",
+        "from": 26.3,
+        "to": 32.833,
+        "voice": "Still, Micron finished 2026 up 138%, ahead of AMD and Nvidia.",
+        "caption": "Still up 138% in 2026"
+      },
+      {
+        "i": 7,
+        "type": "calendarCta",
+        "from": 32.833,
+        "to": 37.767,
+        "voice": "Its first chance to snap the streak: Monday, January 4, under the new law.",
+        "caption": "Next chance: Monday, Jan 4"
+      },
+      {
+        "i": 8,
+        "type": "endCard",
+        "from": 37.767,
+        "to": 43.767,
+        "voice": "Save this one. All five numbers, free every Saturday.",
+        "caption": ""
+      }
+    ],
+    "narrator": "af_heart",
+    "drawingStyle": "riso",
+    "account": "@5beforemonday",
+    "palette": "gold",
+    "openingLayout": "flip",
+    "firstFrameFix": true,
+    "blocks": {
+      "lead": true,
+      "leadNumbers": [
+        "$680",
+        "$859.81",
+        "21%",
+        "2212"
+      ],
+      "loops": [
+        7
+      ],
+      "loop1": false,
+      "loop2": true,
+      "saveCard": true
+    },
+    "ab": null,
+    "trial": null
+  }
+}
