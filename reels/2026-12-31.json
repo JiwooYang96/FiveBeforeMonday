@@ -1,0 +1,134 @@
+{
+  "video": "reels/2026-12-31.mp4",
+  "caption": "Anthropic stock fell 5.7% Thursday after its CEO put security ahead of speed.\nAfter Google said hackers stole code from two of its AI models, Dario Amodei said Anthropic will move more researchers to security in January, \"even if it slows down model development,\" Yahoo Finance reports. The same night Musk opened Grok 5 to select users, and a researcher's privacy claims about Claude's desktop app added pressure. In November, a similar safety delay lifted the stock about 7%.\n\nGet this week's five, free every Saturday → link in bio.\n\n#anthropic #ant #aistocks #claude #nasdaq100\n\nSources: Yahoo Finance (Dec 31), Investing.com (Dec 31), Blockonomi (Dec 31), Kiplinger (Dec 31), Fortune (Nov 30). Not investment advice.",
+  "posted": null,
+  "meta": {
+    "plan": "plans/daily/2026-12-31.json",
+    "id": "2026-12-31",
+    "kind": "daily",
+    "title": "Anthropic: security vs speed",
+    "structure": "escalation -> rehook -> open loop (the drop, the trigger, the pledge, the rival, the privacy claim; rehook: November's opposite reaction; open loop: Jan 5 unlock)",
+    "hookFamily": "number + stake (lost 5.7% for putting security before speed)",
+    "hookFamilyMain": "number",
+    "music": "tense",
+    "opening": "open.illustration",
+    "hookVoice": "Anthropic lost 5.7% putting security first.",
+    "hookCaption": "Security first: −5.7%",
+    "hookScore": 63.199999999999996,
+    "scriptScore": 100,
+    "scenes": [
+      "open.illustration",
+      "headline",
+      "versus",
+      "causeChain",
+      "headline",
+      "stampList",
+      "scoreboard",
+      "calendarCta",
+      "endCard"
+    ],
+    "illustrations": 1,
+    "portrait": false,
+    "endCard": "save",
+    "seconds": 46.867,
+    "timing": "narrated",
+    "timeline": [
+      {
+        "i": 0,
+        "type": "open.illustration",
+        "from": 0,
+        "to": 3.8,
+        "voice": "Anthropic lost 5.7% putting security first.",
+        "caption": "Security first: −5.7%"
+      },
+      {
+        "i": 1,
+        "type": "headline",
+        "from": 3.8,
+        "to": 6.433,
+        "voice": "Hackers had stolen Google's AI code.",
+        "caption": "The trigger: stolen code."
+      },
+      {
+        "i": 2,
+        "type": "versus",
+        "from": 6.433,
+        "to": 12.6,
+        "voice": "The S&P 500 fell only 0.9%, so most of this drop was Anthropic's own.",
+        "caption": "Not the market."
+      },
+      {
+        "i": 3,
+        "type": "causeChain",
+        "from": 12.6,
+        "to": 18.133,
+        "voice": "It fell as its CEO vowed more security work, even if models slow, Yahoo reports.",
+        "caption": "Security over speed."
+      },
+      {
+        "i": 4,
+        "type": "headline",
+        "from": 18.133,
+        "to": 23.367,
+        "voice": "That night, Musk opened rival Grok 5 to some users, claiming it beats top models.",
+        "caption": "A rival speeds up."
+      },
+      {
+        "i": 5,
+        "type": "stampList",
+        "from": 23.367,
+        "to": 28.733,
+        "voice": "A researcher also says Claude's desktop app shared chat titles with a fraud-check firm.",
+        "caption": "A privacy claim too."
+      },
+      {
+        "i": 6,
+        "type": "scoreboard",
+        "from": 28.733,
+        "to": 35.033,
+        "voice": "Yet in November, a similar safety delay lifted shares about 7%, the opposite of today.",
+        "caption": "November: the opposite."
+      },
+      {
+        "i": 7,
+        "type": "calendarCta",
+        "from": 35.033,
+        "to": 40.867,
+        "voice": "Anthropic's next test: up to 303 million more shares can be sold January 5.",
+        "caption": "Next test: January 5."
+      },
+      {
+        "i": 8,
+        "type": "endCard",
+        "from": 40.867,
+        "to": 46.867,
+        "voice": "Save this one. All five numbers, free every Saturday.",
+        "caption": ""
+      }
+    ],
+    "narrator": "af_heart",
+    "drawingStyle": "pencil",
+    "account": "@fivebeforemonday",
+    "palette": "broadsheet",
+    "openingLayout": "stack",
+    "firstFrameFix": true,
+    "blocks": {
+      "lead": true,
+      "leadNumbers": [
+        "$144.70",
+        "0.9%",
+        "22120.9%",
+        "22125.7%",
+        "500"
+      ],
+      "loops": [
+        7
+      ],
+      "loop1": false,
+      "loop2": true,
+      "saveCard": true
+    },
+    "ab": null,
+    "trial": null
+  }
+}
