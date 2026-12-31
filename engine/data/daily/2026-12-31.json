@@ -1,0 +1,22 @@
+{
+  "date": "2026-12-31",
+  "lead": "Anthropic fell 5.65% to $144.70 after CEO Dario Amodei said it will move more researchers to security in January, even if that slows model development, following Google's disclosure that hackers stole code from two of its AI models.",
+  "ticker": "ANT",
+  "move": "-5.65%",
+  "why": [
+    "Amodei said Anthropic will devote more researchers to security in January, \"even if it slows down model development\", after Google disclosed hackers stole code from two of its AI models (Yahoo Finance).",
+    "The same night Elon Musk opened SpaceX's Grok 5 beta to select users, claiming it beat public frontier models on some internal benchmarks (Yahoo Finance).",
+    "A researcher reported that Claude's desktop app sent conversation titles to fraud-detection firm Sift; message contents were not included (Yahoo Finance).",
+    "Up to 303 million shares become eligible for sale on Jan 5, then up to 353 million each on Jan 19 and Feb 2 (Yahoo Finance).",
+    "The broad market fell too: S&P 500 -0.9% as oil and Treasury yields jumped on reports of possible further US strikes on Iran (Kiplinger)."
+  ],
+  "sources": [
+    {"url": "https://finance.yahoo.com/technology/article/anthropic-stock-sinks-as-ceo-prioritizes-security-and-musk-releases-grok-5-beta-155117857.html", "title": "Anthropic stock sinks as CEO prioritizes security and Musk releases Grok 5 beta", "published": "Dec 31, 2026"},
+    {"url": "https://finance.yahoo.com/markets/stocks/articles/anthropic-stock-loses-144-billion-194231787.html", "title": "Anthropic Stock Loses $144 Billion Amid Claude Privacy Scandal", "published": "Dec 31, 2026"},
+    {"url": "https://uk.investing.com/news/stock-market-news/why-is-anthropic-stock-sliding-today-93CH-5056329", "title": "Why is Anthropic stock sliding today?", "published": "Dec 31, 2026"},
+    {"url": "https://blockonomi.com/anthropic-pbc-ant-stock-plunges-6-90-as-ceo-urges-stronger-ai-security/", "title": "Anthropic PBC (ANT) Stock: Plunges 6.90% as CEO Urges Stronger AI Security", "published": "Dec 31, 2026"},
+    {"url": "https://kiplinger.com/investing/stocks/dow-slides-441-points-in-final-session-of-2026-stock-market-today", "title": "Dow Slides 441 Points in Final Session of 2026: Stock Market Today", "published": "Dec 31, 2026"},
+    {"url": "https://fortune.com/2026/11/30/anthropic-delays-next-ai-model-safety-shares-rise-dario-amodei/", "title": "Anthropic delays next AI model for safety; shares rise", "published": "Nov 30, 2026"}
+  ],
+  "reel": "plans/daily/2026-12-31.json"
+}
