@@ -1,0 +1,486 @@
+{
+  "week_end": "2027-01-01",
+  "made_by": "claude-code",
+  "items": [
+    {
+      "tag": "STORY",
+      "date": null,
+      "text": "Alphabet fell 1.59% to $285.55 on Tuesday, Dec. 29, after disclosing in an 8-K filing that an intruder copied code from two Gemini 4 models (Hydrogen and Carbon) on Dec. 24-25.",
+      "sources": [
+        {
+          "url": "https://financefeeds.com/google-stock-alphabet-8-k-gemini-4-code-theft/",
+          "title": "Google Stock Falls 1.6% After Alphabet Discloses Gemini 4 Code Theft in an 8-K",
+          "published": "Dec 30, 2026",
+          "quote": "Google stock fell 1.59% to $285.55 on Tuesday, December 29"
+        }
+      ]
+    },
+    {
+      "tag": "CAUSE",
+      "date": null,
+      "text": "Alphabet's filing describes a cyber intrusion into a standalone cloud testing environment hosting Gemini models.",
+      "sources": [
+        {
+          "url": "https://financefeeds.com/google-stock-alphabet-8-k-gemini-4-code-theft/",
+          "title": "Google Stock Falls 1.6% After Alphabet Discloses Gemini 4 Code Theft in an 8-K",
+          "published": "Dec 30, 2026",
+          "quote": "a cyber intrusion into a standalone cloud testing environment hosting Gemini models"
+        }
+      ]
+    },
+    {
+      "tag": "CAUSE",
+      "date": null,
+      "text": "The filing reports no signs of model tampering or insider involvement, and no access to customer, user or training data.",
+      "sources": [
+        {
+          "url": "https://financefeeds.com/google-stock-alphabet-8-k-gemini-4-code-theft/",
+          "title": "Google Stock Falls 1.6% After Alphabet Discloses Gemini 4 Code Theft in an 8-K",
+          "published": "Dec 30, 2026",
+          "quote": "the filing reports no signs of model tampering, insider involvement"
+        }
+      ]
+    },
+    {
+      "tag": "CAUSE",
+      "date": null,
+      "text": "Google has not confirmed whether model weights were stolen, which investingLive says leaves Wall Street unsure how bad the breach is.",
+      "sources": [
+        {
+          "url": "https://investinglive.com/news/google-s-gemini-ai-code-was-stolen-wall-street-still-doesn-t-know-how-bad-it-is/",
+          "title": "Google's Gemini AI code was stolen. Wall Street still doesn't know how bad it is",
+          "published": "Dec 30, 2026",
+          "quote": "Google has not confirmed that its model weights were stolen."
+        }
+      ]
+    },
+    {
+      "tag": "NUMBER",
+      "date": null,
+      "text": "Alphabet fell another 1.4% on Wednesday, Dec. 30, according to Reuters as cited by investingLive.",
+      "sources": [
+        {
+          "url": "https://investinglive.com/news/google-s-gemini-ai-code-was-stolen-wall-street-still-doesn-t-know-how-bad-it-is/",
+          "title": "Google's Gemini AI code was stolen. Wall Street still doesn't know how bad it is",
+          "published": "Dec 30, 2026",
+          "quote": "Alphabet was down another 1.4%"
+        }
+      ]
+    },
+    {
+      "tag": "CAUSE",
+      "date": null,
+      "text": "Other megacaps slipped on Dec. 29 too: Meta Platforms fell 0.97% and the Nasdaq Composite fell 0.61%.",
+      "sources": [
+        {
+          "url": "https://financefeeds.com/google-stock-alphabet-8-k-gemini-4-code-theft/",
+          "title": "Google Stock Falls 1.6% After Alphabet Discloses Gemini 4 Code Theft in an 8-K",
+          "published": "Dec 30, 2026",
+          "quote": "Meta Platforms fell 0.97%"
+        },
+        {
+          "url": "https://financefeeds.com/google-stock-alphabet-8-k-gemini-4-code-theft/",
+          "title": "Google Stock Falls 1.6% After Alphabet Discloses Gemini 4 Code Theft in an 8-K",
+          "published": "Dec 30, 2026",
+          "quote": "while the Nasdaq Composite fell 0.61%"
+        }
+      ]
+    },
+    {
+      "tag": "CAUSE",
+      "date": null,
+      "text": "Minutes of the Fed's Dec. 8-9 meeting, released Wednesday, Dec. 30, showed all participants backed the 25-basis-point rate increase and revealed a hawkish outlook for 2027.",
+      "sources": [
+        {
+          "url": "https://www.proactiveinvestors.com/companies/news/1104154/fed-minutes-signal-more-rate-hikes-ahead-in-2027-1104154.html",
+          "title": "Fed minutes signal more rate hikes ahead in 2027",
+          "published": "Dec 30, 2026",
+          "quote": "all participants supported the 25-basis-point rate increase agreed at the December 8-9 meeting"
+        },
+        {
+          "url": "https://www.proactiveinvestors.com/companies/news/1104154/fed-minutes-signal-more-rate-hikes-ahead-in-2027-1104154.html",
+          "title": "Fed minutes signal more rate hikes ahead in 2027",
+          "published": "Dec 30, 2026",
+          "quote": "The Federal Reserve's December meeting minutes have revealed a hawkish outlook for 2027"
+        }
+      ]
+    },
+    {
+      "tag": "CAUSE",
+      "date": null,
+      "text": "On Thursday, Dec. 31, the S&P 500 closed at 7,265.61, down 0.90%, after losses on Monday, Tuesday and Wednesday.",
+      "sources": [
+        {
+          "url": "https://www.stocktitan.net/articles/stock-market-today-live-december-31-2026",
+          "title": "Stock Market Today, December 31, 2026: S&P 500 Falls for a Fourth Month in a Row",
+          "published": "Dec 31, 2026",
+          "quote": "The S&P 500 closed at 7,265.61"
+        }
+      ]
+    },
+    {
+      "tag": "CAUSE",
+      "date": null,
+      "text": "Oil rose on Dec. 31 on fears of new US attacks on Iran, with Brent crude jumping 7%.",
+      "sources": [
+        {
+          "url": "https://www.stocktitan.net/articles/stock-market-today-live-december-31-2026",
+          "title": "Stock Market Today, December 31, 2026: S&P 500 Falls for a Fourth Month in a Row",
+          "published": "Dec 31, 2026",
+          "quote": "Oil rose on fears of new US attacks on Iran"
+        },
+        {
+          "url": "https://en.oninvest.com/article/2026-in-miniature-u-s-stocks-ended-the-year-on-a-down-note-it-was-the-weakest-year-since-2022",
+          "title": "\"2026 in Miniature\": U.S. Stocks Ended the Year on a Down Note. It Was the Weakest Year Since 2022",
+          "published": "Dec 31, 2026",
+          "quote": "Brent crude oil prices jumped 7% amid the possibility of renewed military strikes against Iran."
+        }
+      ]
+    },
+    {
+      "tag": "CAUSE",
+      "date": null,
+      "text": "The 10-year Treasury yield rose to 5.21% from 5.06% on Dec. 31.",
+      "sources": [
+        {
+          "url": "https://www.stocktitan.net/articles/stock-market-today-live-december-31-2026",
+          "title": "Stock Market Today, December 31, 2026: S&P 500 Falls for a Fourth Month in a Row",
+          "published": "Dec 31, 2026",
+          "quote": "The 10-year Treasury yield rose to 5.21% from 5.06%"
+        }
+      ]
+    },
+    {
+      "tag": "NUMBER",
+      "date": null,
+      "text": "Chip stocks led the final-day drop: Micron closed down 2.61%, AMD 1.41%, Nvidia 1.33% and Broadcom 1.74%.",
+      "sources": [
+        {
+          "url": "https://www.stocktitan.net/articles/stock-market-today-live-december-31-2026",
+          "title": "Stock Market Today, December 31, 2026: S&P 500 Falls for a Fourth Month in a Row",
+          "published": "Dec 31, 2026",
+          "quote": "Micron (MU) closed down 2.61%, Advanced Micro Devices (AMD) 1.41%, Nvidia (NVDA) 1.33% and Broadcom (AVGO) 1.74%."
+        }
+      ]
+    },
+    {
+      "tag": "NUMBER",
+      "date": null,
+      "text": "Nvidia closed at $140.11 on Dec. 29, down 1.23%, as the 10-year Treasury yield ended at 5.07%.",
+      "sources": [
+        {
+          "url": "https://www.heygotrade.com/en/news/nvidia-nvda-stock-news-december-30-2026/",
+          "title": "Nvidia Stock (NVDA) Falls 1.2% as Chip Stocks Slide (Dec 29)",
+          "published": "Dec 30, 2026",
+          "quote": "closed at $140.11 on December 29, 2026, down 1.23%"
+        },
+        {
+          "url": "https://www.heygotrade.com/en/news/nvidia-nvda-stock-news-december-30-2026/",
+          "title": "Nvidia Stock (NVDA) Falls 1.2% as Chip Stocks Slide (Dec 29)",
+          "published": "Dec 30, 2026",
+          "quote": "ended at 5.07%, up 3.0 basis points"
+        }
+      ]
+    },
+    {
+      "tag": "CONTEXT",
+      "date": null,
+      "text": "President Trump said on Sunday, Dec. 27, he would not sign the chip export control bill, which bans sales of Nvidia's more advanced Blackwell chips to China; it becomes law on Jan. 1 without his signature.",
+      "sources": [
+        {
+          "url": "https://www.washingtontimes.com/news/2026/dec/27/donald-trump-says-wont-sign-chips-export-control-bill-become-law/",
+          "title": "Trump says he won't sign chips export control bill but it can become law without him",
+          "published": "Dec 27, 2026",
+          "quote": "will become law on Jan. 1"
+        },
+        {
+          "url": "https://www.washingtontimes.com/news/2026/dec/27/donald-trump-says-wont-sign-chips-export-control-bill-become-law/",
+          "title": "Trump says he won't sign chips export control bill but it can become law without him",
+          "published": "Dec 27, 2026",
+          "quote": "banning the sale of Nvidia's more advanced Blackwell chips to China"
+        }
+      ]
+    },
+    {
+      "tag": "CONTEXT",
+      "date": null,
+      "text": "The export law takes effect on Friday, Jan. 1; AP said chip stocks had weakened in the run-up to it.",
+      "sources": [
+        {
+          "url": "https://www.heygotrade.com/en/news/nvidia-nvda-stock-news-december-30-2026/",
+          "title": "Nvidia Stock (NVDA) Falls 1.2% as Chip Stocks Slide (Dec 29)",
+          "published": "Dec 30, 2026",
+          "quote": "which takes effect on Friday, January 1"
+        }
+      ]
+    },
+    {
+      "tag": "NUMBER",
+      "date": null,
+      "text": "The S&P 500 rose 6.1% in 2026, its fourth yearly gain in a row and the smallest of the four, after 16.4% in 2025.",
+      "sources": [
+        {
+          "url": "https://www.stocktitan.net/articles/stock-market-today-live-december-31-2026",
+          "title": "Stock Market Today, December 31, 2026: S&P 500 Falls for a Fourth Month in a Row",
+          "published": "Dec 31, 2026",
+          "quote": "For the year it rose 6.1%"
+        }
+      ]
+    },
+    {
+      "tag": "NUMBER",
+      "date": null,
+      "text": "Apple rose nearly 24% in 2026, while Nvidia lost about 28% since the start of the year.",
+      "sources": [
+        {
+          "url": "https://en.oninvest.com/article/2026-in-miniature-u-s-stocks-ended-the-year-on-a-down-note-it-was-the-weakest-year-since-2022",
+          "title": "\"2026 in Miniature\": U.S. Stocks Ended the Year on a Down Note. It Was the Weakest Year Since 2022",
+          "published": "Dec 31, 2026",
+          "quote": "its stock has risen by nearly 24% over the past year"
+        },
+        {
+          "url": "https://en.oninvest.com/article/2026-in-miniature-u-s-stocks-ended-the-year-on-a-down-note-it-was-the-weakest-year-since-2022",
+          "title": "\"2026 in Miniature\": U.S. Stocks Ended the Year on a Down Note. It Was the Weakest Year Since 2022",
+          "published": "Dec 31, 2026",
+          "quote": "have lost about 28% since the beginning of the year"
+        }
+      ]
+    },
+    {
+      "tag": "CONTEXT",
+      "date": null,
+      "text": "Oninvest tied the year-end weakness to concerns the Fed will keep raising rates next year and to doubts about the sustainability of the AI boom.",
+      "sources": [
+        {
+          "url": "https://en.oninvest.com/article/2026-in-miniature-u-s-stocks-ended-the-year-on-a-down-note-it-was-the-weakest-year-since-2022",
+          "title": "\"2026 in Miniature\": U.S. Stocks Ended the Year on a Down Note. It Was the Weakest Year Since 2022",
+          "published": "Dec 31, 2026",
+          "quote": "investor concerns that the U.S. Federal Reserve will continue to raise interest rates next year"
+        },
+        {
+          "url": "https://en.oninvest.com/article/2026-in-miniature-u-s-stocks-ended-the-year-on-a-down-note-it-was-the-weakest-year-since-2022",
+          "title": "\"2026 in Miniature\": U.S. Stocks Ended the Year on a Down Note. It Was the Weakest Year Since 2022",
+          "published": "Dec 31, 2026",
+          "quote": "doubts about the sustainability of the AI boom"
+        }
+      ]
+    },
+    {
+      "tag": "NUMBER",
+      "date": null,
+      "text": "Brent crude gained 48% in 2026, CNBC reported.",
+      "sources": [
+        {
+          "url": "https://www.stocktitan.net/articles/stock-market-today-live-december-31-2026",
+          "title": "Stock Market Today, December 31, 2026: S&P 500 Falls for a Fourth Month in a Row",
+          "published": "Dec 31, 2026",
+          "quote": "Brent gained 48% in 2026, CNBC reported."
+        }
+      ]
+    },
+    {
+      "tag": "CAUSE",
+      "date": null,
+      "text": "Tesla fell 2% to $385.83 in midday trading on Monday, Dec. 28; it reportedly sold its first Cybercab for $29,990.",
+      "sources": [
+        {
+          "url": "https://www.marketbeat.com/instant-alerts/price-tesla-nasdaq-tsla-stock-falls-2-heres-what-happened-2026-12-28/",
+          "title": "Tesla (NASDAQ:TSLA) Stock Falls 2% - Here's What Happened",
+          "published": "Dec 28, 2026",
+          "quote": "Tesla shares fell 2% to $385.83 in Monday mid-day trading"
+        },
+        {
+          "url": "https://www.marketbeat.com/instant-alerts/price-tesla-nasdaq-tsla-stock-falls-2-heres-what-happened-2026-12-28/",
+          "title": "Tesla (NASDAQ:TSLA) Stock Falls 2% - Here's What Happened",
+          "published": "Dec 28, 2026",
+          "quote": "Tesla also reportedly sold its first $29,990 Cybercab"
+        }
+      ]
+    },
+    {
+      "tag": "CONTEXT",
+      "date": null,
+      "text": "MarketBeat says Q4 delivery estimates of about 479,600 vehicles would fall short of the roughly 483,900 needed to match Tesla's prior quarterly record.",
+      "sources": [
+        {
+          "url": "https://www.marketbeat.com/instant-alerts/price-tesla-nasdaq-tsla-stock-falls-2-heres-what-happened-2026-12-28/",
+          "title": "Tesla (NASDAQ:TSLA) Stock Falls 2% - Here's What Happened",
+          "published": "Dec 28, 2026",
+          "quote": "estimates of about 479,600 vehicles would fall short of the roughly 483,900 needed to match Tesla's prior quarterly record"
+        }
+      ]
+    },
+    {
+      "tag": "CONTEXT",
+      "date": null,
+      "text": "Broadcom closed at $404.12 on Monday, Dec. 28, its first finish above $400 since Aug. 13, and paid a $0.72 dividend on Dec. 31.",
+      "sources": [
+        {
+          "url": "https://financefeeds.com/avgo-stock-above-400-erste-upgrade-dividend/",
+          "title": "AVGO Stock Back Above $400: Erste Upgrade and a $0.72 Dividend Paid December 31",
+          "published": "Dec 29, 2026",
+          "quote": "AVGO stock closed at $404.12 on Monday, December 28, its first finish above $400 since August 13"
+        },
+        {
+          "url": "https://financefeeds.com/avgo-stock-above-400-erste-upgrade-dividend/",
+          "title": "AVGO Stock Back Above $400: Erste Upgrade and a $0.72 Dividend Paid December 31",
+          "published": "Dec 29, 2026",
+          "quote": "The AVGO dividend of $0.72 is payable on December 31"
+        }
+      ]
+    },
+    {
+      "tag": "BULL",
+      "date": null,
+      "text": "Erste Group analyst Hans Engel upgraded Broadcom to Buy from Hold on Dec. 23.",
+      "sources": [
+        {
+          "url": "https://financefeeds.com/avgo-stock-above-400-erste-upgrade-dividend/",
+          "title": "AVGO Stock Back Above $400: Erste Upgrade and a $0.72 Dividend Paid December 31",
+          "published": "Dec 29, 2026",
+          "quote": "Erste Group analyst Hans Engel upgraded Broadcom to Buy from Hold"
+        }
+      ]
+    },
+    {
+      "tag": "BULL",
+      "date": null,
+      "text": "Trefis argues Alphabet holders should watch its cash rather than the breach: the business brought in about $180 billion in cash over four quarters.",
+      "sources": [
+        {
+          "url": "https://www.trefis.com/stock/goog/articles/640403/own-alphabet-watch-its-cash-not-the-gemini-breach/2026-12-30",
+          "title": "Own Alphabet? Watch Its Cash, Not The Gemini Breach",
+          "published": "Dec 30, 2026",
+          "quote": "brought in about $180 billion in cash over the past four quarters"
+        }
+      ]
+    },
+    {
+      "tag": "BEAR",
+      "date": null,
+      "text": "Trefis notes Alphabet kept only about $20 billion of that as free cash flow after data center spending, and the stock closed Dec. 29 about 29% below its May high.",
+      "sources": [
+        {
+          "url": "https://www.trefis.com/stock/goog/articles/640403/own-alphabet-watch-its-cash-not-the-gemini-breach/2026-12-30",
+          "title": "Own Alphabet? Watch Its Cash, Not The Gemini Breach",
+          "published": "Dec 30, 2026",
+          "quote": "it kept only about $20 billion as free cash flow"
+        },
+        {
+          "url": "https://www.trefis.com/stock/goog/articles/640403/own-alphabet-watch-its-cash-not-the-gemini-breach/2026-12-30",
+          "title": "Own Alphabet? Watch Its Cash, Not The Gemini Breach",
+          "published": "Dec 30, 2026",
+          "quote": "the stock closed Tuesday about 29% below its May high"
+        }
+      ]
+    },
+    {
+      "tag": "BEAR",
+      "date": null,
+      "text": "investingLive says it is unclear whether the attacker took only code or the Gemini model weights, which would matter far more.",
+      "sources": [
+        {
+          "url": "https://investinglive.com/news/google-s-gemini-ai-code-was-stolen-wall-street-still-doesn-t-know-how-bad-it-is/",
+          "title": "Google's Gemini AI code was stolen. Wall Street still doesn't know how bad it is",
+          "published": "Dec 30, 2026",
+          "quote": "Google has not confirmed that its model weights were stolen."
+        }
+      ]
+    },
+    {
+      "tag": "EVENT",
+      "date": "2027-01-02",
+      "text": "Tesla is expected to report Q4 2026 deliveries on Saturday, Jan. 2, 2027 (date not yet announced); Visible Alpha consensus is about 477,000 vehicles versus a 497,099 record.",
+      "sources": [
+        {
+          "url": "https://admiralmarkets.com/analytics/traders-blog/tesla-q4-2026-deliveries",
+          "title": "Tesla Q4 2026 Deliveries: Analysts Expect 477,000. Can Tesla Break Its 497,099 Record?",
+          "published": "Dec 23, 2026",
+          "quote": "On that pattern, the next release would fall on Saturday 2 January 2027."
+        },
+        {
+          "url": "https://admiralmarkets.com/analytics/traders-blog/tesla-q4-2026-deliveries",
+          "title": "Tesla Q4 2026 Deliveries: Analysts Expect 477,000. Can Tesla Break Its 497,099 Record?",
+          "published": "Dec 23, 2026",
+          "quote": "The quarterly record stands higher, at 497,099 vehicles."
+        }
+      ]
+    },
+    {
+      "tag": "EVENT",
+      "date": "2027-01-04",
+      "text": "US markets reopen on Monday, Jan. 4, after the New Year's Day holiday.",
+      "sources": [
+        {
+          "url": "https://www.stocktitan.net/articles/stock-market-today-live-december-31-2026",
+          "title": "Stock Market Today, December 31, 2026: S&P 500 Falls for a Fourth Month in a Row",
+          "published": "Dec 31, 2026",
+          "quote": "the next regular session is on Monday, January 4"
+        }
+      ]
+    },
+    {
+      "tag": "EVENT",
+      "date": "2027-01-05",
+      "text": "Up to 303 million more Anthropic shares can be sold from Jan. 5 as lockups expire.",
+      "sources": [
+        {
+          "url": "https://www.stocktitan.net/articles/stock-market-today-live-december-31-2026",
+          "title": "Stock Market Today, December 31, 2026: S&P 500 Falls for a Fourth Month in a Row",
+          "published": "Dec 31, 2026",
+          "quote": "up to 303 million more Anthropic shares can be sold from January 5"
+        }
+      ]
+    },
+    {
+      "tag": "EVENT",
+      "date": "2027-01-08",
+      "text": "The Labor Department publishes the December jobs report on Friday, Jan. 8, at 8:30 a.m. ET.",
+      "sources": [
+        {
+          "url": "https://www.stocktitan.net/articles/stock-market-today-live-december-31-2026",
+          "title": "Stock Market Today, December 31, 2026: S&P 500 Falls for a Fourth Month in a Row",
+          "published": "Dec 31, 2026",
+          "quote": "The Labor Department publishes its December jobs report on Friday, January 8, at 8:30 a.m. ET."
+        }
+      ]
+    }
+  ],
+  "reels": [
+    {
+      "topic": "Gemini 4 code stolen over Christmas",
+      "hook": "Hackers copied Google's Gemini 4 code over Christmas.",
+      "figure": "-1.59%",
+      "why": "Alphabet disclosed the theft of AI model code in an SEC filing and fell two days running.",
+      "item": 0
+    },
+    {
+      "topic": "Fed minutes point to more hikes",
+      "hook": "The Fed says more rate hikes are coming in 2027.",
+      "figure": "25 basis points",
+      "why": "Higher rates weigh hardest on richly valued tech stocks.",
+      "item": 6
+    },
+    {
+      "topic": "2026 scorecard: Apple vs Nvidia",
+      "hook": "Apple up 24%. Nvidia down 28%. Same year.",
+      "figure": "about 28%",
+      "why": "The AI chip leader was 2026's big-tech laggard while Apple led.",
+      "item": 15
+    },
+    {
+      "topic": "Tesla Q4 deliveries this weekend",
+      "hook": "Tesla needs 497,099 cars to set a record.",
+      "figure": "477,000",
+      "why": "Saturday's delivery number sets the tone for Tesla's first trading day of 2027.",
+      "item": 25
+    },
+    {
+      "topic": "China chip export law takes effect",
+      "hook": "Nvidia's Blackwell is now banned from China by law.",
+      "figure": "Jan. 1",
+      "why": "The law took effect without Trump's signature and chip stocks slid into it.",
+      "item": 12
+    }
+  ]
+}
