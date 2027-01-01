@@ -1,0 +1,938 @@
+{
+  "snapshot": {
+    "as_of": "2027-01-01",
+    "week_start": "2026-12-28",
+    "week_end": "2027-01-01",
+    "stocks": {
+      "NVDA": {
+        "name": "Nvidia",
+        "close": 134.85,
+        "close_date": "2026-12-31",
+        "prev_week_close": 141.83,
+        "week_pct": -4.92,
+        "day_pct": -1.33,
+        "month_pct": -13.93,
+        "high_52w": 239.24,
+        "high_52w_date": "2026-10-06",
+        "from_high_pct": -43.63,
+        "week_closes": [
+          [
+            "2026-12-28",
+            141.85
+          ],
+          [
+            "2026-12-29",
+            140.11
+          ],
+          [
+            "2026-12-30",
+            136.67
+          ],
+          [
+            "2026-12-31",
+            134.85
+          ]
+        ],
+        "shares": 24000000000,
+        "shares_date": "2026-12-07",
+        "market_cap": 3236400000000
+      },
+      "AAPL": {
+        "name": "Apple",
+        "close": 337.33,
+        "close_date": "2026-12-31",
+        "prev_week_close": 345.67,
+        "week_pct": -2.41,
+        "day_pct": -0.78,
+        "month_pct": -3.95,
+        "high_52w": 358.54,
+        "high_52w_date": "2026-11-27",
+        "from_high_pct": -5.92,
+        "week_closes": [
+          [
+            "2026-12-28",
+            343.76
+          ],
+          [
+            "2026-12-29",
+            343.4
+          ],
+          [
+            "2026-12-30",
+            339.98
+          ],
+          [
+            "2026-12-31",
+            337.33
+          ]
+        ],
+        "shares": 14532182000,
+        "shares_date": "2026-10-23",
+        "market_cap": 4902140954060
+      },
+      "MSFT": {
+        "name": "Microsoft",
+        "close": 457.31,
+        "close_date": "2026-12-31",
+        "prev_week_close": 466.63,
+        "week_pct": -2.0,
+        "day_pct": -1.05,
+        "month_pct": -3.82,
+        "high_52w": 555.8,
+        "high_52w_date": "2026-11-04",
+        "from_high_pct": -17.72,
+        "week_closes": [
+          [
+            "2026-12-28",
+            463.73
+          ],
+          [
+            "2026-12-29",
+            461.84
+          ],
+          [
+            "2026-12-30",
+            462.17
+          ],
+          [
+            "2026-12-31",
+            457.31
+          ]
+        ],
+        "shares": 7426194552,
+        "shares_date": "2026-10-22",
+        "market_cap": 3396073030575
+      },
+      "GOOGL": {
+        "name": "Alphabet",
+        "close": 281.25,
+        "close_date": "2026-12-31",
+        "prev_week_close": 292.91,
+        "week_pct": -3.98,
+        "day_pct": -0.28,
+        "month_pct": -6.24,
+        "high_52w": 402.62,
+        "high_52w_date": "2026-05-13",
+        "from_high_pct": -30.15,
+        "week_closes": [
+          [
+            "2026-12-28",
+            290.16
+          ],
+          [
+            "2026-12-29",
+            285.55
+          ],
+          [
+            "2026-12-30",
+            282.05
+          ],
+          [
+            "2026-12-31",
+            281.25
+          ]
+        ]
+      },
+      "AMZN": {
+        "name": "Amazon",
+        "close": 270.02,
+        "close_date": "2026-12-31",
+        "prev_week_close": 274.21,
+        "week_pct": -1.53,
+        "day_pct": -0.67,
+        "month_pct": 2.87,
+        "high_52w": 284.02,
+        "high_52w_date": "2026-08-03",
+        "from_high_pct": -4.93,
+        "week_closes": [
+          [
+            "2026-12-28",
+            274.04
+          ],
+          [
+            "2026-12-29",
+            273.99
+          ],
+          [
+            "2026-12-30",
+            271.84
+          ],
+          [
+            "2026-12-31",
+            270.02
+          ]
+        ],
+        "shares": 10813138306,
+        "shares_date": "2026-10-21",
+        "market_cap": 2919763605386
+      },
+      "META": {
+        "name": "Meta",
+        "close": 703.13,
+        "close_date": "2026-12-31",
+        "prev_week_close": 736.89,
+        "week_pct": -4.58,
+        "day_pct": -0.29,
+        "month_pct": 8.51,
+        "high_52w": 777.59,
+        "high_52w_date": "2026-09-24",
+        "from_high_pct": -9.58,
+        "week_closes": [
+          [
+            "2026-12-28",
+            729.11
+          ],
+          [
+            "2026-12-29",
+            722.07
+          ],
+          [
+            "2026-12-30",
+            705.19
+          ],
+          [
+            "2026-12-31",
+            703.13
+          ]
+        ]
+      },
+      "AVGO": {
+        "name": "Broadcom",
+        "close": 386.85,
+        "close_date": "2026-12-31",
+        "prev_week_close": 398.38,
+        "week_pct": -2.89,
+        "day_pct": -1.74,
+        "month_pct": 13.16,
+        "high_52w": 481.57,
+        "high_52w_date": "2026-06-02",
+        "from_high_pct": -19.67,
+        "week_closes": [
+          [
+            "2026-12-28",
+            404.12
+          ],
+          [
+            "2026-12-29",
+            397.98
+          ],
+          [
+            "2026-12-30",
+            393.69
+          ],
+          [
+            "2026-12-31",
+            386.85
+          ]
+        ],
+        "shares": 4783976303,
+        "shares_date": "2026-11-27",
+        "market_cap": 1850681232816
+      },
+      "TSLA": {
+        "name": "Tesla",
+        "close": 389.99,
+        "close_date": "2026-12-31",
+        "prev_week_close": 393.52,
+        "week_pct": -0.9,
+        "day_pct": 0.63,
+        "month_pct": -8.12,
+        "high_52w": 451.67,
+        "high_52w_date": "2026-01-05",
+        "from_high_pct": -13.66,
+        "week_closes": [
+          [
+            "2026-12-28",
+            385.83
+          ],
+          [
+            "2026-12-29",
+            384.24
+          ],
+          [
+            "2026-12-30",
+            387.54
+          ],
+          [
+            "2026-12-31",
+            389.99
+          ]
+        ],
+        "shares": 3952757946,
+        "shares_date": "2026-10-15",
+        "market_cap": 1541536071361
+      }
+    },
+    "indices": {
+      "^NDX": {
+        "name": "Nasdaq-100",
+        "close": 27264.36,
+        "close_date": "2026-12-31",
+        "prev_week_close": 28003.51,
+        "week_pct": -2.64,
+        "day_pct": -1.06,
+        "month_pct": -0.94,
+        "high_52w": 31224.47,
+        "high_52w_date": "2026-10-06",
+        "from_high_pct": -12.68,
+        "week_closes": [
+          [
+            "2026-12-28",
+            27924.63
+          ],
+          [
+            "2026-12-29",
+            27755.77
+          ],
+          [
+            "2026-12-30",
+            27555.18
+          ],
+          [
+            "2026-12-31",
+            27264.36
+          ]
+        ]
+      },
+      "^GSPC": {
+        "name": "S&P 500",
+        "close": 7265.61,
+        "close_date": "2026-12-31",
+        "prev_week_close": 7430.93,
+        "week_pct": -2.22,
+        "day_pct": -0.9,
+        "month_pct": -1.87,
+        "high_52w": 7818.93,
+        "high_52w_date": "2026-10-06",
+        "from_high_pct": -7.08,
+        "week_closes": [
+          [
+            "2026-12-28",
+            7418.97
+          ],
+          [
+            "2026-12-29",
+            7393.4
+          ],
+          [
+            "2026-12-30",
+            7331.44
+          ],
+          [
+            "2026-12-31",
+            7265.61
+          ]
+        ]
+      },
+      "^SOX": {
+        "name": "Chip index (SOX)",
+        "close": 9339.92,
+        "close_date": "2026-12-31",
+        "prev_week_close": 9743.25,
+        "week_pct": -4.14,
+        "day_pct": -1.6,
+        "month_pct": -5.5,
+        "high_52w": 14634.72,
+        "high_52w_date": "2026-06-22",
+        "from_high_pct": -36.18,
+        "week_closes": [
+          [
+            "2026-12-28",
+            9825.07
+          ],
+          [
+            "2026-12-29",
+            9634.8
+          ],
+          [
+            "2026-12-30",
+            9491.35
+          ],
+          [
+            "2026-12-31",
+            9339.92
+          ]
+        ]
+      }
+    },
+    "sources": [
+      "Yahoo Finance",
+      "SEC EDGAR (shares outstanding)"
+    ]
+  },
+  "research_dropped": [],
+  "evidence": [
+    {
+      "id": "E1",
+      "tag": "STORY",
+      "date": null,
+      "text": "Alphabet fell 1.59% to $285.55 on Tuesday, Dec. 29, after disclosing in an 8-K filing that an intruder copied code from two Gemini 4 models (Hydrogen and Carbon) on Dec. 24-25.",
+      "sources": [
+        {
+          "url": "https://financefeeds.com/google-stock-alphabet-8-k-gemini-4-code-theft/",
+          "title": "Google Stock Falls 1.6% After Alphabet Discloses Gemini 4 Code Theft in an 8-K",
+          "cited_text": "Google stock fell 1.59% to $285.55 on Tuesday, December 29",
+          "outlet": "financefeeds.com",
+          "page_age": "Dec 30, 2026",
+          "verified": true
+        }
+      ]
+    },
+    {
+      "id": "E2",
+      "tag": "CAUSE",
+      "date": null,
+      "text": "Alphabet's filing describes a cyber intrusion into a standalone cloud testing environment hosting Gemini models.",
+      "sources": [
+        {
+          "url": "https://financefeeds.com/google-stock-alphabet-8-k-gemini-4-code-theft/",
+          "title": "Google Stock Falls 1.6% After Alphabet Discloses Gemini 4 Code Theft in an 8-K",
+          "cited_text": "a cyber intrusion into a standalone cloud testing environment hosting Gemini models",
+          "outlet": "financefeeds.com",
+          "page_age": "Dec 30, 2026",
+          "verified": true
+        }
+      ]
+    },
+    {
+      "id": "E3",
+      "tag": "CAUSE",
+      "date": null,
+      "text": "The filing reports no signs of model tampering or insider involvement, and no access to customer, user or training data.",
+      "sources": [
+        {
+          "url": "https://financefeeds.com/google-stock-alphabet-8-k-gemini-4-code-theft/",
+          "title": "Google Stock Falls 1.6% After Alphabet Discloses Gemini 4 Code Theft in an 8-K",
+          "cited_text": "the filing reports no signs of model tampering, insider involvement",
+          "outlet": "financefeeds.com",
+          "page_age": "Dec 30, 2026",
+          "verified": true
+        }
+      ]
+    },
+    {
+      "id": "E4",
+      "tag": "CAUSE",
+      "date": null,
+      "text": "Google has not confirmed whether model weights were stolen, which investingLive says leaves Wall Street unsure how bad the breach is.",
+      "sources": [
+        {
+          "url": "https://investinglive.com/news/google-s-gemini-ai-code-was-stolen-wall-street-still-doesn-t-know-how-bad-it-is/",
+          "title": "Google's Gemini AI code was stolen. Wall Street still doesn't know how bad it is",
+          "cited_text": "Google has not confirmed that its model weights were stolen.",
+          "outlet": "investinglive.com",
+          "page_age": "Dec 30, 2026",
+          "verified": true
+        }
+      ]
+    },
+    {
+      "id": "E5",
+      "tag": "NUMBER",
+      "date": null,
+      "text": "Alphabet fell another 1.4% on Wednesday, Dec. 30, according to Reuters as cited by investingLive.",
+      "sources": [
+        {
+          "url": "https://investinglive.com/news/google-s-gemini-ai-code-was-stolen-wall-street-still-doesn-t-know-how-bad-it-is/",
+          "title": "Google's Gemini AI code was stolen. Wall Street still doesn't know how bad it is",
+          "cited_text": "Alphabet was down another 1.4%",
+          "outlet": "investinglive.com",
+          "page_age": "Dec 30, 2026",
+          "verified": true
+        }
+      ]
+    },
+    {
+      "id": "E6",
+      "tag": "CAUSE",
+      "date": null,
+      "text": "Other megacaps slipped on Dec. 29 too: Meta Platforms fell 0.97% and the Nasdaq Composite fell 0.61%.",
+      "sources": [
+        {
+          "url": "https://financefeeds.com/google-stock-alphabet-8-k-gemini-4-code-theft/",
+          "title": "Google Stock Falls 1.6% After Alphabet Discloses Gemini 4 Code Theft in an 8-K",
+          "cited_text": "Meta Platforms fell 0.97%",
+          "outlet": "financefeeds.com",
+          "page_age": "Dec 30, 2026",
+          "verified": true
+        },
+        {
+          "url": "https://financefeeds.com/google-stock-alphabet-8-k-gemini-4-code-theft/",
+          "title": "Google Stock Falls 1.6% After Alphabet Discloses Gemini 4 Code Theft in an 8-K",
+          "cited_text": "while the Nasdaq Composite fell 0.61%",
+          "outlet": "financefeeds.com",
+          "page_age": "Dec 30, 2026",
+          "verified": true
+        }
+      ]
+    },
+    {
+      "id": "E7",
+      "tag": "CAUSE",
+      "date": null,
+      "text": "Minutes of the Fed's Dec. 8-9 meeting, released Wednesday, Dec. 30, showed all participants backed the 25-basis-point rate increase and revealed a hawkish outlook for 2027.",
+      "sources": [
+        {
+          "url": "https://www.proactiveinvestors.com/companies/news/1104154/fed-minutes-signal-more-rate-hikes-ahead-in-2027-1104154.html",
+          "title": "Fed minutes signal more rate hikes ahead in 2027",
+          "cited_text": "all participants supported the 25-basis-point rate increase agreed at the December 8-9 meeting",
+          "outlet": "proactiveinvestors.com",
+          "page_age": "Dec 30, 2026",
+          "verified": true
+        },
+        {
+          "url": "https://www.proactiveinvestors.com/companies/news/1104154/fed-minutes-signal-more-rate-hikes-ahead-in-2027-1104154.html",
+          "title": "Fed minutes signal more rate hikes ahead in 2027",
+          "cited_text": "The Federal Reserve's December meeting minutes have revealed a hawkish outlook for 2027",
+          "outlet": "proactiveinvestors.com",
+          "page_age": "Dec 30, 2026",
+          "verified": true
+        }
+      ]
+    },
+    {
+      "id": "E8",
+      "tag": "CAUSE",
+      "date": null,
+      "text": "On Thursday, Dec. 31, the S&P 500 closed at 7,265.61, down 0.90%, after losses on Monday, Tuesday and Wednesday.",
+      "sources": [
+        {
+          "url": "https://www.stocktitan.net/articles/stock-market-today-live-december-31-2026",
+          "title": "Stock Market Today, December 31, 2026: S&P 500 Falls for a Fourth Month in a Row",
+          "cited_text": "The S&P 500 closed at 7,265.61",
+          "outlet": "stocktitan.net",
+          "page_age": "Dec 31, 2026",
+          "verified": true
+        }
+      ]
+    },
+    {
+      "id": "E9",
+      "tag": "CAUSE",
+      "date": null,
+      "text": "Oil rose on Dec. 31 on fears of new US attacks on Iran, with Brent crude jumping 7%.",
+      "sources": [
+        {
+          "url": "https://www.stocktitan.net/articles/stock-market-today-live-december-31-2026",
+          "title": "Stock Market Today, December 31, 2026: S&P 500 Falls for a Fourth Month in a Row",
+          "cited_text": "Oil rose on fears of new US attacks on Iran",
+          "outlet": "stocktitan.net",
+          "page_age": "Dec 31, 2026",
+          "verified": true
+        },
+        {
+          "url": "https://en.oninvest.com/article/2026-in-miniature-u-s-stocks-ended-the-year-on-a-down-note-it-was-the-weakest-year-since-2022",
+          "title": "\"2026 in Miniature\": U.S. Stocks Ended the Year on a Down Note. It Was the Weakest Year Since 2022",
+          "cited_text": "Brent crude oil prices jumped 7% amid the possibility of renewed military strikes against Iran.",
+          "outlet": "en.oninvest.com",
+          "page_age": "Dec 31, 2026",
+          "verified": true
+        }
+      ]
+    },
+    {
+      "id": "E10",
+      "tag": "CAUSE",
+      "date": null,
+      "text": "The 10-year Treasury yield rose to 5.21% from 5.06% on Dec. 31.",
+      "sources": [
+        {
+          "url": "https://www.stocktitan.net/articles/stock-market-today-live-december-31-2026",
+          "title": "Stock Market Today, December 31, 2026: S&P 500 Falls for a Fourth Month in a Row",
+          "cited_text": "The 10-year Treasury yield rose to 5.21% from 5.06%",
+          "outlet": "stocktitan.net",
+          "page_age": "Dec 31, 2026",
+          "verified": true
+        }
+      ]
+    },
+    {
+      "id": "E11",
+      "tag": "NUMBER",
+      "date": null,
+      "text": "Chip stocks led the final-day drop: Micron closed down 2.61%, AMD 1.41%, Nvidia 1.33% and Broadcom 1.74%.",
+      "sources": [
+        {
+          "url": "https://www.stocktitan.net/articles/stock-market-today-live-december-31-2026",
+          "title": "Stock Market Today, December 31, 2026: S&P 500 Falls for a Fourth Month in a Row",
+          "cited_text": "Micron (MU) closed down 2.61%, Advanced Micro Devices (AMD) 1.41%, Nvidia (NVDA) 1.33% and Broadcom (AVGO) 1.74%.",
+          "outlet": "stocktitan.net",
+          "page_age": "Dec 31, 2026",
+          "verified": true
+        }
+      ]
+    },
+    {
+      "id": "E12",
+      "tag": "NUMBER",
+      "date": null,
+      "text": "Nvidia closed at $140.11 on Dec. 29, down 1.23%, as the 10-year Treasury yield ended at 5.07%.",
+      "sources": [
+        {
+          "url": "https://www.heygotrade.com/en/news/nvidia-nvda-stock-news-december-30-2026/",
+          "title": "Nvidia Stock (NVDA) Falls 1.2% as Chip Stocks Slide (Dec 29)",
+          "cited_text": "closed at $140.11 on December 29, 2026, down 1.23%",
+          "outlet": "heygotrade.com",
+          "page_age": "Dec 30, 2026",
+          "verified": true
+        },
+        {
+          "url": "https://www.heygotrade.com/en/news/nvidia-nvda-stock-news-december-30-2026/",
+          "title": "Nvidia Stock (NVDA) Falls 1.2% as Chip Stocks Slide (Dec 29)",
+          "cited_text": "ended at 5.07%, up 3.0 basis points",
+          "outlet": "heygotrade.com",
+          "page_age": "Dec 30, 2026",
+          "verified": true
+        }
+      ]
+    },
+    {
+      "id": "E13",
+      "tag": "CONTEXT",
+      "date": null,
+      "text": "President Trump said on Sunday, Dec. 27, he would not sign the chip export control bill, which bans sales of Nvidia's more advanced Blackwell chips to China; it becomes law on Jan. 1 without his signature.",
+      "sources": [
+        {
+          "url": "https://www.washingtontimes.com/news/2026/dec/27/donald-trump-says-wont-sign-chips-export-control-bill-become-law/",
+          "title": "Trump says he won't sign chips export control bill but it can become law without him",
+          "cited_text": "will become law on Jan. 1",
+          "outlet": "washingtontimes.com",
+          "page_age": "Dec 27, 2026",
+          "verified": null
+        },
+        {
+          "url": "https://www.washingtontimes.com/news/2026/dec/27/donald-trump-says-wont-sign-chips-export-control-bill-become-law/",
+          "title": "Trump says he won't sign chips export control bill but it can become law without him",
+          "cited_text": "banning the sale of Nvidia's more advanced Blackwell chips to China",
+          "outlet": "washingtontimes.com",
+          "page_age": "Dec 27, 2026",
+          "verified": null
+        }
+      ]
+    },
+    {
+      "id": "E14",
+      "tag": "CONTEXT",
+      "date": null,
+      "text": "The export law takes effect on Friday, Jan. 1; AP said chip stocks had weakened in the run-up to it.",
+      "sources": [
+        {
+          "url": "https://www.heygotrade.com/en/news/nvidia-nvda-stock-news-december-30-2026/",
+          "title": "Nvidia Stock (NVDA) Falls 1.2% as Chip Stocks Slide (Dec 29)",
+          "cited_text": "which takes effect on Friday, January 1",
+          "outlet": "heygotrade.com",
+          "page_age": "Dec 30, 2026",
+          "verified": true
+        }
+      ]
+    },
+    {
+      "id": "E15",
+      "tag": "NUMBER",
+      "date": null,
+      "text": "The S&P 500 rose 6.1% in 2026, its fourth yearly gain in a row and the smallest of the four, after 16.4% in 2025.",
+      "sources": [
+        {
+          "url": "https://www.stocktitan.net/articles/stock-market-today-live-december-31-2026",
+          "title": "Stock Market Today, December 31, 2026: S&P 500 Falls for a Fourth Month in a Row",
+          "cited_text": "For the year it rose 6.1%",
+          "outlet": "stocktitan.net",
+          "page_age": "Dec 31, 2026",
+          "verified": true
+        }
+      ]
+    },
+    {
+      "id": "E16",
+      "tag": "NUMBER",
+      "date": null,
+      "text": "Apple rose nearly 24% in 2026, while Nvidia lost about 28% since the start of the year.",
+      "sources": [
+        {
+          "url": "https://en.oninvest.com/article/2026-in-miniature-u-s-stocks-ended-the-year-on-a-down-note-it-was-the-weakest-year-since-2022",
+          "title": "\"2026 in Miniature\": U.S. Stocks Ended the Year on a Down Note. It Was the Weakest Year Since 2022",
+          "cited_text": "its stock has risen by nearly 24% over the past year",
+          "outlet": "en.oninvest.com",
+          "page_age": "Dec 31, 2026",
+          "verified": true
+        },
+        {
+          "url": "https://en.oninvest.com/article/2026-in-miniature-u-s-stocks-ended-the-year-on-a-down-note-it-was-the-weakest-year-since-2022",
+          "title": "\"2026 in Miniature\": U.S. Stocks Ended the Year on a Down Note. It Was the Weakest Year Since 2022",
+          "cited_text": "have lost about 28% since the beginning of the year",
+          "outlet": "en.oninvest.com",
+          "page_age": "Dec 31, 2026",
+          "verified": true
+        }
+      ]
+    },
+    {
+      "id": "E17",
+      "tag": "CONTEXT",
+      "date": null,
+      "text": "Oninvest tied the year-end weakness to concerns the Fed will keep raising rates next year and to doubts about the sustainability of the AI boom.",
+      "sources": [
+        {
+          "url": "https://en.oninvest.com/article/2026-in-miniature-u-s-stocks-ended-the-year-on-a-down-note-it-was-the-weakest-year-since-2022",
+          "title": "\"2026 in Miniature\": U.S. Stocks Ended the Year on a Down Note. It Was the Weakest Year Since 2022",
+          "cited_text": "investor concerns that the U.S. Federal Reserve will continue to raise interest rates next year",
+          "outlet": "en.oninvest.com",
+          "page_age": "Dec 31, 2026",
+          "verified": true
+        },
+        {
+          "url": "https://en.oninvest.com/article/2026-in-miniature-u-s-stocks-ended-the-year-on-a-down-note-it-was-the-weakest-year-since-2022",
+          "title": "\"2026 in Miniature\": U.S. Stocks Ended the Year on a Down Note. It Was the Weakest Year Since 2022",
+          "cited_text": "doubts about the sustainability of the AI boom",
+          "outlet": "en.oninvest.com",
+          "page_age": "Dec 31, 2026",
+          "verified": true
+        }
+      ]
+    },
+    {
+      "id": "E18",
+      "tag": "NUMBER",
+      "date": null,
+      "text": "Brent crude gained 48% in 2026, CNBC reported.",
+      "sources": [
+        {
+          "url": "https://www.stocktitan.net/articles/stock-market-today-live-december-31-2026",
+          "title": "Stock Market Today, December 31, 2026: S&P 500 Falls for a Fourth Month in a Row",
+          "cited_text": "Brent gained 48% in 2026, CNBC reported.",
+          "outlet": "stocktitan.net",
+          "page_age": "Dec 31, 2026",
+          "verified": true
+        }
+      ]
+    },
+    {
+      "id": "E19",
+      "tag": "CAUSE",
+      "date": null,
+      "text": "Tesla fell 2% to $385.83 in midday trading on Monday, Dec. 28; it reportedly sold its first Cybercab for $29,990.",
+      "sources": [
+        {
+          "url": "https://www.marketbeat.com/instant-alerts/price-tesla-nasdaq-tsla-stock-falls-2-heres-what-happened-2026-12-28/",
+          "title": "Tesla (NASDAQ:TSLA) Stock Falls 2% - Here's What Happened",
+          "cited_text": "Tesla shares fell 2% to $385.83 in Monday mid-day trading",
+          "outlet": "marketbeat.com",
+          "page_age": "Dec 28, 2026",
+          "verified": null
+        },
+        {
+          "url": "https://www.marketbeat.com/instant-alerts/price-tesla-nasdaq-tsla-stock-falls-2-heres-what-happened-2026-12-28/",
+          "title": "Tesla (NASDAQ:TSLA) Stock Falls 2% - Here's What Happened",
+          "cited_text": "Tesla also reportedly sold its first $29,990 Cybercab",
+          "outlet": "marketbeat.com",
+          "page_age": "Dec 28, 2026",
+          "verified": null
+        }
+      ]
+    },
+    {
+      "id": "E20",
+      "tag": "CONTEXT",
+      "date": null,
+      "text": "MarketBeat says Q4 delivery estimates of about 479,600 vehicles would fall short of the roughly 483,900 needed to match Tesla's prior quarterly record.",
+      "sources": [
+        {
+          "url": "https://www.marketbeat.com/instant-alerts/price-tesla-nasdaq-tsla-stock-falls-2-heres-what-happened-2026-12-28/",
+          "title": "Tesla (NASDAQ:TSLA) Stock Falls 2% - Here's What Happened",
+          "cited_text": "estimates of about 479,600 vehicles would fall short of the roughly 483,900 needed to match Tesla's prior quarterly record",
+          "outlet": "marketbeat.com",
+          "page_age": "Dec 28, 2026",
+          "verified": null
+        }
+      ]
+    },
+    {
+      "id": "E21",
+      "tag": "CONTEXT",
+      "date": null,
+      "text": "Broadcom closed at $404.12 on Monday, Dec. 28, its first finish above $400 since Aug. 13, and paid a $0.72 dividend on Dec. 31.",
+      "sources": [
+        {
+          "url": "https://financefeeds.com/avgo-stock-above-400-erste-upgrade-dividend/",
+          "title": "AVGO Stock Back Above $400: Erste Upgrade and a $0.72 Dividend Paid December 31",
+          "cited_text": "AVGO stock closed at $404.12 on Monday, December 28, its first finish above $400 since August 13",
+          "outlet": "financefeeds.com",
+          "page_age": "Dec 29, 2026",
+          "verified": true
+        },
+        {
+          "url": "https://financefeeds.com/avgo-stock-above-400-erste-upgrade-dividend/",
+          "title": "AVGO Stock Back Above $400: Erste Upgrade and a $0.72 Dividend Paid December 31",
+          "cited_text": "The AVGO dividend of $0.72 is payable on December 31",
+          "outlet": "financefeeds.com",
+          "page_age": "Dec 29, 2026",
+          "verified": true
+        }
+      ]
+    },
+    {
+      "id": "E22",
+      "tag": "BULL",
+      "date": null,
+      "text": "Erste Group analyst Hans Engel upgraded Broadcom to Buy from Hold on Dec. 23.",
+      "sources": [
+        {
+          "url": "https://financefeeds.com/avgo-stock-above-400-erste-upgrade-dividend/",
+          "title": "AVGO Stock Back Above $400: Erste Upgrade and a $0.72 Dividend Paid December 31",
+          "cited_text": "Erste Group analyst Hans Engel upgraded Broadcom to Buy from Hold",
+          "outlet": "financefeeds.com",
+          "page_age": "Dec 29, 2026",
+          "verified": true
+        }
+      ]
+    },
+    {
+      "id": "E23",
+      "tag": "BULL",
+      "date": null,
+      "text": "Trefis argues Alphabet holders should watch its cash rather than the breach: the business brought in about $180 billion in cash over four quarters.",
+      "sources": [
+        {
+          "url": "https://www.trefis.com/stock/goog/articles/640403/own-alphabet-watch-its-cash-not-the-gemini-breach/2026-12-30",
+          "title": "Own Alphabet? Watch Its Cash, Not The Gemini Breach",
+          "cited_text": "brought in about $180 billion in cash over the past four quarters",
+          "outlet": "trefis.com",
+          "page_age": "Dec 30, 2026",
+          "verified": true
+        }
+      ]
+    },
+    {
+      "id": "E24",
+      "tag": "BEAR",
+      "date": null,
+      "text": "Trefis notes Alphabet kept only about $20 billion of that as free cash flow after data center spending, and the stock closed Dec. 29 about 29% below its May high.",
+      "sources": [
+        {
+          "url": "https://www.trefis.com/stock/goog/articles/640403/own-alphabet-watch-its-cash-not-the-gemini-breach/2026-12-30",
+          "title": "Own Alphabet? Watch Its Cash, Not The Gemini Breach",
+          "cited_text": "it kept only about $20 billion as free cash flow",
+          "outlet": "trefis.com",
+          "page_age": "Dec 30, 2026",
+          "verified": true
+        },
+        {
+          "url": "https://www.trefis.com/stock/goog/articles/640403/own-alphabet-watch-its-cash-not-the-gemini-breach/2026-12-30",
+          "title": "Own Alphabet? Watch Its Cash, Not The Gemini Breach",
+          "cited_text": "the stock closed Tuesday about 29% below its May high",
+          "outlet": "trefis.com",
+          "page_age": "Dec 30, 2026",
+          "verified": true
+        }
+      ]
+    },
+    {
+      "id": "E25",
+      "tag": "BEAR",
+      "date": null,
+      "text": "investingLive says it is unclear whether the attacker took only code or the Gemini model weights, which would matter far more.",
+      "sources": [
+        {
+          "url": "https://investinglive.com/news/google-s-gemini-ai-code-was-stolen-wall-street-still-doesn-t-know-how-bad-it-is/",
+          "title": "Google's Gemini AI code was stolen. Wall Street still doesn't know how bad it is",
+          "cited_text": "Google has not confirmed that its model weights were stolen.",
+          "outlet": "investinglive.com",
+          "page_age": "Dec 30, 2026",
+          "verified": true
+        }
+      ]
+    },
+    {
+      "id": "E26",
+      "tag": "EVENT",
+      "date": "2027-01-02",
+      "text": "Tesla is expected to report Q4 2026 deliveries on Saturday, Jan. 2, 2027 (date not yet announced); Visible Alpha consensus is about 477,000 vehicles versus a 497,099 record.",
+      "sources": [
+        {
+          "url": "https://admiralmarkets.com/analytics/traders-blog/tesla-q4-2026-deliveries",
+          "title": "Tesla Q4 2026 Deliveries: Analysts Expect 477,000. Can Tesla Break Its 497,099 Record?",
+          "cited_text": "On that pattern, the next release would fall on Saturday 2 January 2027.",
+          "outlet": "admiralmarkets.com",
+          "page_age": "Dec 23, 2026",
+          "verified": true
+        },
+        {
+          "url": "https://admiralmarkets.com/analytics/traders-blog/tesla-q4-2026-deliveries",
+          "title": "Tesla Q4 2026 Deliveries: Analysts Expect 477,000. Can Tesla Break Its 497,099 Record?",
+          "cited_text": "The quarterly record stands higher, at 497,099 vehicles.",
+          "outlet": "admiralmarkets.com",
+          "page_age": "Dec 23, 2026",
+          "verified": null
+        }
+      ]
+    },
+    {
+      "id": "E27",
+      "tag": "EVENT",
+      "date": "2027-01-04",
+      "text": "US markets reopen on Monday, Jan. 4, after the New Year's Day holiday.",
+      "sources": [
+        {
+          "url": "https://www.stocktitan.net/articles/stock-market-today-live-december-31-2026",
+          "title": "Stock Market Today, December 31, 2026: S&P 500 Falls for a Fourth Month in a Row",
+          "cited_text": "the next regular session is on Monday, January 4",
+          "outlet": "stocktitan.net",
+          "page_age": "Dec 31, 2026",
+          "verified": true
+        }
+      ]
+    },
+    {
+      "id": "E28",
+      "tag": "EVENT",
+      "date": "2027-01-05",
+      "text": "Up to 303 million more Anthropic shares can be sold from Jan. 5 as lockups expire.",
+      "sources": [
+        {
+          "url": "https://www.stocktitan.net/articles/stock-market-today-live-december-31-2026",
+          "title": "Stock Market Today, December 31, 2026: S&P 500 Falls for a Fourth Month in a Row",
+          "cited_text": "up to 303 million more Anthropic shares can be sold from January 5",
+          "outlet": "stocktitan.net",
+          "page_age": "Dec 31, 2026",
+          "verified": true
+        }
+      ]
+    },
+    {
+      "id": "E29",
+      "tag": "EVENT",
+      "date": "2027-01-08",
+      "text": "The Labor Department publishes the December jobs report on Friday, Jan. 8, at 8:30 a.m. ET.",
+      "sources": [
+        {
+          "url": "https://www.stocktitan.net/articles/stock-market-today-live-december-31-2026",
+          "title": "Stock Market Today, December 31, 2026: S&P 500 Falls for a Fourth Month in a Row",
+          "cited_text": "The Labor Department publishes its December jobs report on Friday, January 8, at 8:30 a.m. ET.",
+          "outlet": "stocktitan.net",
+          "page_age": "Dec 31, 2026",
+          "verified": true
+        }
+      ]
+    }
+  ],
+  "status": {
+    "issue": "2027-01-01",
+    "status": "failed",
+    "problems": [
+      "RuntimeError: Claude API error 401: {\"type\":\"error\",\"error\":{\"type\":\"authentication_error\",\"message\":\"invalid x-api-key\"},\"request_id\":\"req_011CicXLR72CyuWb8iRALbjv\"}"
+    ],
+    "steps": [
+      "market data: 8 stocks, 3 indices",
+      "research (Claude Code): 29 statements kept, 34 quotes confirmed on the page, 0 dropped",
+      "API use: 0 in / 0 out tokens, 0 cached, 0 searches, about $0.00"
+    ],
+    "usage": {
+      "input": 0,
+      "output": 0,
+      "cache_read": 0,
+      "cache_write": 0,
+      "searches": 0,
+      "est_cost_usd": 0.0
+    }
+  }
+}
