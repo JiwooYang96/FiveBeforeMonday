@@ -1,6 +1,6 @@
 {
   "snapshot": {
-    "as_of": "2027-01-01",
+    "as_of": "2027-01-02",
     "week_start": "2026-12-28",
     "week_end": "2027-01-01",
     "stocks": {
@@ -526,7 +526,7 @@
           "cited_text": "Brent crude oil prices jumped 7% amid the possibility of renewed military strikes against Iran.",
           "outlet": "en.oninvest.com",
           "page_age": "Dec 31, 2026",
-          "verified": true
+          "verified": null
         }
       ]
     },
@@ -654,7 +654,7 @@
           "cited_text": "its stock has risen by nearly 24% over the past year",
           "outlet": "en.oninvest.com",
           "page_age": "Dec 31, 2026",
-          "verified": true
+          "verified": null
         },
         {
           "url": "https://en.oninvest.com/article/2026-in-miniature-u-s-stocks-ended-the-year-on-a-down-note-it-was-the-weakest-year-since-2022",
@@ -662,7 +662,7 @@
           "cited_text": "have lost about 28% since the beginning of the year",
           "outlet": "en.oninvest.com",
           "page_age": "Dec 31, 2026",
-          "verified": true
+          "verified": null
         }
       ]
     },
@@ -678,7 +678,7 @@
           "cited_text": "investor concerns that the U.S. Federal Reserve will continue to raise interest rates next year",
           "outlet": "en.oninvest.com",
           "page_age": "Dec 31, 2026",
-          "verified": true
+          "verified": null
         },
         {
           "url": "https://en.oninvest.com/article/2026-in-miniature-u-s-stocks-ended-the-year-on-a-down-note-it-was-the-weakest-year-since-2022",
@@ -686,7 +686,7 @@
           "cited_text": "doubts about the sustainability of the AI boom",
           "outlet": "en.oninvest.com",
           "page_age": "Dec 31, 2026",
-          "verified": true
+          "verified": null
         }
       ]
     },
@@ -919,11 +919,11 @@
     "issue": "2027-01-01",
     "status": "failed",
     "problems": [
-      "RuntimeError: Claude API error 401: {\"type\":\"error\",\"error\":{\"type\":\"authentication_error\",\"message\":\"invalid x-api-key\"},\"request_id\":\"req_011CicXLR72CyuWb8iRALbjv\"}"
+      "RuntimeError: Claude API error 401: {\"type\":\"error\",\"error\":{\"type\":\"authentication_error\",\"message\":\"invalid x-api-key\"},\"request_id\":\"req_011CidRTifD33AZTDv26QKAf\"}"
     ],
     "steps": [
       "market data: 8 stocks, 3 indices",
-      "research (Claude Code): 29 statements kept, 34 quotes confirmed on the page, 0 dropped",
+      "research (Claude Code): 29 statements kept, 29 quotes confirmed on the page, 0 dropped",
       "API use: 0 in / 0 out tokens, 0 cached, 0 searches, about $0.00"
     ],
     "usage": {
